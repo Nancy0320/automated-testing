@@ -1,0 +1,161 @@
+{
+    "case_name": "test_ad_click",
+    "run_time": "20250617 10:48:19",
+    "test_type": "RechargePageTest",
+    "case_doc": "\u6d4b\u8bd5\u5e7f\u544a\u70b9\u51fb\u8df3\u8f6c",
+    "success": false,
+    "failures": "",
+    "errors": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 73, in test_ad_click\n    call_args = callback.call_args[0]\n                ^^^^^^^^^^^^^^^^^^\nAttributeError: 'Callback' object has no attribute 'call_args'\n",
+    "start_timestamp": 1750128500.254294,
+    "is_failure": false,
+    "is_error": true,
+    "module": "D:.xcx.v9m_client.demo2",
+    "package": "demo2",
+    "failed_line_num": 73,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AttributeError",
+    "error_value": "'Callback' object has no attribute 'call_args'",
+    "error_extra_info": "",
+    "error_stages": [
+        "testMethod"
+    ],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750128500,
+            "datetime": "2025-06-17 10:48:20",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success.png",
+            "ts": 1750128504,
+            "datetime": "2025-06-17 10:48:24",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/pageA/webPage/webPage",
+            "path": "images\\assertTrue-success_104836833772.png",
+            "ts": 1750128516,
+            "datetime": "2025-06-17 10:48:36",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\teardown.png",
+            "ts": 1750128519,
+            "datetime": "2025-06-17 10:48:39",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750128519.333856,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    def test_ad_click(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u5e7f\u544a\u70b9\u51fb\u8df3\u8f6c\"\"\"\n",
+            "        if not self.test_data[\"expected_adv_exists\"]:\n",
+            "            self.skipTest(\"\u9884\u671f\u5e7f\u544a\u4e0d\u5b58\u5728\uff0c\u8df3\u8fc7\u6d4b\u8bd5\")\n",
+            "\n",
+            "        callback = Callback()\n",
+            "        self.app.hook_wx_method(\"navigateTo\", callback.callback)\n",
+            "\n",
+            "        # \u70b9\u51fb\u5e7f\u544a\u56fe\u7247\n",
+            "        ad_image = self.page.get_element(\".guanggao image\")\n",
+            "        ad_image.click()\n",
+            "        self.page.wait_for(2)\n",
+            "\n",
+            "        # \u9a8c\u8bc1\u662f\u5426\u89e6\u53d1\u8df3\u8f6c\n",
+            "        self.assertTrue(callback.wait_called(timeout=5), \"\u70b9\u51fb\u5e7f\u544a\u672a\u89e6\u53d1\u8df3\u8f6c\")\n",
+            "\n",
+            "        # \u83b7\u53d6\u8df3\u8f6c\u53c2\u6570\n",
+            "        call_args = callback.call_args[0]\n",
+            "        self.assertIn(\"url\", call_args, \"\u8df3\u8f6cURL\u672a\u4f20\u9012\")\n",
+            "        self.assertIn(\"/pageA/webPage/webPage\", call_args[\"url\"], \"\u8df3\u8f6c\u9875\u9762\u8def\u5f84\u4e0d\u6b63\u786e\")\n",
+            "\n",
+            "        self.logger.info(\"\u5e7f\u544a\u70b9\u51fb\u6d4b\u8bd5\u6210\u529f\")\n"
+        ],
+        "start": 56
+    },
+    "filename": "result.json"
+}

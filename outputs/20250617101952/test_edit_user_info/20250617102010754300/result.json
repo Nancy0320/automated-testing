@@ -1,0 +1,124 @@
+{
+    "case_name": "test_edit_user_info",
+    "run_time": "20250617 10:20:10",
+    "test_type": "UserInfoEditTest",
+    "case_doc": "\u6d4b\u8bd5\u7f16\u8f91\u7528\u6237\u4fe1\u606f\u5168\u6d41\u7a0b",
+    "success": false,
+    "failures": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 37, in test_edit_user_info\n    self._change_nickname(self.test_nickname)\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 57, in _change_nickname\n    self.assertEqual(final_value, new_nickname, \"\u6635\u79f0\u4fee\u6539\u5931\u8d25\")\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\assertbase.py\", line 60, in hook_assert\n    return src(self, *args, **kwargs)\nAssertionError: '' != 'r'\n+ r\n : \u6635\u79f0\u4fee\u6539\u5931\u8d25\n",
+    "errors": "",
+    "start_timestamp": 1750126890.8290555,
+    "is_failure": true,
+    "is_error": false,
+    "module": "D:.xcx.v9m_client.demo2",
+    "package": "demo2",
+    "failed_line_num": 37,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AssertionError",
+    "error_value": "'' != 'r'\n+ r\n : \u6635\u79f0\u4fee\u6539\u5931\u8d25",
+    "error_extra_info": "",
+    "error_stages": [
+        "testMethod"
+    ],
+    "screen_info": [
+        {
+            "name": "assertEqual-failed",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-failed.png",
+            "ts": 1750126901,
+            "datetime": "2025-06-17 10:21:41",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/update_info/update_info",
+            "path": "images\\teardown.png",
+            "ts": 1750126901,
+            "datetime": "2025-06-17 10:21:41",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertEqual",
+            "ret": false,
+            "msg": "'' != 'r'\n+ r\n : \u6635\u79f0\u4fee\u6539\u5931\u8d25",
+            "img": "assertEqual-failed",
+            "wxml": "17102141.wxml"
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750126901.1845584,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    @data(*range(1,2))\n",
+            "    def test_edit_user_info(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u7f16\u8f91\u7528\u6237\u4fe1\u606f\u5168\u6d41\u7a0b\"\"\"\n",
+            "        self._change_nickname(self.test_nickname)\n",
+            "        self._select_gender(self.test_gender)\n",
+            "        self._select_age(self.test_age)\n",
+            "        self._submit_form()\n",
+            "        self._verify_changes()\n"
+        ],
+        "start": 34
+    },
+    "filename": "result.json"
+}

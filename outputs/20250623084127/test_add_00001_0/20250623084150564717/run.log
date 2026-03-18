@@ -1,0 +1,462 @@
+[I 2025-06-23 08:41:50,567 minium minitest#432 _miniSetUp] =========Current case: test_add_00001_0=========
+[I 2025-06-23 08:41:50,568 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.test_addRXSN, case info: AddVehicleNumberTest.test_add_00001_0
+[I 2025-06-23 08:41:50,569 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-23 08:41:50,569 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-23 08:41:50,570 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-23 08:41:50,570 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-23 08:41:50,571 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-23 08:41:50,572 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"5f8d3eec-1ac5-433e-80bc-cbd1a6e9c67d","method":"App.callWxMethod","params":{"method":"getLaunchOptionsSync","args":[]}}
+[D 2025-06-23 08:41:50,592 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"5f8d3eec-1ac5-433e-80bc-cbd1a6e9c67d","result":{"result":{"path":"page/index/index","query":{},"scene":1001,"referrerInfo":{},"mode":"default","apiCategory":"default"}}}
+[D 2025-06-23 08:41:50,594 minium.Conn2192 connection#427 _safely_send] ASYNC_SEND > [2142282822192]{"id":"bf89d8a0-855c-457f-bf30-1d5c0f890d15","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:41:50,699 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:41:51,008 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/index/index","query":{},"openType":"switchTab","timeStamp":1750639310952,"webviewId":1,"routeEventId":"1_1750639310739","renderer":"webview"},1750639310953]}}
+[D 2025-06-23 08:41:51,009 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"bf89d8a0-855c-457f-bf30-1d5c0f890d15","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-23 08:41:51,010 minium.App3584 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/index/index', 'query': {}, 'openType': 'switchTab', 'timeStamp': 1750639310952, 'webviewId': 1, 'routeEventId': '1_1750639310739', 'renderer': 'webview'}, 1750639310953]}
+[I 2025-06-23 08:41:51,011 minium.Conn2192 connection#704 _handle_async_msg] received async msg: bf89d8a0-855c-457f-bf30-1d5c0f890d15
+[I 2025-06-23 08:41:51,013 minium minitest#897 capture] capture setup.png
+[D 2025-06-23 08:41:51,014 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"b7afe604-eb4f-4b20-8fa9-31cad2100fdf","method":"App.captureScreenshot","params":{}}
+[D 2025-06-23 08:41:51,485 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"b7afe604-eb4f-4b20-8fa9-31cad2100fdf","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJyUvVmvtV1WHTbG2vv9vmqpKqCgoMo2YHDAdgy2goRsGVlJJEeR4osoykX+Wq6jSMlNJMs3idPYwo7tuAOMiTEGB0MVhiqqodrv7GeNXMw55pxrn1OEbJ33vPvs/TRrzWbMdq2H39i/RhAAIIGA4BdBgoLUH6q/7sPgAwSf72vCnxOAoPycx+mYd80j44cCNrCBS7gQP3wAD+ABPoAX6AMpPrmIh/QAdl8BkkjG0BZJYAkLIHEDl7SARS6AwMqf+FP+hITiw0Uu5EUIMd4DAG4gmX9SoI8kGJciSAnxITmmH8ObHy4kVSlgCSCLuHHYpJikJDElEFJwKtknISmQx/t8xR913+JWfO6LQvHKE2AG+TYmNSDFjAGBN
+[I 2025-06-23 08:41:51,489 minium minitest#487 _miniSetUp] =========case: test_add_00001_0 start=========
+[I 2025-06-23 08:41:51,489 minium minitest#788 _callTestMethod] call test method
+[I 2025-06-23 08:41:51,490 minium test_addRXSN#19 test_add] 开始第 1 次测试
+[I 2025-06-23 08:41:51,490 minium test_addRXSN#73 _bind_device] 绑定设备
+[I 2025-06-23 08:41:51,491 minium page#716 _get_elements_by_css] try to get elements: .bind_device
+[D 2025-06-23 08:41:51,491 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"6a11d2b2-98ad-4526-99a4-ccc02c36ffde","method":"Page.getElements","params":{"selector":".bind_device","pageId":1}}
+[D 2025-06-23 08:41:51,543 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6a11d2b2-98ad-4526-99a4-ccc02c36ffde","result":{"elements":[{"elementId":"8d103407-778e-4d65-958b-c98f1e64d556","tagName":"view"},{"elementId":"60ca414d-1d3e-40de-ba95-20446f2bb69e","tagName":"view"},{"elementId":"84fa342a-aed6-437e-a5fa-ce2ed4c775e2","tagName":"view"}]}}
+[D 2025-06-23 08:41:51,544 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6a11d2b2-98ad-4526-99a4-ccc02c36ffde","result":{"elements":[{"elementId":"8d103407-778e-4d65-958b-c98f1e64d556","tagName":"view"},{"elementId":"60ca414d-1d3e-40de-ba95-20446f2bb69e","tagName":"view"},{"elementId":"84fa342a-aed6-437e-a5fa-ce2ed4c775e2","tagName":"view"}]}}
+[I 2025-06-23 08:41:51,545 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0DDA90>]
+[I 2025-06-23 08:41:51,545 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 6a11d2b2-98ad-4526-99a4-ccc02c36ffde, maybe command ignore response
+[I 2025-06-23 08:41:51,546 minium page#716 _get_elements_by_css] try to get elements: .bind_device
+[D 2025-06-23 08:41:51,547 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"6a571959-cc08-4dcf-b6b4-521c5f011289","method":"Page.getElements","params":{"selector":".bind_device","pageId":1}}
+[D 2025-06-23 08:41:51,551 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6a571959-cc08-4dcf-b6b4-521c5f011289","result":{"elements":[{"elementId":"8d103407-778e-4d65-958b-c98f1e64d556","tagName":"view"},{"elementId":"60ca414d-1d3e-40de-ba95-20446f2bb69e","tagName":"view"},{"elementId":"84fa342a-aed6-437e-a5fa-ce2ed4c775e2","tagName":"view"}]}}
+[I 2025-06-23 08:41:51,552 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F0180>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F02B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA016F90>]
+[D 2025-06-23 08:41:51,552 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6a571959-cc08-4dcf-b6b4-521c5f011289","result":{"elements":[{"elementId":"8d103407-778e-4d65-958b-c98f1e64d556","tagName":"view"},{"elementId":"60ca414d-1d3e-40de-ba95-20446f2bb69e","tagName":"view"},{"elementId":"84fa342a-aed6-437e-a5fa-ce2ed4c775e2","tagName":"view"}]}}
+[D 2025-06-23 08:41:51,553 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"afa4495d-140a-482f-b9fa-13ab7e1166ad","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"8d103407-778e-4d65-958b-c98f1e64d556","pageId":1}}
+[I 2025-06-23 08:41:51,554 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 6a571959-cc08-4dcf-b6b4-521c5f011289, maybe command ignore response
+[D 2025-06-23 08:41:51,558 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"afa4495d-140a-482f-b9fa-13ab7e1166ad","result":{"styles":["auto"]}}
+[D 2025-06-23 08:41:51,559 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"4cde519f-ab18-421b-bce3-3b39d7635cff","method":"Element.tap","params":{"elementId":"8d103407-778e-4d65-958b-c98f1e64d556","pageId":1}}
+[D 2025-06-23 08:41:51,559 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"afa4495d-140a-482f-b9fa-13ab7e1166ad","result":{"styles":["auto"]}}
+[I 2025-06-23 08:41:51,560 minium.Conn2192 connection#704 _handle_async_msg] received async msg: afa4495d-140a-482f-b9fa-13ab7e1166ad, maybe command ignore response
+[D 2025-06-23 08:41:51,621 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"4cde519f-ab18-421b-bce3-3b39d7635cff","result":{"pageX":71.703125,"pageY":640.390625,"clientX":71.703125,"clientY":640.390625}}
+[D 2025-06-23 08:41:51,622 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"4cde519f-ab18-421b-bce3-3b39d7635cff","result":{"pageX":71.703125,"pageY":640.390625,"clientX":71.703125,"clientY":640.390625}}
+[I 2025-06-23 08:41:51,622 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 4cde519f-ab18-421b-bce3-3b39d7635cff, maybe command ignore response
+[I 2025-06-23 08:41:54,623 minium page#716 _get_elements_by_css] try to get elements: input.input_text
+[D 2025-06-23 08:41:54,624 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"8fa28feb-03f9-4d72-92f4-5ab4cb39f35e","method":"Page.getElements","params":{"selector":"input.input_text","pageId":1}}
+[D 2025-06-23 08:41:54,628 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"8fa28feb-03f9-4d72-92f4-5ab4cb39f35e","result":{"elements":[{"elementId":"00bb3569-21b4-4edd-8f31-3b89637d2240","tagName":"input"}]}}
+[I 2025-06-23 08:41:54,629 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.FormElement object at 0x000001F2CA0DDA90>]
+[D 2025-06-23 08:41:54,629 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"8fa28feb-03f9-4d72-92f4-5ab4cb39f35e","result":{"elements":[{"elementId":"00bb3569-21b4-4edd-8f31-3b89637d2240","tagName":"input"}]}}
+[D 2025-06-23 08:41:54,630 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"112829b8-b7db-435a-ae6e-5f6d0dfab76c","method":"Element.callFunction","params":{"functionName":"input.input","args":["924010604",false],"elementId":"00bb3569-21b4-4edd-8f31-3b89637d2240","pageId":1}}
+[I 2025-06-23 08:41:54,630 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 8fa28feb-03f9-4d72-92f4-5ab4cb39f35e, maybe command ignore response
+[D 2025-06-23 08:41:54,646 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"112829b8-b7db-435a-ae6e-5f6d0dfab76c","result":{}}
+[D 2025-06-23 08:41:54,647 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"112829b8-b7db-435a-ae6e-5f6d0dfab76c","result":{}}
+[I 2025-06-23 08:41:54,647 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 112829b8-b7db-435a-ae6e-5f6d0dfab76c, maybe command ignore response
+[I 2025-06-23 08:41:55,147 minium page#716 _get_elements_by_css] try to get elements: .bind-btn
+[D 2025-06-23 08:41:55,147 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"a2a85a27-e0ad-4d6e-955a-5160c3a4d63d","method":"Page.getElements","params":{"selector":".bind-btn","pageId":1}}
+[D 2025-06-23 08:41:55,151 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a2a85a27-e0ad-4d6e-955a-5160c3a4d63d","result":{"elements":[{"elementId":"c774fa04-0c64-470c-9f11-bd71c022554f","tagName":"view"}]}}
+[I 2025-06-23 08:41:55,152 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA04F020>]
+[D 2025-06-23 08:41:55,152 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a2a85a27-e0ad-4d6e-955a-5160c3a4d63d","result":{"elements":[{"elementId":"c774fa04-0c64-470c-9f11-bd71c022554f","tagName":"view"}]}}
+[I 2025-06-23 08:41:55,153 minium page#716 _get_elements_by_css] try to get elements: .bind-btn
+[I 2025-06-23 08:41:55,153 minium.Conn2192 connection#704 _handle_async_msg] received async msg: a2a85a27-e0ad-4d6e-955a-5160c3a4d63d, maybe command ignore response
+[D 2025-06-23 08:41:55,153 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"d7db9512-5180-4916-942c-63311410abf1","method":"Page.getElements","params":{"selector":".bind-btn","pageId":1}}
+[D 2025-06-23 08:41:55,157 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d7db9512-5180-4916-942c-63311410abf1","result":{"elements":[{"elementId":"c774fa04-0c64-470c-9f11-bd71c022554f","tagName":"view"}]}}
+[I 2025-06-23 08:41:55,158 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA04F020>]
+[D 2025-06-23 08:41:55,158 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d7db9512-5180-4916-942c-63311410abf1","result":{"elements":[{"elementId":"c774fa04-0c64-470c-9f11-bd71c022554f","tagName":"view"}]}}
+[D 2025-06-23 08:41:55,159 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"ab9ccfd9-df25-430a-acfb-9c236decf95f","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"c774fa04-0c64-470c-9f11-bd71c022554f","pageId":1}}
+[I 2025-06-23 08:41:55,159 minium.Conn2192 connection#704 _handle_async_msg] received async msg: d7db9512-5180-4916-942c-63311410abf1, maybe command ignore response
+[D 2025-06-23 08:41:55,162 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ab9ccfd9-df25-430a-acfb-9c236decf95f","result":{"styles":["auto"]}}
+[D 2025-06-23 08:41:55,163 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"f901c8f2-fa8b-4aee-8ecc-eaeab6a77fb5","method":"Element.tap","params":{"elementId":"c774fa04-0c64-470c-9f11-bd71c022554f","pageId":1}}
+[D 2025-06-23 08:41:55,163 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ab9ccfd9-df25-430a-acfb-9c236decf95f","result":{"styles":["auto"]}}
+[I 2025-06-23 08:41:55,163 minium.Conn2192 connection#704 _handle_async_msg] received async msg: ab9ccfd9-df25-430a-acfb-9c236decf95f, maybe command ignore response
+[D 2025-06-23 08:41:55,222 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"f901c8f2-fa8b-4aee-8ecc-eaeab6a77fb5","result":{"pageX":195.5,"pageY":422,"clientX":195.5,"clientY":422}}
+[D 2025-06-23 08:41:55,222 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"f901c8f2-fa8b-4aee-8ecc-eaeab6a77fb5","result":{"pageX":195.5,"pageY":422,"clientX":195.5,"clientY":422}}
+[I 2025-06-23 08:41:55,223 minium.Conn2192 connection#704 _handle_async_msg] received async msg: f901c8f2-fa8b-4aee-8ecc-eaeab6a77fb5, maybe command ignore response
+[D 2025-06-23 08:41:55,370 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"method":"App.bindingCalled","params":{"name":"navigateTo_before_global","args":[{"url":"../select_info/select_info?rx_sn=924010604"}]}}
+[D 2025-06-23 08:41:56,340 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/select_info/select_info","query":{"rx_sn":"924010604"},"openType":"navigateTo","timeStamp":1750639316330,"webviewId":3,"routeEventId":"3_1750639315760","renderer":"webview"},1750639316333]}}
+[I 2025-06-23 08:41:56,342 minium.App3584 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/select_info/select_info', 'query': {'rx_sn': '924010604'}, 'openType': 'navigateTo', 'timeStamp': 1750639316330, 'webviewId': 3, 'routeEventId': '3_1750639315760', 'renderer': 'webview'}, 1750639316333]}
+[I 2025-06-23 08:41:59,225 minium test_addRXSN#90 _select_vehicle_info] 选择车辆信息
+[I 2025-06-23 08:42:00,226 minium page#716 _get_elements_by_css] try to get elements: view
+[D 2025-06-23 08:42:00,227 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"9365e25c-302e-47ae-84bd-e1b0fcc8f00f","method":"Page.getElements","params":{"selector":"view","pageId":3}}
+[D 2025-06-23 08:42:00,234 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"9365e25c-302e-47ae-84bd-e1b0fcc8f00f","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[D 2025-06-23 08:42:00,235 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"9365e25c-302e-47ae-84bd-e1b0fcc8f00f","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:00,235 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA067350>]
+[I 2025-06-23 08:42:00,235 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 9365e25c-302e-47ae-84bd-e1b0fcc8f00f, maybe command ignore response
+[I 2025-06-23 08:42:00,236 minium page#716 _get_elements_by_css] try to get elements: view
+[D 2025-06-23 08:42:00,236 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"3f5a7e86-9230-43ba-8145-5011648b297d","method":"Page.getElements","params":{"selector":"view","pageId":3}}
+[D 2025-06-23 08:42:00,241 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"3f5a7e86-9230-43ba-8145-5011648b297d","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:00,242 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7610>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7390>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D62B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7570>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D5090>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7110>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D60D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D72F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7930>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D79D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7A70>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7B10>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7BB0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7C50>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7CF0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7D90>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7E30>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7ED0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7F70>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8230>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8050>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F80F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8190>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F82D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8370>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8410>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F84B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8550>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F85F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8690>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8730>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F87D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8870>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8910>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F89B0>]
+[D 2025-06-23 08:42:00,243 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"3f5a7e86-9230-43ba-8145-5011648b297d","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[D 2025-06-23 08:42:00,244 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"31baed86-7c86-4b38-901e-78dc99e59aa8","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","pageId":3}}
+[I 2025-06-23 08:42:00,244 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 3f5a7e86-9230-43ba-8145-5011648b297d, maybe command ignore response
+[D 2025-06-23 08:42:00,250 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"31baed86-7c86-4b38-901e-78dc99e59aa8","result":{"styles":["auto"]}}
+[D 2025-06-23 08:42:00,251 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"f93113c8-c848-42a6-8b37-2c16663037db","method":"Element.tap","params":{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","pageId":3}}
+[D 2025-06-23 08:42:00,252 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"31baed86-7c86-4b38-901e-78dc99e59aa8","result":{"styles":["auto"]}}
+[I 2025-06-23 08:42:00,252 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 31baed86-7c86-4b38-901e-78dc99e59aa8, maybe command ignore response
+[D 2025-06-23 08:42:00,308 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"f93113c8-c848-42a6-8b37-2c16663037db","result":{"pageX":195,"pageY":422,"clientX":195,"clientY":422}}
+[D 2025-06-23 08:42:00,309 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"f93113c8-c848-42a6-8b37-2c16663037db","result":{"pageX":195,"pageY":422,"clientX":195,"clientY":422}}
+[I 2025-06-23 08:42:00,309 minium.Conn2192 connection#704 _handle_async_msg] received async msg: f93113c8-c848-42a6-8b37-2c16663037db, maybe command ignore response
+[I 2025-06-23 08:42:02,810 minium page#716 _get_elements_by_css] try to get elements: view
+[D 2025-06-23 08:42:02,810 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"605db55b-6cc5-4281-95ef-37cc0d994298","method":"Page.getElements","params":{"selector":"view","pageId":3}}
+[D 2025-06-23 08:42:02,815 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"605db55b-6cc5-4281-95ef-37cc0d994298","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[D 2025-06-23 08:42:02,817 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"605db55b-6cc5-4281-95ef-37cc0d994298","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:02,817 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D5090>]
+[I 2025-06-23 08:42:02,818 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 605db55b-6cc5-4281-95ef-37cc0d994298, maybe command ignore response
+[I 2025-06-23 08:42:02,818 minium page#716 _get_elements_by_css] try to get elements: view
+[D 2025-06-23 08:42:02,822 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"72378906-c3b2-4d24-aa93-0b6a676dd05e","method":"Page.getElements","params":{"selector":"view","pageId":3}}
+[D 2025-06-23 08:42:02,890 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"72378906-c3b2-4d24-aa93-0b6a676dd05e","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:02,891 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7A70>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D79D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D72F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7B10>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7110>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7930>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D60D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7BB0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7C50>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7CF0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7D90>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7E30>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7ED0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7F70>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7890>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D6FD0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D6F30>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8A50>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8230>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8050>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F80F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8190>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F82D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8370>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8410>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F84B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8550>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F85F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8690>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8730>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F87D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8870>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8910>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F89B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8AF0>]
+[D 2025-06-23 08:42:02,893 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"72378906-c3b2-4d24-aa93-0b6a676dd05e","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[D 2025-06-23 08:42:02,893 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"a1d702c3-a064-4e0f-b4da-1809b4c27de2","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","pageId":3}}
+[I 2025-06-23 08:42:02,894 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 72378906-c3b2-4d24-aa93-0b6a676dd05e, maybe command ignore response
+[D 2025-06-23 08:42:02,899 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a1d702c3-a064-4e0f-b4da-1809b4c27de2","result":{"styles":["auto"]}}
+[D 2025-06-23 08:42:02,900 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"c8ee68f2-a997-4a62-a708-6c04d87379dc","method":"Element.tap","params":{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","pageId":3}}
+[D 2025-06-23 08:42:02,900 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a1d702c3-a064-4e0f-b4da-1809b4c27de2","result":{"styles":["auto"]}}
+[I 2025-06-23 08:42:02,900 minium.Conn2192 connection#704 _handle_async_msg] received async msg: a1d702c3-a064-4e0f-b4da-1809b4c27de2, maybe command ignore response
+[D 2025-06-23 08:42:02,954 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c8ee68f2-a997-4a62-a708-6c04d87379dc","result":{"pageX":195,"pageY":422,"clientX":195,"clientY":422}}
+[D 2025-06-23 08:42:02,955 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c8ee68f2-a997-4a62-a708-6c04d87379dc","result":{"pageX":195,"pageY":422,"clientX":195,"clientY":422}}
+[I 2025-06-23 08:42:02,956 minium.Conn2192 connection#704 _handle_async_msg] received async msg: c8ee68f2-a997-4a62-a708-6c04d87379dc, maybe command ignore response
+[I 2025-06-23 08:42:05,456 minium page#716 _get_elements_by_css] try to get elements: view
+[D 2025-06-23 08:42:05,457 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"71d39b2f-6c4d-4d61-8cf6-4818cdf92ea1","method":"Page.getElements","params":{"selector":"view","pageId":3}}
+[D 2025-06-23 08:42:05,463 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"71d39b2f-6c4d-4d61-8cf6-4818cdf92ea1","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:05,464 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7930>]
+[D 2025-06-23 08:42:05,465 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"71d39b2f-6c4d-4d61-8cf6-4818cdf92ea1","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:05,465 minium page#716 _get_elements_by_css] try to get elements: view
+[I 2025-06-23 08:42:05,465 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 71d39b2f-6c4d-4d61-8cf6-4818cdf92ea1, maybe command ignore response
+[D 2025-06-23 08:42:05,466 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"d097a77d-e01d-4e9c-8e2d-fd5f7192ba48","method":"Page.getElements","params":{"selector":"view","pageId":3}}
+[D 2025-06-23 08:42:05,471 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d097a77d-e01d-4e9c-8e2d-fd5f7192ba48","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[I 2025-06-23 08:42:05,471 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7E30>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7D90>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7C50>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7ED0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D60D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7CF0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7BB0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7F70>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7890>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D6FD0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D6F30>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D62B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D5090>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7610>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8C30>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8A50>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8230>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8050>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F80F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8190>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F82D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8370>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8410>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F84B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8550>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F85F0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8690>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8730>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F87D0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8870>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8910>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F89B0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8AF0>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8B90>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0F8CD0>]
+[D 2025-06-23 08:42:05,472 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d097a77d-e01d-4e9c-8e2d-fd5f7192ba48","result":{"elements":[{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","tagName":"view"},{"elementId":"6806371e-4ed8-4a94-89fc-c6ad0b8e379d","tagName":"view"},{"elementId":"ee6de87e-ba76-466b-b803-747017f431bc","tagName":"view"},{"elementId":"026f51e5-c679-4718-87f4-d7f7d78fcd37","tagName":"view"},{"elementId":"26c1a113-7046-48c5-801b-0ed8bcae65d8","tagName":"view"},{"elementId":"1320a2f9-e4b1-4c9f-aa26-3362a0b3013e","tagName":"view"},{"elementId":"3908b11e-17
+[D 2025-06-23 08:42:05,473 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"d957835a-441c-4220-9edb-d6f3de61f8a7","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","pageId":3}}
+[I 2025-06-23 08:42:05,473 minium.Conn2192 connection#704 _handle_async_msg] received async msg: d097a77d-e01d-4e9c-8e2d-fd5f7192ba48, maybe command ignore response
+[D 2025-06-23 08:42:05,476 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d957835a-441c-4220-9edb-d6f3de61f8a7","result":{"styles":["auto"]}}
+[D 2025-06-23 08:42:05,477 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"765e274b-5e3f-4672-8023-391937bb9814","method":"Element.tap","params":{"elementId":"fcf83ae1-f235-4384-a49f-052dde412188","pageId":3}}
+[D 2025-06-23 08:42:05,477 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d957835a-441c-4220-9edb-d6f3de61f8a7","result":{"styles":["auto"]}}
+[I 2025-06-23 08:42:05,477 minium.Conn2192 connection#704 _handle_async_msg] received async msg: d957835a-441c-4220-9edb-d6f3de61f8a7, maybe command ignore response
+[D 2025-06-23 08:42:05,531 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"765e274b-5e3f-4672-8023-391937bb9814","result":{"pageX":195,"pageY":422,"clientX":195,"clientY":422}}
+[D 2025-06-23 08:42:05,532 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"765e274b-5e3f-4672-8023-391937bb9814","result":{"pageX":195,"pageY":422,"clientX":195,"clientY":422}}
+[I 2025-06-23 08:42:05,532 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 765e274b-5e3f-4672-8023-391937bb9814, maybe command ignore response
+[I 2025-06-23 08:42:08,035 minium page#716 _get_elements_by_css] try to get elements: .confirm_btn
+[D 2025-06-23 08:42:08,035 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"ce3f8670-de7c-4597-9172-08b8ce46442d","method":"Page.getElements","params":{"selector":".confirm_btn","pageId":3}}
+[D 2025-06-23 08:42:08,038 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ce3f8670-de7c-4597-9172-08b8ce46442d","result":{"elements":[{"elementId":"d22bb0bf-c0e4-4c2f-8798-454084741921","tagName":"view"}]}}
+[I 2025-06-23 08:42:08,039 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D60D0>]
+[D 2025-06-23 08:42:08,039 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ce3f8670-de7c-4597-9172-08b8ce46442d","result":{"elements":[{"elementId":"d22bb0bf-c0e4-4c2f-8798-454084741921","tagName":"view"}]}}
+[I 2025-06-23 08:42:08,040 minium page#716 _get_elements_by_css] try to get elements: .confirm_btn
+[I 2025-06-23 08:42:08,040 minium.Conn2192 connection#704 _handle_async_msg] received async msg: ce3f8670-de7c-4597-9172-08b8ce46442d, maybe command ignore response
+[D 2025-06-23 08:42:08,040 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"21f929be-91de-4ada-bb98-7f73a14ad626","method":"Page.getElements","params":{"selector":".confirm_btn","pageId":3}}
+[D 2025-06-23 08:42:08,045 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"21f929be-91de-4ada-bb98-7f73a14ad626","result":{"elements":[{"elementId":"d22bb0bf-c0e4-4c2f-8798-454084741921","tagName":"view"}]}}
+[I 2025-06-23 08:42:08,045 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F2CA0D7890>]
+[D 2025-06-23 08:42:08,046 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"21f929be-91de-4ada-bb98-7f73a14ad626","result":{"elements":[{"elementId":"d22bb0bf-c0e4-4c2f-8798-454084741921","tagName":"view"}]}}
+[D 2025-06-23 08:42:08,046 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"95a6dfb1-0744-46dd-a116-94c31ed6ee4e","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"d22bb0bf-c0e4-4c2f-8798-454084741921","pageId":3}}
+[I 2025-06-23 08:42:08,047 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 21f929be-91de-4ada-bb98-7f73a14ad626, maybe command ignore response
+[D 2025-06-23 08:42:08,052 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"95a6dfb1-0744-46dd-a116-94c31ed6ee4e","result":{"styles":["auto"]}}
+[D 2025-06-23 08:42:08,053 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"ffb31972-a4c7-41e3-b6ac-2305c72c3cb4","method":"Element.tap","params":{"elementId":"d22bb0bf-c0e4-4c2f-8798-454084741921","pageId":3}}
+[D 2025-06-23 08:42:08,053 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"95a6dfb1-0744-46dd-a116-94c31ed6ee4e","result":{"styles":["auto"]}}
+[I 2025-06-23 08:42:08,054 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 95a6dfb1-0744-46dd-a116-94c31ed6ee4e, maybe command ignore response
+[D 2025-06-23 08:42:08,111 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"method":"App.bindingCalled","params":{"name":"showToast_before_1750639305813","args":[{"title":"请选择车辆款式","icon":"none","duration":2000},0.5983677288054352]}}
+[D 2025-06-23 08:42:08,113 minium.App3584 app#1344 super_before] showToast before hook result: [{'title': '请选择车辆款式', 'icon': 'none', 'duration': 2000}, 0.5983677288054352]
+[D 2025-06-23 08:42:08,125 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ffb31972-a4c7-41e3-b6ac-2305c72c3cb4","result":{"pageX":194.703125,"pageY":763,"clientX":194.703125,"clientY":763}}
+[D 2025-06-23 08:42:08,126 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ffb31972-a4c7-41e3-b6ac-2305c72c3cb4","result":{"pageX":194.703125,"pageY":763,"clientX":194.703125,"clientY":763}}
+[I 2025-06-23 08:42:08,127 minium.Conn2192 connection#704 _handle_async_msg] received async msg: ffb31972-a4c7-41e3-b6ac-2305c72c3cb4, maybe command ignore response
+[D 2025-06-23 08:42:08,127 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"method":"App.bindingCalled","params":{"name":"showToast_callback_1750639305813","args":[{"errMsg":"showToast:ok"},0.5983677288054352]}}
+[D 2025-06-23 08:42:08,128 minium.App3584 app#1366 super_callback] wx.showToast callback hook result: [{'errMsg': 'showToast:ok'}, 0.5983677288054352]
+[I 2025-06-23 08:42:12,128 minium test_addRXSN#116 _unbind_vehicle] 解绑车辆
+[I 2025-06-23 08:42:13,130 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:13,130 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"bc0d702d-3442-45ad-8c55-dc431715e4f2","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:13,135 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"bc0d702d-3442-45ad-8c55-dc431715e4f2","result":{"elements":[]}}
+[W 2025-06-23 08:42:13,135 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:13,135 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"bc0d702d-3442-45ad-8c55-dc431715e4f2","result":{"elements":[]}}
+[I 2025-06-23 08:42:13,136 minium.Conn2192 connection#704 _handle_async_msg] received async msg: bc0d702d-3442-45ad-8c55-dc431715e4f2, maybe command ignore response
+[I 2025-06-23 08:42:13,386 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:13,386 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"9f8de19d-6ed3-4d5f-a4cf-67adf374b08f","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:13,390 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"9f8de19d-6ed3-4d5f-a4cf-67adf374b08f","result":{"elements":[]}}
+[W 2025-06-23 08:42:13,390 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:13,390 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"9f8de19d-6ed3-4d5f-a4cf-67adf374b08f","result":{"elements":[]}}
+[I 2025-06-23 08:42:13,391 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 9f8de19d-6ed3-4d5f-a4cf-67adf374b08f, maybe command ignore response
+[I 2025-06-23 08:42:13,641 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:13,642 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"64d06608-140c-402e-9b03-23c169fde539","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:13,645 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"64d06608-140c-402e-9b03-23c169fde539","result":{"elements":[]}}
+[W 2025-06-23 08:42:13,646 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:13,646 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"64d06608-140c-402e-9b03-23c169fde539","result":{"elements":[]}}
+[I 2025-06-23 08:42:13,647 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 64d06608-140c-402e-9b03-23c169fde539, maybe command ignore response
+[I 2025-06-23 08:42:13,898 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:13,898 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"ce4a4a1e-c9a1-4fa2-95c1-adb6411b337e","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:13,902 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ce4a4a1e-c9a1-4fa2-95c1-adb6411b337e","result":{"elements":[]}}
+[W 2025-06-23 08:42:13,903 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:13,903 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ce4a4a1e-c9a1-4fa2-95c1-adb6411b337e","result":{"elements":[]}}
+[I 2025-06-23 08:42:13,904 minium.Conn2192 connection#704 _handle_async_msg] received async msg: ce4a4a1e-c9a1-4fa2-95c1-adb6411b337e, maybe command ignore response
+[I 2025-06-23 08:42:14,154 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:14,155 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"2195e8d9-fe6b-4ebe-9437-077bfd458e3e","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:14,158 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"2195e8d9-fe6b-4ebe-9437-077bfd458e3e","result":{"elements":[]}}
+[W 2025-06-23 08:42:14,158 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:14,159 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"2195e8d9-fe6b-4ebe-9437-077bfd458e3e","result":{"elements":[]}}
+[I 2025-06-23 08:42:14,159 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 2195e8d9-fe6b-4ebe-9437-077bfd458e3e, maybe command ignore response
+[I 2025-06-23 08:42:14,410 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:14,410 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"c9296f53-e665-44e6-96ac-8a5067d36a57","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:14,446 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c9296f53-e665-44e6-96ac-8a5067d36a57","result":{"elements":[]}}
+[D 2025-06-23 08:42:14,446 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c9296f53-e665-44e6-96ac-8a5067d36a57","result":{"elements":[]}}
+[W 2025-06-23 08:42:14,447 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:14,447 minium.Conn2192 connection#704 _handle_async_msg] received async msg: c9296f53-e665-44e6-96ac-8a5067d36a57, maybe command ignore response
+[I 2025-06-23 08:42:14,698 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:14,698 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"787b5309-0d7e-4131-be69-2cc7130db878","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:14,705 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"787b5309-0d7e-4131-be69-2cc7130db878","result":{"elements":[]}}
+[W 2025-06-23 08:42:14,706 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:14,706 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"787b5309-0d7e-4131-be69-2cc7130db878","result":{"elements":[]}}
+[I 2025-06-23 08:42:14,706 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 787b5309-0d7e-4131-be69-2cc7130db878, maybe command ignore response
+[I 2025-06-23 08:42:14,957 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:14,957 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"ea5618a6-8301-45ed-9f00-5a71d1bf20f4","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:14,960 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ea5618a6-8301-45ed-9f00-5a71d1bf20f4","result":{"elements":[]}}
+[D 2025-06-23 08:42:14,961 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ea5618a6-8301-45ed-9f00-5a71d1bf20f4","result":{"elements":[]}}
+[W 2025-06-23 08:42:14,961 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:14,961 minium.Conn2192 connection#704 _handle_async_msg] received async msg: ea5618a6-8301-45ed-9f00-5a71d1bf20f4, maybe command ignore response
+[I 2025-06-23 08:42:15,212 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:15,213 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"0fe7e228-ab39-4a26-bef4-cb813ab92572","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:15,216 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"0fe7e228-ab39-4a26-bef4-cb813ab92572","result":{"elements":[]}}
+[W 2025-06-23 08:42:15,218 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:15,218 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"0fe7e228-ab39-4a26-bef4-cb813ab92572","result":{"elements":[]}}
+[I 2025-06-23 08:42:15,219 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 0fe7e228-ab39-4a26-bef4-cb813ab92572, maybe command ignore response
+[I 2025-06-23 08:42:15,469 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:15,470 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"45fe0652-edd3-4de8-b04e-d81f78be2d12","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:15,473 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"45fe0652-edd3-4de8-b04e-d81f78be2d12","result":{"elements":[]}}
+[W 2025-06-23 08:42:15,474 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:15,474 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"45fe0652-edd3-4de8-b04e-d81f78be2d12","result":{"elements":[]}}
+[I 2025-06-23 08:42:15,474 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 45fe0652-edd3-4de8-b04e-d81f78be2d12, maybe command ignore response
+[I 2025-06-23 08:42:15,725 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:15,725 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"ae942e06-de66-448a-abeb-a810553bfaca","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:15,729 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ae942e06-de66-448a-abeb-a810553bfaca","result":{"elements":[]}}
+[D 2025-06-23 08:42:15,729 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"ae942e06-de66-448a-abeb-a810553bfaca","result":{"elements":[]}}
+[W 2025-06-23 08:42:15,729 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:15,730 minium.Conn2192 connection#704 _handle_async_msg] received async msg: ae942e06-de66-448a-abeb-a810553bfaca, maybe command ignore response
+[I 2025-06-23 08:42:15,980 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:15,981 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"48149d3c-220f-4707-b547-255168cbd3fc","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:15,985 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"48149d3c-220f-4707-b547-255168cbd3fc","result":{"elements":[]}}
+[W 2025-06-23 08:42:15,985 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:15,986 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"48149d3c-220f-4707-b547-255168cbd3fc","result":{"elements":[]}}
+[I 2025-06-23 08:42:15,986 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 48149d3c-220f-4707-b547-255168cbd3fc, maybe command ignore response
+[I 2025-06-23 08:42:16,237 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:16,237 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"0685038f-a4be-4ae0-ab63-8b9fa839dcad","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:16,241 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"0685038f-a4be-4ae0-ab63-8b9fa839dcad","result":{"elements":[]}}
+[W 2025-06-23 08:42:16,241 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:16,241 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"0685038f-a4be-4ae0-ab63-8b9fa839dcad","result":{"elements":[]}}
+[I 2025-06-23 08:42:16,242 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 0685038f-a4be-4ae0-ab63-8b9fa839dcad, maybe command ignore response
+[I 2025-06-23 08:42:16,493 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:16,493 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"d3ac38ec-6aa2-4a95-b34d-4d3753991628","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:16,497 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d3ac38ec-6aa2-4a95-b34d-4d3753991628","result":{"elements":[]}}
+[W 2025-06-23 08:42:16,497 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:16,498 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"d3ac38ec-6aa2-4a95-b34d-4d3753991628","result":{"elements":[]}}
+[I 2025-06-23 08:42:16,498 minium.Conn2192 connection#704 _handle_async_msg] received async msg: d3ac38ec-6aa2-4a95-b34d-4d3753991628, maybe command ignore response
+[I 2025-06-23 08:42:16,748 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:16,749 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"5b0f0b0f-4c63-492e-a60a-78c30e275e67","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:16,753 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"5b0f0b0f-4c63-492e-a60a-78c30e275e67","result":{"elements":[]}}
+[D 2025-06-23 08:42:16,754 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"5b0f0b0f-4c63-492e-a60a-78c30e275e67","result":{"elements":[]}}
+[W 2025-06-23 08:42:16,754 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:16,754 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 5b0f0b0f-4c63-492e-a60a-78c30e275e67, maybe command ignore response
+[I 2025-06-23 08:42:17,005 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:17,006 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"6308c713-8456-4dff-9790-86a023f59344","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:17,009 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6308c713-8456-4dff-9790-86a023f59344","result":{"elements":[]}}
+[D 2025-06-23 08:42:17,010 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6308c713-8456-4dff-9790-86a023f59344","result":{"elements":[]}}
+[W 2025-06-23 08:42:17,010 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:17,010 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 6308c713-8456-4dff-9790-86a023f59344, maybe command ignore response
+[I 2025-06-23 08:42:17,481 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:17,539 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"48bd2961-e372-4b47-a6be-e6a16309dae3","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:17,551 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"48bd2961-e372-4b47-a6be-e6a16309dae3","result":{"elements":[]}}
+[W 2025-06-23 08:42:17,552 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:17,554 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"48bd2961-e372-4b47-a6be-e6a16309dae3","result":{"elements":[]}}
+[I 2025-06-23 08:42:17,554 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 48bd2961-e372-4b47-a6be-e6a16309dae3, maybe command ignore response
+[I 2025-06-23 08:42:17,804 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:17,805 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"fcf867d3-1d75-4f44-838d-79d11ff082bb","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:17,812 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"fcf867d3-1d75-4f44-838d-79d11ff082bb","result":{"elements":[]}}
+[W 2025-06-23 08:42:17,816 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:17,824 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"fcf867d3-1d75-4f44-838d-79d11ff082bb","result":{"elements":[]}}
+[I 2025-06-23 08:42:17,824 minium.Conn2192 connection#704 _handle_async_msg] received async msg: fcf867d3-1d75-4f44-838d-79d11ff082bb, maybe command ignore response
+[I 2025-06-23 08:42:18,067 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:18,067 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"dcb48905-36bd-4b49-a5fc-e5c735c17b31","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:18,071 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"dcb48905-36bd-4b49-a5fc-e5c735c17b31","result":{"elements":[]}}
+[W 2025-06-23 08:42:18,071 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:18,071 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"dcb48905-36bd-4b49-a5fc-e5c735c17b31","result":{"elements":[]}}
+[I 2025-06-23 08:42:18,072 minium.Conn2192 connection#704 _handle_async_msg] received async msg: dcb48905-36bd-4b49-a5fc-e5c735c17b31, maybe command ignore response
+[I 2025-06-23 08:42:18,323 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:18,323 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"89341bc9-eb7d-4c74-9e88-579cebff3469","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:18,326 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"89341bc9-eb7d-4c74-9e88-579cebff3469","result":{"elements":[]}}
+[W 2025-06-23 08:42:18,327 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:18,327 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"89341bc9-eb7d-4c74-9e88-579cebff3469","result":{"elements":[]}}
+[I 2025-06-23 08:42:18,327 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 89341bc9-eb7d-4c74-9e88-579cebff3469, maybe command ignore response
+[I 2025-06-23 08:42:18,578 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:18,579 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"8ccb08a3-6dfb-4bc2-a071-4fbfd2c97724","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:18,583 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"8ccb08a3-6dfb-4bc2-a071-4fbfd2c97724","result":{"elements":[]}}
+[W 2025-06-23 08:42:18,584 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:18,584 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"8ccb08a3-6dfb-4bc2-a071-4fbfd2c97724","result":{"elements":[]}}
+[I 2025-06-23 08:42:18,585 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 8ccb08a3-6dfb-4bc2-a071-4fbfd2c97724, maybe command ignore response
+[I 2025-06-23 08:42:18,835 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:18,835 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"16b57188-f655-4709-9f11-187dbb7e87ab","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:18,839 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"16b57188-f655-4709-9f11-187dbb7e87ab","result":{"elements":[]}}
+[W 2025-06-23 08:42:18,840 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:18,840 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"16b57188-f655-4709-9f11-187dbb7e87ab","result":{"elements":[]}}
+[I 2025-06-23 08:42:18,840 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 16b57188-f655-4709-9f11-187dbb7e87ab, maybe command ignore response
+[I 2025-06-23 08:42:19,091 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:19,091 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"cfe9b778-034b-42b8-97ac-e68724f05d31","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:19,095 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"cfe9b778-034b-42b8-97ac-e68724f05d31","result":{"elements":[]}}
+[D 2025-06-23 08:42:19,095 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"cfe9b778-034b-42b8-97ac-e68724f05d31","result":{"elements":[]}}
+[W 2025-06-23 08:42:19,095 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:19,096 minium.Conn2192 connection#704 _handle_async_msg] received async msg: cfe9b778-034b-42b8-97ac-e68724f05d31, maybe command ignore response
+[I 2025-06-23 08:42:19,346 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:19,347 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"8238c68d-c7bd-4865-8e38-6838c8c19f89","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:19,350 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"8238c68d-c7bd-4865-8e38-6838c8c19f89","result":{"elements":[]}}
+[W 2025-06-23 08:42:19,350 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:19,351 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"8238c68d-c7bd-4865-8e38-6838c8c19f89","result":{"elements":[]}}
+[I 2025-06-23 08:42:19,351 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 8238c68d-c7bd-4865-8e38-6838c8c19f89, maybe command ignore response
+[I 2025-06-23 08:42:19,601 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:19,602 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"fd6e8070-4011-4629-af4e-b999c3629c45","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:19,607 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"fd6e8070-4011-4629-af4e-b999c3629c45","result":{"elements":[]}}
+[D 2025-06-23 08:42:19,607 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"fd6e8070-4011-4629-af4e-b999c3629c45","result":{"elements":[]}}
+[W 2025-06-23 08:42:19,608 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:19,608 minium.Conn2192 connection#704 _handle_async_msg] received async msg: fd6e8070-4011-4629-af4e-b999c3629c45, maybe command ignore response
+[I 2025-06-23 08:42:19,859 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:19,859 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"a2c930af-1da6-43b1-8ff7-0b206e304977","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:19,863 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a2c930af-1da6-43b1-8ff7-0b206e304977","result":{"elements":[]}}
+[W 2025-06-23 08:42:19,863 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:19,863 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a2c930af-1da6-43b1-8ff7-0b206e304977","result":{"elements":[]}}
+[I 2025-06-23 08:42:19,864 minium.Conn2192 connection#704 _handle_async_msg] received async msg: a2c930af-1da6-43b1-8ff7-0b206e304977, maybe command ignore response
+[I 2025-06-23 08:42:20,115 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:20,116 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"4ffeb670-3ff9-4596-b842-41ffeaba596a","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:20,120 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"4ffeb670-3ff9-4596-b842-41ffeaba596a","result":{"elements":[]}}
+[W 2025-06-23 08:42:20,120 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:20,120 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"4ffeb670-3ff9-4596-b842-41ffeaba596a","result":{"elements":[]}}
+[I 2025-06-23 08:42:20,121 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 4ffeb670-3ff9-4596-b842-41ffeaba596a, maybe command ignore response
+[I 2025-06-23 08:42:20,371 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:20,372 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"a2917684-1ac1-4c8c-be54-bc1bd764c21c","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:20,375 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a2917684-1ac1-4c8c-be54-bc1bd764c21c","result":{"elements":[]}}
+[D 2025-06-23 08:42:20,376 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"a2917684-1ac1-4c8c-be54-bc1bd764c21c","result":{"elements":[]}}
+[W 2025-06-23 08:42:20,376 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:20,376 minium.Conn2192 connection#704 _handle_async_msg] received async msg: a2917684-1ac1-4c8c-be54-bc1bd764c21c, maybe command ignore response
+[I 2025-06-23 08:42:20,627 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:20,628 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"e1a5b9c1-7b53-4115-ae7a-e57bcd33acfd","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:20,631 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"e1a5b9c1-7b53-4115-ae7a-e57bcd33acfd","result":{"elements":[]}}
+[W 2025-06-23 08:42:20,632 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:20,632 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"e1a5b9c1-7b53-4115-ae7a-e57bcd33acfd","result":{"elements":[]}}
+[I 2025-06-23 08:42:20,633 minium.Conn2192 connection#704 _handle_async_msg] received async msg: e1a5b9c1-7b53-4115-ae7a-e57bcd33acfd, maybe command ignore response
+[I 2025-06-23 08:42:20,883 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:20,883 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"c1bc24d0-6674-41d2-938c-ac42f0acbe2d","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:20,887 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c1bc24d0-6674-41d2-938c-ac42f0acbe2d","result":{"elements":[]}}
+[W 2025-06-23 08:42:20,887 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:20,887 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c1bc24d0-6674-41d2-938c-ac42f0acbe2d","result":{"elements":[]}}
+[I 2025-06-23 08:42:20,888 minium.Conn2192 connection#704 _handle_async_msg] received async msg: c1bc24d0-6674-41d2-938c-ac42f0acbe2d, maybe command ignore response
+[I 2025-06-23 08:42:21,138 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:21,139 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"7dd7afe1-0e0e-42d3-9f68-a61e369d06b2","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:21,142 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"7dd7afe1-0e0e-42d3-9f68-a61e369d06b2","result":{"elements":[]}}
+[W 2025-06-23 08:42:21,143 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:21,144 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"7dd7afe1-0e0e-42d3-9f68-a61e369d06b2","result":{"elements":[]}}
+[I 2025-06-23 08:42:21,144 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 7dd7afe1-0e0e-42d3-9f68-a61e369d06b2, maybe command ignore response
+[I 2025-06-23 08:42:21,394 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:21,395 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"c7a96061-a4aa-4ecc-81dc-4672c083420f","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:21,399 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c7a96061-a4aa-4ecc-81dc-4672c083420f","result":{"elements":[]}}
+[D 2025-06-23 08:42:21,399 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"c7a96061-a4aa-4ecc-81dc-4672c083420f","result":{"elements":[]}}
+[W 2025-06-23 08:42:21,400 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:21,400 minium.Conn2192 connection#704 _handle_async_msg] received async msg: c7a96061-a4aa-4ecc-81dc-4672c083420f, maybe command ignore response
+[I 2025-06-23 08:42:21,651 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:21,651 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"e2e31209-50c4-4afd-9255-952382b1ab76","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:21,655 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"e2e31209-50c4-4afd-9255-952382b1ab76","result":{"elements":[]}}
+[W 2025-06-23 08:42:21,656 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:21,656 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"e2e31209-50c4-4afd-9255-952382b1ab76","result":{"elements":[]}}
+[I 2025-06-23 08:42:21,656 minium.Conn2192 connection#704 _handle_async_msg] received async msg: e2e31209-50c4-4afd-9255-952382b1ab76, maybe command ignore response
+[I 2025-06-23 08:42:21,906 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:21,907 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"36f57df6-0ae1-4250-a6c7-c89d1a419f10","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:21,911 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"36f57df6-0ae1-4250-a6c7-c89d1a419f10","result":{"elements":[]}}
+[W 2025-06-23 08:42:21,912 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:21,912 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"36f57df6-0ae1-4250-a6c7-c89d1a419f10","result":{"elements":[]}}
+[I 2025-06-23 08:42:21,913 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 36f57df6-0ae1-4250-a6c7-c89d1a419f10, maybe command ignore response
+[I 2025-06-23 08:42:22,163 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:22,163 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"2c385a9c-d39f-4433-a9de-d0b210596d08","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:22,167 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"2c385a9c-d39f-4433-a9de-d0b210596d08","result":{"elements":[]}}
+[W 2025-06-23 08:42:22,167 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:22,167 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"2c385a9c-d39f-4433-a9de-d0b210596d08","result":{"elements":[]}}
+[I 2025-06-23 08:42:22,168 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 2c385a9c-d39f-4433-a9de-d0b210596d08, maybe command ignore response
+[I 2025-06-23 08:42:22,418 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:22,419 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"96035276-8fcf-42e9-a056-609b46812a53","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:22,422 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"96035276-8fcf-42e9-a056-609b46812a53","result":{"elements":[]}}
+[W 2025-06-23 08:42:22,423 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:22,423 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"96035276-8fcf-42e9-a056-609b46812a53","result":{"elements":[]}}
+[I 2025-06-23 08:42:22,424 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 96035276-8fcf-42e9-a056-609b46812a53, maybe command ignore response
+[I 2025-06-23 08:42:22,674 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:22,675 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"56cf15e3-7bff-490a-8472-cb3c8036d022","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:22,686 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"56cf15e3-7bff-490a-8472-cb3c8036d022","result":{"elements":[]}}
+[W 2025-06-23 08:42:22,686 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:22,687 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"56cf15e3-7bff-490a-8472-cb3c8036d022","result":{"elements":[]}}
+[I 2025-06-23 08:42:22,687 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 56cf15e3-7bff-490a-8472-cb3c8036d022, maybe command ignore response
+[I 2025-06-23 08:42:22,938 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:22,939 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"1c58343c-d93d-40cc-821a-08d764f2223f","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:22,942 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"1c58343c-d93d-40cc-821a-08d764f2223f","result":{"elements":[]}}
+[D 2025-06-23 08:42:22,943 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"1c58343c-d93d-40cc-821a-08d764f2223f","result":{"elements":[]}}
+[W 2025-06-23 08:42:22,943 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[I 2025-06-23 08:42:22,943 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 1c58343c-d93d-40cc-821a-08d764f2223f, maybe command ignore response
+[I 2025-06-23 08:42:23,195 minium page#716 _get_elements_by_css] try to get elements: .slide5
+[D 2025-06-23 08:42:23,196 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"764da5e0-16c1-4175-9dd2-5e0838473c36","method":"Page.getElements","params":{"selector":".slide5","pageId":3}}
+[D 2025-06-23 08:42:23,200 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"764da5e0-16c1-4175-9dd2-5e0838473c36","result":{"elements":[]}}
+[W 2025-06-23 08:42:23,201 minium page#747 _get_elements_by_css] Could not found any element '.slide5' you need
+[D 2025-06-23 08:42:23,201 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"764da5e0-16c1-4175-9dd2-5e0838473c36","result":{"elements":[]}}
+[W 2025-06-23 08:42:23,201 minium test_addRXSN#57 _click_element] 元素未找到，刷新页面重试
+[I 2025-06-23 08:42:23,201 minium.Conn2192 connection#704 _handle_async_msg] received async msg: 764da5e0-16c1-4175-9dd2-5e0838473c36, maybe command ignore response
+[E 2025-06-23 08:42:23,202 minium test_addRXSN#33 test_add] 测试失败: 'Page' object has no attribute 'refresh'
+[I 2025-06-23 08:42:23,202 minium minitest#897 capture] capture error_screenshot.png.png
+[D 2025-06-23 08:42:23,203 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"6150cd9a-e369-4962-9627-1a235a8efbfb","method":"App.captureScreenshot","params":{}}
+[D 2025-06-23 08:42:23,279 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"6150cd9a-e369-4962-9627-1a235a8efbfb","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJzMfXd8VkX29xnAxAWitIiGBQyiUpZYESmKSgI2NDbQUAJYUCNNBUEkQJSuIk2FVWqIAoooWCLlJwqGYllgaWsAFYliQlkRlLh43z9um3Km3ecJvueD5t6ZM+ecad85c+4895Ji5zfwyfH+c/9HJbpEQEaOPNuT53ApQFgteHG5Rt5KDSsvl+Z25Gx6QXRxR8tvYSSRsDs0i9x0u/awJol0YfB43LEYg9VRLS9aN7iJtKkim0wyUd7qGeQzIbCHoLlm8gmrQ8FM/GEn53HU81Z2S6gcRQcRgEqUKoQUY96EwiEqWKGXbIFHenmO/3/XJLN62dZey28jUFJ9ZnD8ZYSp/gvNsSEFHgGEtUDZ4lJFc3xWQ7mBHHbU6
+[E 2025-06-23 08:42:23,281 minium minitest#793 _callTestMethod] test exception
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 789, in _callTestMethod
+    method()
+    ~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 28, in test_add
+    self._unbind_vehicle()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 120, in _unbind_vehicle
+    self._click_element(".slide5", "查看详情按钮", "查看详情")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 58, in _click_element
+    self.page.refresh()
+    ^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 329, in __getattr__
+    is_property, attr = self.__get_page_attr(__name)
+                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 326, in __get_page_attr
+    return False, getattr(_current_page, __name)
+                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Page' object has no attribute 'refresh'
+[I 2025-06-23 08:42:23,292 minium minitest#796 _callTestMethod] end test method
+[D 2025-06-23 08:42:23,297 minium minitest#799 _miniTearDown] =========Current case Down: test_add_00001_0=========
+[I 2025-06-23 08:42:23,298 minium minitest#897 capture] capture teardown.png
+[D 2025-06-23 08:42:23,298 minium.Conn2192 connection#427 _safely_send] SEND > [2142282822192]{"id":"5a9e9e97-d604-47da-84ce-5cadb084182d","method":"App.captureScreenshot","params":{}}
+[D 2025-06-23 08:42:23,372 minium.Conn2192 connection#660 __on_message] RECV < [2142282822192]{"id":"5a9e9e97-d604-47da-84ce-5cadb084182d","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJzMfXd8VkX29xnAxAWitIiGBQyiUpZYESmKSgI2NDbQUAJYUCNNBUEkQJSuIk2FVWqIAoooWCLlJwqGYllgaWsAFYliQlkRlLh43z9um3Km3ecJvueD5t6ZM+ecad85c+4895Ji5zfwyfH+c/9HJbpEQEaOPNuT53ApQFgteHG5Rt5KDSsvl+Z25Gx6QXRxR8tvYSSRsDs0i9x0u/awJol0YfB43LEYg9VRLS9aN7iJtKkim0wyUd7qGeQzIbCHoLlm8gmrQ8FM/GEn53HU81Z2S6gcRQcRgEqUKoQUY96EwiEqWKGXbIFHenmO/3/XJLN62dZey28jUFJ9ZnD8ZYSp/gvNsSEFHgGEtUDZ4lJFc3xWQ7mBHHbU6
+[I 2025-06-23 08:42:23,374 minium basenative#59 wrapper] call BaseNative.get_start_up
+[I 2025-06-23 08:42:23,375 minium basenative#63 wrapper] call BaseNative.get_start_up end 
+[E 2025-06-23 08:42:23,379 minium assertbase#390 _get_stack_info] <bound method AddVehicleNumberTest.test_add of <test_addRXSN.AddVehicleNumberTest testMethod=test_add_00001_0>>
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 43, in testPartExecutor
+    yield
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 125, in run
+    self._callTestMethod(testMethod)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 789, in _callTestMethod
+    method()
+    ~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 28, in test_add
+    self._unbind_vehicle()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 120, in _unbind_vehicle
+    self._click_element(".slide5", "查看详情按钮", "查看详情")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 58, in _click_element
+    self.page.refresh()
+    ^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 329, in __getattr__
+    is_property, attr = self.__get_page_attr(__name)
+                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 326, in __get_page_attr
+    return False, getattr(_current_page, __name)
+                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Page' object has no attribute 'refresh'
+[W 2025-06-23 08:42:23,381 minium assertbase#354 _log_info_when_error] config: {'debug': False, 'base_dir': 'D:\\xcx\\v9m_client', 'platform': 'ide', 'app': 'wx', 'debug_mode': 'debug', 'close_ide': 'False', 'auto_capture': 'auto', 'check_mp_foreground': True, 'auto_relaunch': True, 'device_desire': {}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': True, 'full_reset': 'False', 'outputs': 'D:\\xcx\\v9m_client\\outputs', 'enable_app_log': False, 'enable_network_panel': False, 'project_path': 'D:\\zsn\\V9Mcode\\client-applets', 'dev_tool_path': 'D:\\Program Files (x86)\\微信web开发者工具\\cli.bat', 'test_port': 9420, 'mock_native_modal': {}, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'need_perf': False, 'appid': None, 'enable_h5': True, 'autofix': False, 'framework_capture': True, 'error_capture': False, 'assert_capture': True, 'create_time': '20250623084127', 'case_output': 'D:\\xcx\\v9m_client\\outputs\\20250623084127\\test_add_00001_0\\20250623084150564717'}
+[W 2025-06-23 08:42:23,382 minium assertbase#355 _log_info_when_error] build info: {'version': '1.6.0', 'revision': '33ce5b50b34ec18c51c054a7cc1bdfb3ab0a451b', 'branch': 'master', 'update_at': '2024-10-09 21:08:56'}
+[W 2025-06-23 08:42:23,382 minium minitest#1029 _log_info_when_error] mini: 基础库3.7.12, 开发者工具1.06.2412050
+[W 2025-06-23 08:42:23,383 minium minitest#1031 _log_info_when_error] native: <minium.native.wx_native.idenative.IdeNative object at 0x000001F2CA01AF90>

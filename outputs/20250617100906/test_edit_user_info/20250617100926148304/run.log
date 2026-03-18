@@ -1,0 +1,67 @@
+[E 2025-06-17 10:09:26,157 minium assertbase#308 _get_error_info] self._outcome is None, maybe a class error
+[E 2025-06-17 10:09:26,162 minium assertbase#390 _get_stack_info] <bound method MiniTest._miniClassSetUp of <class 'demo2.UserInfoEditTest'>>
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 38, in __getattr__
+    return self[name]
+           ~~~~^^^^^^
+KeyError: 'SDKVersion'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 839, in connect_dev_tool
+    self._get_dev_tool_info()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 233, in _get_dev_tool_info
+    self.sdk_version = Version(result.SDKVersion)
+                               ^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 40, in __getattr__
+    raise MiniNotAttributeError(name)
+minium.framework.exception.MiniNotAttributeError: SDKVersion
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 793, in launch_dev_tool
+    self.connect_dev_tool(is_port_in_use)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 851, in connect_dev_tool
+    raise MiniConnectError(
+        "three times try to connect Dev tool has all fail ..."
+    )
+minium.framework.exception.MiniConnectError: three times try to connect Dev tool has all fail ...
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\suite.py", line 64, in _handleClassSetUp
+    _miniClassSetUp()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 334, in _miniClassSetUp
+    native, mini, miniprogram = init_miniprogram(cls.CONFIG)
+                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 204, in init_miniprogram
+    mini = get_minium(cfg)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 164, in get_minium
+    g_minium = minium.miniprogram.get_minium_driver(conf=cfg, native=g_native)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\__init__.py", line 28, in get_minium_driver
+    return APP[application](conf, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 160, in __init__
+    self.launch_weapp()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 635, in launch_weapp
+    self.launch_dev_tool()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\wx_minium.py", line 814, in launch_dev_tool
+    raise MiniLaunchError(err_msg) from e
+minium.framework.exception.MiniLaunchError: Error: Port 9420 is in use (code 10)
+[W 2025-06-17 10:09:26,168 minium assertbase#354 _log_info_when_error] config: {'debug': False, 'base_dir': 'D:\\xcx\\v9m_client', 'platform': 'ide', 'app': 'wx', 'debug_mode': 'debug', 'close_ide': 'False', 'auto_capture': 'auto', 'check_mp_foreground': True, 'auto_relaunch': True, 'device_desire': {}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': True, 'full_reset': 'False', 'outputs': 'D:\\xcx\\v9m_client\\outputs', 'enable_app_log': False, 'enable_network_panel': False, 'project_path': 'D:\\zsn\\V9Mcode\\client-applets', 'dev_tool_path': 'D:\\Program Files (x86)\\微信web开发者工具\\cli.bat', 'test_port': 9420, 'mock_native_modal': {}, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'need_perf': False, 'appid': None, 'enable_h5': True, 'autofix': False, 'framework_capture': True, 'error_capture': False, 'assert_capture': True, 'create_time': '20250617100906', 'case_output': 'D:\\xcx\\v9m_client\\outputs\\20250617100906\\test_edit_user_info\\20250617100926148304'}
+[W 2025-06-17 10:09:26,169 minium assertbase#355 _log_info_when_error] build info: {'version': '1.6.0', 'revision': '33ce5b50b34ec18c51c054a7cc1bdfb3ab0a451b', 'branch': 'master', 'update_at': '2024-10-09 21:08:56'}
+[E 2025-06-17 10:09:26,169 minium utils#166 wrapper] catch error: 'UserInfoEditTest' object has no attribute 'autofix_info'

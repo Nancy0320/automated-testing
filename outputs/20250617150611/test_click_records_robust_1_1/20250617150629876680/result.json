@@ -1,0 +1,544 @@
+{
+    "case_name": "test_click_records_robust_1_1",
+    "run_time": "20250617 15:06:29",
+    "test_type": "ChargingRecordTest",
+    "case_doc": "\u5065\u58ee\u7248\uff1a\u70b9\u51fb\u8bb0\u5f55\u5e76\u5904\u7406\u9875\u9762\u9500\u6bc1\u95ee\u9898",
+    "success": true,
+    "failures": "",
+    "errors": "",
+    "start_timestamp": 1750143990.3231273,
+    "is_failure": false,
+    "is_error": false,
+    "module": "D:.xcx.v9m_client.test_power_record",
+    "package": "test_power_record",
+    "failed_line_num": -1,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "",
+    "error_value": "",
+    "error_extra_info": "",
+    "error_stages": [],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750143990,
+            "datetime": "2025-06-17 15:06:30",
+            "use_region": false
+        },
+        {
+            "name": "assertIsNotNone-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertIsNotNone-success.png",
+            "ts": 1750143998,
+            "datetime": "2025-06-17 15:06:38",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertEqual-success.png",
+            "ts": 1750143998,
+            "datetime": "2025-06-17 15:06:38",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed.png",
+            "ts": 1750144003,
+            "datetime": "2025-06-17 15:06:43",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150652266289.png",
+            "ts": 1750144012,
+            "datetime": "2025-06-17 15:06:52",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150700725917.png",
+            "ts": 1750144020,
+            "datetime": "2025-06-17 15:07:00",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150709593375.png",
+            "ts": 1750144029,
+            "datetime": "2025-06-17 15:07:09",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150718063987.png",
+            "ts": 1750144038,
+            "datetime": "2025-06-17 15:07:18",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150727625800.png",
+            "ts": 1750144047,
+            "datetime": "2025-06-17 15:07:27",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150736057166.png",
+            "ts": 1750144056,
+            "datetime": "2025-06-17 15:07:36",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150744476525.png",
+            "ts": 1750144064,
+            "datetime": "2025-06-17 15:07:44",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150752869463.png",
+            "ts": 1750144072,
+            "datetime": "2025-06-17 15:07:52",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150801501546.png",
+            "ts": 1750144081,
+            "datetime": "2025-06-17 15:08:01",
+            "use_region": false
+        },
+        {
+            "name": "assertIsNotNone-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertIsNotNone-success_150810189642.png",
+            "ts": 1750144090,
+            "datetime": "2025-06-17 15:08:10",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertEqual-success_150810346049.png",
+            "ts": 1750144090,
+            "datetime": "2025-06-17 15:08:10",
+            "use_region": false
+        },
+        {
+            "name": "assertIsNotNone-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertIsNotNone-success_150815608790.png",
+            "ts": 1750144095,
+            "datetime": "2025-06-17 15:08:15",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertEqual-success_150815749877.png",
+            "ts": 1750144095,
+            "datetime": "2025-06-17 15:08:15",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150821058398.png",
+            "ts": 1750144101,
+            "datetime": "2025-06-17 15:08:21",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150830652500.png",
+            "ts": 1750144110,
+            "datetime": "2025-06-17 15:08:30",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150839168521.png",
+            "ts": 1750144119,
+            "datetime": "2025-06-17 15:08:39",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150847556573.png",
+            "ts": 1750144127,
+            "datetime": "2025-06-17 15:08:47",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150856004148.png",
+            "ts": 1750144136,
+            "datetime": "2025-06-17 15:08:56",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150904414911.png",
+            "ts": 1750144144,
+            "datetime": "2025-06-17 15:09:04",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150912822185.png",
+            "ts": 1750144152,
+            "datetime": "2025-06-17 15:09:12",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150921226342.png",
+            "ts": 1750144161,
+            "datetime": "2025-06-17 15:09:21",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150929648182.png",
+            "ts": 1750144169,
+            "datetime": "2025-06-17 15:09:29",
+            "use_region": false
+        },
+        {
+            "name": "assertIn-failed",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\assertIn-failed_150938068579.png",
+            "ts": 1750144178,
+            "datetime": "2025-06-17 15:09:38",
+            "use_region": false
+        },
+        {
+            "name": "assertIsNotNone-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertIsNotNone-success_150946447575.png",
+            "ts": 1750144186,
+            "datetime": "2025-06-17 15:09:46",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertEqual-success_150946698959.png",
+            "ts": 1750144187,
+            "datetime": "2025-06-17 15:09:47",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/power_record/power_record",
+            "path": "images\\teardown.png",
+            "ts": 1750144189,
+            "datetime": "2025-06-17 15:09:49",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertIsNotNone",
+            "ret": true,
+            "msg": null,
+            "img": "assertIsNotNone-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150644.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150652.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150700.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150709.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150718.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150727.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150736.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150744.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150753.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150801.wxml"
+        },
+        {
+            "name": "assertIsNotNone",
+            "ret": true,
+            "msg": null,
+            "img": "assertIsNotNone-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertIsNotNone",
+            "ret": true,
+            "msg": null,
+            "img": "assertIsNotNone-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150821.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150830.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150839.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150847.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150856.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150904.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150912.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150921.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150929.wxml"
+        },
+        {
+            "name": "assertIn",
+            "ret": false,
+            "msg": "'\u5145\u7535\u8be6\u60c5' not found in '\u5145\u7535' : \u8be6\u60c5\u9875\u6807\u9898\u9519\u8bef",
+            "img": "assertIn-failed",
+            "wxml": "17150938.wxml"
+        },
+        {
+            "name": "assertIsNotNone",
+            "ret": true,
+            "msg": null,
+            "img": "assertIsNotNone-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750144189.3228817,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    @data(1)  # \u51cf\u5c11\u5faa\u73af\u6b21\u6570\u4fbf\u4e8e\u8c03\u8bd5\n",
+            "    def test_click_records_robust(self, loop_count):\n",
+            "        \"\"\"\u5065\u58ee\u7248\uff1a\u70b9\u51fb\u8bb0\u5f55\u5e76\u5904\u7406\u9875\u9762\u9500\u6bc1\u95ee\u9898\"\"\"\n",
+            "        self.logger.info(f\"\u5f00\u59cb\u7b2c {loop_count}/3 \u6b21\u5faa\u73af\")\n",
+            "\n",
+            "        # \u5bfc\u822a\u5230\u5145\u7535\u8bb0\u5f55\u9875\u9762\n",
+            "        self._navigate_and_verify()\n",
+            "\n",
+            "        # \u5207\u6362\u5e76\u5904\u7406\u6bcf\u4e2a\u9009\u9879\u5361\n",
+            "        for tab_index in range(self._get_tab_count()):\n",
+            "            tab_name = self._get_tab_name(tab_index)\n",
+            "            self._switch_to_tab(tab_index, tab_name)\n",
+            "\n",
+            "            # \u70b9\u51fb\u5f53\u524d\u9009\u9879\u5361\u4e0b\u7684\u6240\u6709\u8bb0\u5f55\n",
+            "            self._click_records_in_tab(tab_name)\n",
+            "\n",
+            "        self.logger.info(f\"\u7b2c {loop_count}/3 \u6b21\u5faa\u73af\u7ed3\u675f\\n\")\n"
+        ],
+        "start": 8
+    },
+    "filename": "result.json"
+}

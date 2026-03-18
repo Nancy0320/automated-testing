@@ -1,0 +1,142 @@
+{
+    "case_name": "test_payment_flow",
+    "run_time": "20250617 10:58:38",
+    "test_type": "RechargePageTest",
+    "case_doc": "\u6d4b\u8bd5\u5b8c\u6574\u652f\u4ed8\u6d41\u7a0b\uff08\u4fee\u590d\u65b9\u6cd5\u6302\u94a9\u95ee\u9898\uff09",
+    "success": false,
+    "failures": "",
+    "errors": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 121, in run\n    self._callSetUp()\n    ~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\unittest\\case.py\", line 603, in _callSetUp\n    self.setUp()\n    ~~~~~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 20, in setUp\n    self._wait_for_data_loaded()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 33, in _wait_for_data_loaded\n    self.page.wait_for_element(\".guanggao image\", timeout=8)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\miniprogram\\base_driver\\app.py\", line 329, in __getattr__\n    is_property, attr = self.__get_page_attr(__name)\n                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\miniprogram\\base_driver\\app.py\", line 326, in __get_page_attr\n    return False, getattr(_current_page, __name)\n                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Page' object has no attribute 'wait_for_element'\n",
+    "start_timestamp": 1750129118.9421895,
+    "is_failure": false,
+    "is_error": true,
+    "module": "D:.xcx.v9m_client.demo2",
+    "package": "demo2",
+    "failed_line_num": 20,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AttributeError",
+    "error_value": "'Page' object has no attribute 'wait_for_element'",
+    "error_extra_info": "",
+    "error_stages": [
+        "setUp"
+    ],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750129118,
+            "datetime": "2025-06-17 10:58:38",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success.png",
+            "ts": 1750129122,
+            "datetime": "2025-06-17 10:58:42",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\teardown.png",
+            "ts": 1750129123,
+            "datetime": "2025-06-17 10:58:43",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750129123.0472028,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    def setUp(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u524d\u51c6\u5907\"\"\"\n",
+            "        # \u5bfc\u822a\u5230\u5145\u503c\u9875\u9762\n",
+            "        self.app.redirect_to(\"/page/online_recharge/online_recharge\")\n",
+            "        self.page.wait_for(3)  # \u7b49\u5f85\u9875\u9762\u52a0\u8f7d\n",
+            "\n",
+            "        # \u9a8c\u8bc1\u9875\u9762\u662f\u5426\u6210\u529f\u52a0\u8f7d\n",
+            "        self.assertTrue(self.page.element_is_exists(\".conBox\"), \"\u5145\u503c\u9875\u9762\u52a0\u8f7d\u5931\u8d25\")\n",
+            "\n",
+            "        # \u7b49\u5f85\u6570\u636e\u52a0\u8f7d\u5b8c\u6210\n",
+            "        self._wait_for_data_loaded()\n",
+            "\n",
+            "        # \u521d\u59cb\u5316\u6d4b\u8bd5\u6570\u636e\n",
+            "        self.test_data = {\n",
+            "            \"vip_card_types\": [\"\u4f53\u9a8c\u5361\", \"\u5305\u6708\u5361\", \"\u5145\u503c\u5361\"],\n",
+            "            \"expected_adv_exists\": True,  # \u9884\u671f\u5e7f\u544a\u5b58\u5728\n",
+            "            \"expected_card_count\": 3  # \u9884\u671f\u5361\u7c7b\u578b\u6570\u91cf\n",
+            "        }\n"
+        ],
+        "start": 10
+    },
+    "filename": "result.json"
+}

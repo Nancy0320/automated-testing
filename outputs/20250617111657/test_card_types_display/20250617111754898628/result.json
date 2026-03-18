@@ -1,0 +1,200 @@
+{
+    "case_name": "test_card_types_display",
+    "run_time": "20250617 11:17:54",
+    "test_type": "RechargePageTest",
+    "case_doc": "\u6d4b\u8bd5\u4e0d\u540c\u7c7b\u578b\u5361\u7684\u663e\u793a",
+    "success": false,
+    "failures": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo.py\", line 82, in test_card_types_display\n    self.assertRegex(price_element.text, r'^\\d+(\\.\\d{1,2})?$', \"\u4ef7\u683c\u683c\u5f0f\u4e0d\u6b63\u786e\")\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\assertbase.py\", line 60, in hook_assert\n    return src(self, *args, **kwargs)\nAssertionError: Regex didn't match: '^\\\\d+(\\\\.\\\\d{1,2})?$' not found in '\u00a50.03' : \u4ef7\u683c\u683c\u5f0f\u4e0d\u6b63\u786e\n",
+    "errors": "",
+    "start_timestamp": 1750130275.095608,
+    "is_failure": true,
+    "is_error": false,
+    "module": "D:.xcx.v9m_client.demo",
+    "package": "demo",
+    "failed_line_num": 82,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AssertionError",
+    "error_value": "Regex didn't match: '^\\\\d+(\\\\.\\\\d{1,2})?$' not found in '\u00a50.03' : \u4ef7\u683c\u683c\u5f0f\u4e0d\u6b63\u786e",
+    "error_extra_info": "",
+    "error_stages": [
+        "testMethod"
+    ],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750130275,
+            "datetime": "2025-06-17 11:17:55",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success.png",
+            "ts": 1750130279,
+            "datetime": "2025-06-17 11:17:59",
+            "use_region": false
+        },
+        {
+            "name": "assertGreater-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertGreater-success.png",
+            "ts": 1750130287,
+            "datetime": "2025-06-17 11:18:07",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success_111807382960.png",
+            "ts": 1750130287,
+            "datetime": "2025-06-17 11:18:07",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success_111807554292.png",
+            "ts": 1750130287,
+            "datetime": "2025-06-17 11:18:07",
+            "use_region": false
+        },
+        {
+            "name": "assertRegex-failed",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertRegex-failed.png",
+            "ts": 1750130287,
+            "datetime": "2025-06-17 11:18:07",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\teardown.png",
+            "ts": 1750130289,
+            "datetime": "2025-06-17 11:18:09",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertGreater",
+            "ret": true,
+            "msg": null,
+            "img": "assertGreater-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertRegex",
+            "ret": false,
+            "msg": "Regex didn't match: '^\\\\d+(\\\\.\\\\d{1,2})?$' not found in '\u00a50.03' : \u4ef7\u683c\u683c\u5f0f\u4e0d\u6b63\u786e",
+            "img": "assertRegex-failed",
+            "wxml": "17111807.wxml"
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750130289.1147873,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    def test_card_types_display(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u4e0d\u540c\u7c7b\u578b\u5361\u7684\u663e\u793a\"\"\"\n",
+            "        # \u83b7\u53d6\u6240\u6709\u5361\u7247\n",
+            "        card_elements = self.page.get_elements(\".p21\")\n",
+            "        self.assertGreater(len(card_elements), 0, \"\u672a\u627e\u5230\u4efb\u4f55\u5361\u7247\")\n",
+            "\n",
+            "        # \u9a8c\u8bc1\u5361\u7247\u57fa\u672c\u4fe1\u606f\n",
+            "        for card in card_elements:\n",
+            "            price_element = card.get_element(\".p23, .p24, .p244\")\n",
+            "            title_element = card.get_element(\".p25, .p255, .p27\")\n",
+            "\n",
+            "            self.assertTrue(price_element.text, \"\u5361\u7247\u4ef7\u683c\u4e3a\u7a7a\")\n",
+            "            self.assertTrue(title_element.text, \"\u5361\u7247\u6807\u9898\u4e3a\u7a7a\")\n",
+            "            self.assertRegex(price_element.text, r'^\\d+(\\.\\d{1,2})?$', \"\u4ef7\u683c\u683c\u5f0f\u4e0d\u6b63\u786e\")\n",
+            "\n",
+            "        self.logger.info(\"\u5361\u7247\u7c7b\u578b\u663e\u793a\u6d4b\u8bd5\u6210\u529f\")\n"
+        ],
+        "start": 69
+    },
+    "filename": "result.json"
+}

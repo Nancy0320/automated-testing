@@ -1,0 +1,148 @@
+{
+    "case_name": "test_enter_detail_page_1_\u5df2\u7ed3\u675f",
+    "run_time": "20250617 15:03:53",
+    "test_type": "ChargingRecordTest",
+    "case_doc": "\u7ec8\u6781\u7248\uff1a\u786e\u4fdd\u8fdb\u5165\u5145\u7535\u8be6\u60c5\u9875\u5e76\u65ad\u8a00",
+    "success": false,
+    "failures": "",
+    "errors": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\ddt.py\", line 221, in wrapper\n    return func(self, *args, **kwargs)\n  File \"D:\\xcx\\v9m_client\\test_power_record2.py\", line 25, in test_enter_detail_page\n    self._assert_in_detail_page()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\test_power_record2.py\", line 90, in _assert_in_detail_page\n    self.fail(\"\u672a\u8fdb\u5165\u8be6\u60c5\u9875\")\n    ~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: \u672a\u8fdb\u5165\u8be6\u60c5\u9875\n",
+    "start_timestamp": 1750143834.0654044,
+    "is_failure": false,
+    "is_error": true,
+    "module": "D:.xcx.v9m_client.test_power_record2",
+    "package": "test_power_record2",
+    "failed_line_num": 25,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AssertionError",
+    "error_value": "\u672a\u8fdb\u5165\u8be6\u60c5\u9875",
+    "error_extra_info": "",
+    "error_stages": [
+        "testMethod"
+    ],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750143834,
+            "datetime": "2025-06-17 15:03:54",
+            "use_region": false
+        },
+        {
+            "name": "assertGreater-success",
+            "url": "/page/power_record/power_record",
+            "path": "images\\assertGreater-success.png",
+            "ts": 1750143844,
+            "datetime": "2025-06-17 15:04:04",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/power_detail/power_detail",
+            "path": "images\\teardown.png",
+            "ts": 1750143854,
+            "datetime": "2025-06-17 15:04:14",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertGreater",
+            "ret": true,
+            "msg": null,
+            "img": "assertGreater-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750143854.6999426,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    @data(\"\u5df2\u7ed3\u675f\")  # \u53ea\u6d4b\u8bd5\u4e00\u4e2a\u9009\u9879\u5361\u4fbf\u4e8e\u8c03\u8bd5\n",
+            "    def test_enter_detail_page(self, tab_name):\n",
+            "        \"\"\"\u7ec8\u6781\u7248\uff1a\u786e\u4fdd\u8fdb\u5165\u5145\u7535\u8be6\u60c5\u9875\u5e76\u65ad\u8a00\"\"\"\n",
+            "        self.logger.info(f\"\u5f00\u59cb\u6d4b\u8bd5 {tab_name} \u9009\u9879\u5361\")\n",
+            "\n",
+            "        # \u5bfc\u822a\u5230\u5145\u7535\u8bb0\u5f55\u9875\u9762\n",
+            "        self.app.redirect_to(\"/page/power_record/power_record\")\n",
+            "        self.page.wait_for(4)  # \u589e\u52a0\u7b49\u5f85\u65f6\u95f4\n",
+            "        self._verify_page_loaded()\n",
+            "\n",
+            "        # \u5207\u6362\u5230\u76ee\u6807\u9009\u9879\u5361\n",
+            "        self._switch_to_tab(tab_name)\n",
+            "\n",
+            "        # \u70b9\u51fb\u7b2c\u4e00\u6761\u8bb0\u5f55\u8fdb\u5165\u8be6\u60c5\u9875\n",
+            "        self._click_first_record(tab_name)\n",
+            "\n",
+            "        # \u65ad\u8a00\u5e76\u622a\u56fe\u8be6\u60c5\u9875\uff08\u589e\u5f3a\u7b49\u5f85\u673a\u5236\uff09\n",
+            "        self._assert_in_detail_page()\n",
+            "        self._take_screenshot(\"charging_detail\")\n",
+            "\n",
+            "        # \u8fd4\u56de\u8bb0\u5f55\u9875\n",
+            "        self._return_to_record_page()\n",
+            "\n",
+            "        self.logger.info(\"\u6d4b\u8bd5\u5b8c\u6210\")\n"
+        ],
+        "start": 8
+    },
+    "filename": "result.json"
+}

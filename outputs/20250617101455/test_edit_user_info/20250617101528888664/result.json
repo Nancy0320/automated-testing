@@ -1,0 +1,250 @@
+{
+    "case_name": "test_edit_user_info",
+    "run_time": "20250617 10:15:28",
+    "test_type": "UserInfoEditTest",
+    "case_doc": "\u6d4b\u8bd5\u7f16\u8f91\u7528\u6237\u4fe1\u606f\u5168\u6d41\u7a0b",
+    "success": true,
+    "failures": "",
+    "errors": "",
+    "start_timestamp": 1750126529.2990346,
+    "is_failure": false,
+    "is_error": false,
+    "module": "D:.xcx.v9m_client.demo2",
+    "package": "demo2",
+    "failed_line_num": -1,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "",
+    "error_value": "",
+    "error_extra_info": "",
+    "error_stages": [],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750126529,
+            "datetime": "2025-06-17 10:15:29",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-success.png",
+            "ts": 1750126533,
+            "datetime": "2025-06-17 10:15:33",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertTrue-success.png",
+            "ts": 1750126534,
+            "datetime": "2025-06-17 10:15:34",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-success_101534822108.png",
+            "ts": 1750126534,
+            "datetime": "2025-06-17 10:15:34",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertTrue-success_101536187066.png",
+            "ts": 1750126536,
+            "datetime": "2025-06-17 10:15:36",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-success_101536311445.png",
+            "ts": 1750126536,
+            "datetime": "2025-06-17 10:15:36",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertTrue-success_101538520902.png",
+            "ts": 1750126538,
+            "datetime": "2025-06-17 10:15:38",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-success_101547808903.png",
+            "ts": 1750126547,
+            "datetime": "2025-06-17 10:15:47",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-success_101547888999.png",
+            "ts": 1750126547,
+            "datetime": "2025-06-17 10:15:47",
+            "use_region": false
+        },
+        {
+            "name": "assertEqual-success",
+            "url": "/page/update_info/update_info",
+            "path": "images\\assertEqual-success_101547967785.png",
+            "ts": 1750126548,
+            "datetime": "2025-06-17 10:15:48",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/update_info/update_info",
+            "path": "images\\teardown.png",
+            "ts": 1750126548,
+            "datetime": "2025-06-17 10:15:48",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750126548.0985622,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    @data(*range(2))\n",
+            "    def test_edit_user_info(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u7f16\u8f91\u7528\u6237\u4fe1\u606f\u5168\u6d41\u7a0b\"\"\"\n",
+            "        self._change_nickname(self.test_nickname)\n",
+            "        self._select_gender(self.test_gender)\n",
+            "        self._select_age(self.test_age)\n",
+            "        self._submit_form()\n",
+            "        self._verify_changes()\n"
+        ],
+        "start": 34
+    },
+    "filename": "result.json"
+}

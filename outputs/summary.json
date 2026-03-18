@@ -1,0 +1,20 @@
+{
+    "test_num": 1,
+    "errors": [
+        {
+            "module": "AddVehicleNumberTest",
+            "error_type": "test_case",
+            "case_name": "test_add_00001_0",
+            "exception": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\ddt.py\", line 221, in wrapper\n    return func(self, *args, **kwargs)\n  File \"D:\\xcx\\v9m_client\\test_addRXSN.py\", line 28, in test_add\n    self._unbind_vehicle()\n    ~~~~~~~~~~~~~~~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\test_addRXSN.py\", line 120, in _unbind_vehicle\n    self._click_element(\".slide5\", \"\u67e5\u770b\u8be6\u60c5\u6309\u94ae\", \"\u67e5\u770b\u8be6\u60c5\")\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\test_addRXSN.py\", line 69, in _click_element\n    raise Exception(f\"\u672a\u627e\u5230{element_name}\")\nException: \u672a\u627e\u5230\u67e5\u770b\u8be6\u60c5\u6309\u94ae\n"
+        },
+        {
+            "module": "AddVehicleNumberTest",
+            "error_type": "test_case",
+            "case_name": "test_add_00001_0",
+            "exception": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\ddt.py\", line 221, in wrapper\n    return func(self, *args, **kwargs)\n  File \"D:\\xcx\\v9m_client\\test_addRXSN.py\", line 28, in test_add\n    self._unbind_vehicle()\n    ~~~~~~~~~~~~~~~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\test_addRXSN.py\", line 120, in _unbind_vehicle\n    self._click_element(\".slide5\", \"\u67e5\u770b\u8be6\u60c5\u6309\u94ae\", \"\u67e5\u770b\u8be6\u60c5\")\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\test_addRXSN.py\", line 69, in _click_element\n    raise Exception(f\"\u672a\u627e\u5230{element_name}\")\nException: \u672a\u627e\u5230\u67e5\u770b\u8be6\u60c5\u6309\u94ae\n"
+        }
+    ],
+    "failures": [],
+    "class_errors": [],
+    "class_failures": []
+}

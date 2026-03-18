@@ -1,0 +1,64 @@
+[I 2025-06-17 10:56:54,389 minium minitest#432 _miniSetUp] =========Current case: test_ad_click=========
+[I 2025-06-17 10:56:54,390 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.demo2, case info: RechargePageTest.test_ad_click
+[I 2025-06-17 10:56:54,391 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-17 10:56:54,392 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-17 10:56:54,393 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-17 10:56:54,394 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-17 10:56:54,395 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-17 10:56:54,396 minium.Conn4112 connection#427 _safely_send] SEND > [2390671354112]{"id":"c5f92f7d-fee1-49da-a41b-e1f407ea7087","method":"App.callWxMethod","params":{"method":"getLaunchOptionsSync","args":[]}}
+[D 2025-06-17 10:56:54,400 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"id":"c5f92f7d-fee1-49da-a41b-e1f407ea7087","result":{"result":{"path":"page/index/index","query":{},"scene":1001,"referrerInfo":{},"mode":"default","apiCategory":"default"}}}
+[D 2025-06-17 10:56:54,402 minium.Conn4112 connection#427 _safely_send] ASYNC_SEND > [2390671354112]{"id":"16e3cb6b-3553-4ec6-93b7-d82c24675c1e","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 10:56:54,407 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 10:56:54,627 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/index/index","query":{},"openType":"switchTab","timeStamp":1750129014624,"webviewId":1,"routeEventId":"1_1750129014421","renderer":"webview"},1750129014625]}}
+[I 2025-06-17 10:56:54,629 minium.App8816 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/index/index', 'query': {}, 'openType': 'switchTab', 'timeStamp': 1750129014624, 'webviewId': 1, 'routeEventId': '1_1750129014421', 'renderer': 'webview'}, 1750129014625]}
+[D 2025-06-17 10:56:54,630 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"id":"16e3cb6b-3553-4ec6-93b7-d82c24675c1e","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-17 10:56:54,632 minium.Conn4112 connection#704 _handle_async_msg] received async msg: 16e3cb6b-3553-4ec6-93b7-d82c24675c1e
+[I 2025-06-17 10:56:54,636 minium minitest#897 capture] capture setup.png
+[D 2025-06-17 10:56:54,637 minium.Conn4112 connection#427 _safely_send] SEND > [2390671354112]{"id":"25413cca-601a-4244-ba29-69ff0a2011ef","method":"App.captureScreenshot","params":{}}
+[D 2025-06-17 10:56:54,806 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"id":"25413cca-601a-4244-ba29-69ff0a2011ef","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJyMvdmvvVt2FTbG2vt3b3Grd29XOdjGMpjOjhUnAgIojYSSBx6iKA/50/IeKRIvkeAlCkKEHgJYVExrMOCyy12V7WtXueres7818jDnmHOufc612Pfc89tn769ZazZjtmt9/P39CwAEASAoKH4DJPIV3wr+BRDjj/q3D+tz/fk44/ySAPKO8VdchAIB7PzhJV3ABT6AC3gQD/EFegFeoIfwAB6IY3ABAgRsCQDjjhKBG0lhEQQXsKQbsMgFEFjxQy6BAKEFLLC/AuNgbC2SPgvADWRc3FNcYJ0LkMoZsoY0aZG0IUAmuUwUEQy6sM5REQyE8i9ho88VwS0JIlecIIFx7+YVlkfBJ16aPZKE+A9iS4JAAfFdHa8cQ
+[I 2025-06-17 10:56:54,809 minium minitest#487 _miniSetUp] =========case: test_ad_click start=========
+[I 2025-06-17 10:56:54,811 minium.App8816 app#913 redirect_to] RedirectTo: /page/select/select
+[D 2025-06-17 10:56:54,812 minium.Conn4112 connection#427 _safely_send] ASYNC_SEND > [2390671354112]{"id":"320abfcb-18e0-4c66-aefa-2aaea04f1b41","method":"App.callWxMethod","params":{"method":"redirectTo","args":[{"url":"/page/select/select"}]}}
+[D 2025-06-17 10:56:54,815 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"method":"App.bindingCalled","params":{"name":"redirectTo_before_global","args":[{"url":"/page/select/select"}]}}
+[D 2025-06-17 10:56:54,818 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"id":"320abfcb-18e0-4c66-aefa-2aaea04f1b41","error":{"message":"page \"page/select/select\" is not found"}}
+[E 2025-06-17 10:56:54,819 minium.Conn4112 connection#668 __on_message] [320abfcb-18e0-4c66-aefa-2aaea04f1b41]: page "page/select/select" is not found
+[I 2025-06-17 10:56:54,821 minium.Conn4112 connection#704 _handle_async_msg] received async msg: 320abfcb-18e0-4c66-aefa-2aaea04f1b41
+[D 2025-06-17 10:56:54,833 minium minitest#799 _miniTearDown] =========Current case Down: test_ad_click=========
+[I 2025-06-17 10:56:54,835 minium minitest#897 capture] capture teardown.png
+[D 2025-06-17 10:56:54,837 minium.Conn4112 connection#427 _safely_send] SEND > [2390671354112]{"id":"a56eddc4-23b1-404e-8323-6dba6bc1524d","method":"App.captureScreenshot","params":{}}
+[D 2025-06-17 10:56:55,029 minium.Conn4112 connection#660 __on_message] RECV < [2390671354112]{"id":"a56eddc4-23b1-404e-8323-6dba6bc1524d","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJyMvdmvvVt2FTbG2vt3b3Grd29XOdjGMpjOjhUnAgIojYSSBx6iKA/50/IeKRIvkeAlCkKEHgJYVExrMOCyy12V7WtXueres7818jDnmHOufc612Pfc89tn769ZazZjtmt9/P39CwAEASAoKH4DJPIV3wr+BRDjj/q3D+tz/fk44/ySAPKO8VdchAIB7PzhJV3ABT6AC3gQD/EFegFeoIfwAB6IY3ABAgRsCQDjjhKBG0lhEQQXsKQbsMgFEFjxQy6BAKEFLLC/AuNgbC2SPgvADWRc3FNcYJ0LkMoZsoY0aZG0IUAmuUwUEQy6sM5REQyE8i9ho88VwS0JIlecIIFx7+YVlkfBJ16aPZKE+A9iS4JAAfFdHa8cQ
+[I 2025-06-17 10:56:55,033 minium basenative#59 wrapper] call BaseNative.get_start_up
+[I 2025-06-17 10:56:55,034 minium basenative#63 wrapper] call BaseNative.get_start_up end 
+[E 2025-06-17 10:56:55,039 minium assertbase#390 _get_stack_info] <bound method RechargePageTest.setUp of <demo2.RechargePageTest testMethod=test_ad_click>>
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 43, in testPartExecutor
+    yield
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 121, in run
+    self._callSetUp()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\unittest\case.py", line 603, in _callSetUp
+    self.setUp()
+    ~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\demo2.py", line 13, in setUp
+    self.app.redirect_to("/page/select/select")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 90, in wrapper
+    ret = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 914, in redirect_to
+    page = self._change_route_async("redirectTo", url, is_wait_url_change)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 1165, in _change_route_async
+    cmd.get_open_result(wait_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 132, in get_open_result
+    return self._open_callback.get_result()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\callback.py", line 158, in get_result
+    return self._waiter.result()
+           ~~~~~~~~~~~~~~~~~~~^^
+minium.framework.exception.MiniCommandError: page "page/select/select" is not found
+[W 2025-06-17 10:56:55,044 minium assertbase#354 _log_info_when_error] config: {'debug': False, 'base_dir': 'D:\\xcx\\v9m_client', 'platform': 'ide', 'app': 'wx', 'debug_mode': 'debug', 'close_ide': 'False', 'auto_capture': 'auto', 'check_mp_foreground': True, 'auto_relaunch': True, 'device_desire': {}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': True, 'full_reset': 'False', 'outputs': 'D:\\xcx\\v9m_client\\outputs', 'enable_app_log': False, 'enable_network_panel': False, 'project_path': 'D:\\zsn\\V9Mcode\\client-applets', 'dev_tool_path': 'D:\\Program Files (x86)\\微信web开发者工具\\cli.bat', 'test_port': 9420, 'mock_native_modal': {}, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'need_perf': False, 'appid': None, 'enable_h5': True, 'autofix': False, 'framework_capture': True, 'error_capture': False, 'assert_capture': True, 'create_time': '20250617105635', 'case_output': 'D:\\xcx\\v9m_client\\outputs\\20250617105635\\test_ad_click\\20250617105654387488'}
+[W 2025-06-17 10:56:55,046 minium assertbase#355 _log_info_when_error] build info: {'version': '1.6.0', 'revision': '33ce5b50b34ec18c51c054a7cc1bdfb3ab0a451b', 'branch': 'master', 'update_at': '2024-10-09 21:08:56'}
+[W 2025-06-17 10:56:55,047 minium minitest#1029 _log_info_when_error] mini: 基础库3.7.12, 开发者工具1.06.2412050
+[W 2025-06-17 10:56:55,048 minium minitest#1031 _log_info_when_error] native: <minium.native.wx_native.idenative.IdeNative object at 0x0000022C9F1DE660>

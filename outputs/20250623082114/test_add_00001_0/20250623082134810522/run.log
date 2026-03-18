@@ -1,0 +1,167 @@
+[I 2025-06-23 08:21:34,812 minium minitest#432 _miniSetUp] =========Current case: test_add_00001_0=========
+[I 2025-06-23 08:21:34,813 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.demo, case info: AddVehicleNumberTest.test_add_00001_0
+[I 2025-06-23 08:21:34,813 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-23 08:21:34,813 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-23 08:21:34,813 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-23 08:21:34,814 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-23 08:21:34,814 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-23 08:21:34,814 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"eb17f129-32c3-446d-9fa4-51b5fd542000","method":"App.callWxMethod","params":{"method":"getLaunchOptionsSync","args":[]}}
+[D 2025-06-23 08:21:34,819 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"eb17f129-32c3-446d-9fa4-51b5fd542000","result":{"result":{"path":"page/index/index","query":{},"scene":1001,"referrerInfo":{},"mode":"default","apiCategory":"default"}}}
+[D 2025-06-23 08:21:34,820 minium.Conn9504 connection#427 _safely_send] ASYNC_SEND > [1957510099504]{"id":"dcb78a7c-39f0-4a79-bea7-22fa03714d50","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:21:34,824 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:21:44,830 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"dcb78a7c-39f0-4a79-bea7-22fa03714d50","error":{"message":"timeout"}}
+[E 2025-06-23 08:21:44,830 minium.Conn9504 connection#668 __on_message] [dcb78a7c-39f0-4a79-bea7-22fa03714d50]: timeout
+[I 2025-06-23 08:21:44,831 minium.Conn9504 connection#704 _handle_async_msg] received async msg: dcb78a7c-39f0-4a79-bea7-22fa03714d50
+[W 2025-06-23 08:21:44,833 minium.App0896 app#1172 _change_route_async] 可能因频繁调用switchTab导致timeout
+[W 2025-06-23 08:21:49,834 minium.App0896 app#1180 _change_route_async] recall switchTab
+[D 2025-06-23 08:21:49,835 minium.Conn9504 connection#427 _safely_send] ASYNC_SEND > [1957510099504]{"id":"88bf1ee0-493a-45ce-b593-f742645aa0f5","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:21:49,837 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:21:49,841 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"88bf1ee0-493a-45ce-b593-f742645aa0f5","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-23 08:21:49,842 minium.Conn9504 connection#704 _handle_async_msg] received async msg: 88bf1ee0-493a-45ce-b593-f742645aa0f5
+[D 2025-06-23 08:21:54,846 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"84345aac-8e2f-4314-8f5f-b0e76d9898c2","method":"App.getCurrentPage","params":{}}
+[D 2025-06-23 08:21:54,848 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"84345aac-8e2f-4314-8f5f-b0e76d9898c2","result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"}}}
+[D 2025-06-23 08:21:54,848 minium.App0896 app#618 _evaluate_js] evaluate js file getCurrentPages [ALL]
+[D 2025-06-23 08:21:54,849 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"6b342d84-3123-4a0d-a134-3c3c91ca1cea","method":"App.callFunction","params":{"functionDeclaration":"function miniumGetCurrentPages(e){var r=getCurrentPages();return e&&(r=[r.pop()]),r=r.map((function(e){if(e){let{route:r}=e;const n=r.indexOf(\"__plugin__/\");return n>-1&&(r=\"plugin-private://\"+r.slice(n+11)),{pageId:e.__wxWebviewId__,path:r,query:e.options,renderer:e.renderer}}})),e?r.pop():r}","args":[true]}}
+[D 2025-06-23 08:21:54,854 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"6b342d84-3123-4a0d-a134-3c3c91ca1cea","result":{"result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"},"renderer":"webview"}}}
+[W 2025-06-23 08:21:54,854 minium.App0896 app#1013 switch_tab] Switch tab(/page/index/index) but(/page/power_index/power_index)
+[I 2025-06-23 08:21:54,856 minium minitest#897 capture] capture setup.png
+[D 2025-06-23 08:21:54,857 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"7ebeb1f7-cebc-43d0-9f9b-95e31c050bcf","method":"App.captureScreenshot","params":{}}
+[W 2025-06-23 08:22:54,861 minium.App0896 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-23 08:22:54,861 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250623082114\test_add_00001_0\20250623082134810522\images\setup.png not exists
+[I 2025-06-23 08:22:54,862 minium minitest#487 _miniSetUp] =========case: test_add_00001_0 start=========
+[I 2025-06-23 08:22:54,863 minium minitest#788 _callTestMethod] call test method
+[I 2025-06-23 08:22:54,863 minium demo#18 test_add] 开始第 1 次测试
+[D 2025-06-23 08:22:54,864 minium.Conn9504 connection#427 _safely_send] ASYNC_SEND > [1957510099504]{"id":"12593b89-ea35-457e-9b47-272e451742ba","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:22:54,866 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-23 08:22:54,868 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"12593b89-ea35-457e-9b47-272e451742ba","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-23 08:22:54,868 minium.Conn9504 connection#704 _handle_async_msg] received async msg: 12593b89-ea35-457e-9b47-272e451742ba
+[D 2025-06-23 08:23:09,884 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"a5ae2e2f-8875-43c9-9bc2-138e4e3a2ec5","method":"App.getCurrentPage","params":{}}
+[D 2025-06-23 08:23:09,887 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"a5ae2e2f-8875-43c9-9bc2-138e4e3a2ec5","result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"}}}
+[D 2025-06-23 08:23:09,887 minium.App0896 app#618 _evaluate_js] evaluate js file getCurrentPages [ALL]
+[D 2025-06-23 08:23:09,888 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"3fb57c17-ad5e-4562-9699-cca6ac35e7a1","method":"App.callFunction","params":{"functionDeclaration":"function miniumGetCurrentPages(e){var r=getCurrentPages();return e&&(r=[r.pop()]),r=r.map((function(e){if(e){let{route:r}=e;const n=r.indexOf(\"__plugin__/\");return n>-1&&(r=\"plugin-private://\"+r.slice(n+11)),{pageId:e.__wxWebviewId__,path:r,query:e.options,renderer:e.renderer}}})),e?r.pop():r}","args":[true]}}
+[D 2025-06-23 08:23:09,891 minium.Conn9504 connection#660 __on_message] RECV < [1957510099504]{"id":"3fb57c17-ad5e-4562-9699-cca6ac35e7a1","result":{"result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"},"renderer":"webview"}}}
+[W 2025-06-23 08:23:09,891 minium.App0896 app#1013 switch_tab] Switch tab(/page/index/index) but(/page/power_index/power_index)
+[D 2025-06-23 08:23:11,893 minium page#400 wait_for] waitFor: 2.0008254051208496 s
+[I 2025-06-23 08:23:11,893 minium demo#69 _bind_device] 开始绑定设备流程
+[I 2025-06-23 08:23:11,894 minium page#716 _get_elements_by_css] try to get elements: .bind_Button
+[D 2025-06-23 08:23:11,894 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"2c0ecc75-05c0-45a4-94fc-317dba313fd7","method":"Page.getElements","params":{"selector":".bind_Button","pageId":2}}
+[I 2025-06-23 08:24:12,156 minium page#716 _get_elements_by_css] try to get elements: .bind_device
+[D 2025-06-23 08:24:12,156 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"a2b028fe-ed68-46e8-8e34-94f9d784dd7a","method":"Page.getElements","params":{"selector":".bind_device","pageId":2}}
+[E 2025-06-23 08:25:12,158 minium demo#37 test_add] 第 1 次测试失败: [a2b028fe-ed68-46e8-8e34-94f9d784dd7a][call Page.getElements] receive from remote timeout
+[D 2025-06-23 08:25:12,158 minium demo#40 test_add] 当前页面截图已保存
+[I 2025-06-23 08:25:12,160 minium minitest#897 capture] capture error_screenshot.png.png
+[D 2025-06-23 08:25:12,160 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"ad32938b-66a2-48d8-b079-c5af1c596b21","method":"App.captureScreenshot","params":{}}
+[D 2025-06-23 08:25:14,161 minium.Conn9504 connection#492 _receive_response] rewait for ad32938b-66a2-48d8-b079-c5af1c596b21
+[W 2025-06-23 08:25:14,177 minium.App0896 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-23 08:25:14,177 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250623082114\test_add_00001_0\20250623082134810522\images\error_screenshot.png.png not exists
+[E 2025-06-23 08:25:14,178 minium minitest#793 _callTestMethod] test exception
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 789, in _callTestMethod
+    method()
+    ~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "D:\xcx\v9m_client\demo.py", line 26, in test_add
+    self._bind_device()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\demo.py", line 75, in _bind_device
+    bind_devices = self.page.get_elements(".bind_device")
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 291, in wrapper
+    return func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 452, in get_elements
+    return self._get_elements_by_css(_selector, max_timeout, index=_selector.index, auto_fix=auto_fix)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 719, in _get_elements_by_css
+    els = search_elements(_selector_list)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 64, in wrapper
+    r = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 711, in search_elements
+    return self.__search_child(
+           ~~~~~~~~~~~~~~~~~~~^
+        _selectors[0:], index=index
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # __search_child回pop元素，第一次search失败后重试会有问题，copy一份
+    ^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 670, in __search_child
+    els = self.__get_elements(_selector)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 90, in wrapper
+    ret = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 648, in __get_elements
+    ret = self._send("Page.getElements", {"selector": selector.css})
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 637, in _send
+    self.connection.send(cmd)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 457, in send
+    return self._receive_response(cmd)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 501, in _receive_response
+    raise MiniTimeoutError(
+        f"[{cmd.id}][{cmd.desc}] receive from remote timeout"
+    )
+minium.framework.exception.MiniTimeoutError: [a2b028fe-ed68-46e8-8e34-94f9d784dd7a][call Page.getElements] receive from remote timeout
+[I 2025-06-23 08:25:14,198 minium minitest#796 _callTestMethod] end test method
+[D 2025-06-23 08:25:14,203 minium minitest#799 _miniTearDown] =========Current case Down: test_add_00001_0=========
+[I 2025-06-23 08:25:14,203 minium minitest#897 capture] capture teardown.png
+[D 2025-06-23 08:25:14,204 minium.Conn9504 connection#427 _safely_send] SEND > [1957510099504]{"id":"92420bb2-a104-4a2f-b5c6-c3691c8fa7e8","method":"App.captureScreenshot","params":{}}
+[W 2025-06-23 08:25:16,205 minium.App0896 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-23 08:25:16,206 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250623082114\test_add_00001_0\20250623082134810522\images\teardown.png not exists
+[I 2025-06-23 08:25:16,207 minium basenative#59 wrapper] call BaseNative.get_start_up
+[I 2025-06-23 08:25:16,207 minium basenative#63 wrapper] call BaseNative.get_start_up end 
+[E 2025-06-23 08:25:16,213 minium assertbase#390 _get_stack_info] <bound method AddVehicleNumberTest.test_add of <demo.AddVehicleNumberTest testMethod=test_add_00001_0>>
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 43, in testPartExecutor
+    yield
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 125, in run
+    self._callTestMethod(testMethod)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 789, in _callTestMethod
+    method()
+    ~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "D:\xcx\v9m_client\demo.py", line 26, in test_add
+    self._bind_device()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\demo.py", line 75, in _bind_device
+    bind_devices = self.page.get_elements(".bind_device")
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 291, in wrapper
+    return func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 452, in get_elements
+    return self._get_elements_by_css(_selector, max_timeout, index=_selector.index, auto_fix=auto_fix)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 719, in _get_elements_by_css
+    els = search_elements(_selector_list)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 64, in wrapper
+    r = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 711, in search_elements
+    return self.__search_child(
+           ~~~~~~~~~~~~~~~~~~~^
+        _selectors[0:], index=index
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # __search_child回pop元素，第一次search失败后重试会有问题，copy一份
+    ^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 670, in __search_child
+    els = self.__get_elements(_selector)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 90, in wrapper
+    ret = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 648, in __get_elements
+    ret = self._send("Page.getElements", {"selector": selector.css})
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\page\page.py", line 637, in _send
+    self.connection.send(cmd)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 457, in send
+    return self._receive_response(cmd)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 501, in _receive_response
+    raise MiniTimeoutError(
+        f"[{cmd.id}][{cmd.desc}] receive from remote timeout"
+    )
+minium.framework.exception.MiniTimeoutError: [a2b028fe-ed68-46e8-8e34-94f9d784dd7a][call Page.getElements] receive from remote timeout
+[W 2025-06-23 08:25:16,217 minium assertbase#354 _log_info_when_error] config: {'debug': False, 'base_dir': 'D:\\xcx\\v9m_client', 'platform': 'ide', 'app': 'wx', 'debug_mode': 'debug', 'close_ide': 'False', 'auto_capture': 'auto', 'check_mp_foreground': True, 'auto_relaunch': True, 'device_desire': {}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': True, 'full_reset': 'False', 'outputs': 'D:\\xcx\\v9m_client\\outputs', 'enable_app_log': False, 'enable_network_panel': False, 'project_path': 'D:\\zsn\\V9Mcode\\client-applets', 'dev_tool_path': 'D:\\Program Files (x86)\\微信web开发者工具\\cli.bat', 'test_port': 9420, 'mock_native_modal': {}, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'need_perf': False, 'appid': None, 'enable_h5': True, 'autofix': False, 'framework_capture': True, 'error_capture': False, 'assert_capture': True, 'create_time': '20250623082114', 'case_output': 'D:\\xcx\\v9m_client\\outputs\\20250623082114\\test_add_00001_0\\20250623082134810522'}
+[W 2025-06-23 08:25:16,218 minium assertbase#355 _log_info_when_error] build info: {'version': '1.6.0', 'revision': '33ce5b50b34ec18c51c054a7cc1bdfb3ab0a451b', 'branch': 'master', 'update_at': '2024-10-09 21:08:56'}
+[W 2025-06-23 08:25:16,218 minium minitest#1029 _log_info_when_error] mini: 基础库3.7.12, 开发者工具1.06.2412050
+[W 2025-06-23 08:25:16,219 minium minitest#1031 _log_info_when_error] native: <minium.native.wx_native.idenative.IdeNative object at 0x000001C7C4B1AF90>

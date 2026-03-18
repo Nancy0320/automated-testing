@@ -1,0 +1,9 @@
+[I 2025-06-17 11:13:01,415 minium minitest#432 _miniSetUp] =========Current case: test_payment_flow=========
+[I 2025-06-17 11:13:01,416 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.demo2, case info: RechargePageTest.test_payment_flow
+[I 2025-06-17 11:13:01,417 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-17 11:13:01,419 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-17 11:13:01,420 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-17 11:13:01,422 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-17 11:13:01,423 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-17 11:13:01,425 minium.Conn4112 connection#427 _safely_send] ASYNC_SEND > [1120706554112]{"id":"19d93ef6-8983-4459-8ee5-2750bbe5eb71","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 11:13:01,428 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}

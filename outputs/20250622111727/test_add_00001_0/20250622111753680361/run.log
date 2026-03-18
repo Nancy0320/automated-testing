@@ -1,0 +1,106 @@
+[I 2025-06-22 11:17:53,682 minium minitest#432 _miniSetUp] =========Current case: test_add_00001_0=========
+[I 2025-06-22 11:17:53,684 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.test_addRXSN, case info: AddVehicleNumberTest.test_add_00001_0
+[I 2025-06-22 11:17:53,685 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-22 11:17:53,686 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-22 11:17:53,688 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-22 11:17:53,689 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-22 11:17:53,690 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-22 11:17:53,692 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"4deee7a4-2e7f-4750-b946-d513025ce457","method":"App.callWxMethod","params":{"method":"getLaunchOptionsSync","args":[]}}
+[D 2025-06-22 11:17:53,696 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"4deee7a4-2e7f-4750-b946-d513025ce457","result":{"result":{"path":"page/index/index","query":{},"scene":1001,"referrerInfo":{},"mode":"default","apiCategory":"default"}}}
+[D 2025-06-22 11:17:53,699 minium.Conn4064 connection#427 _safely_send] ASYNC_SEND > [2139763094064]{"id":"7ee16c3a-e6b3-49be-9113-5a49b0e44748","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-22 11:17:53,702 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-22 11:17:53,931 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/index/index","query":{},"openType":"switchTab","timeStamp":1750562273929,"webviewId":1,"routeEventId":"1_1750562273722","renderer":"webview"},1750562273930]}}
+[I 2025-06-22 11:17:53,935 minium.App5456 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/index/index', 'query': {}, 'openType': 'switchTab', 'timeStamp': 1750562273929, 'webviewId': 1, 'routeEventId': '1_1750562273722', 'renderer': 'webview'}, 1750562273930]}
+[D 2025-06-22 11:17:53,935 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"7ee16c3a-e6b3-49be-9113-5a49b0e44748","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-22 11:17:53,938 minium.Conn4064 connection#704 _handle_async_msg] received async msg: 7ee16c3a-e6b3-49be-9113-5a49b0e44748
+[I 2025-06-22 11:17:53,940 minium minitest#897 capture] capture setup.png
+[D 2025-06-22 11:17:53,942 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"316082b4-2500-476e-ad5f-bac8b3e067aa","method":"App.captureScreenshot","params":{}}
+[D 2025-06-22 11:17:54,125 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"316082b4-2500-476e-ad5f-bac8b3e067aa","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJyMvdmvvVt2FTbG2vt3b3Grd29XOdjGMpjOjhUnAgIojYSSBx6iKA/50/IeKRIvkeAlCkKEHgJYVExrMOCyy12V7WtXueres7818jDnmHOufc612Pfc89tn769ZazZjtmt9/P39CwAEASAoKH4DJPIV3wr+BRDjj/q3D+tz/fk44/ySAPKO8VdchAIB7PzhJV3ABT6AC3gQD/EFegFeoIfwAB6IY3ABAgRsCQDjjhKBG0lhEQQXsKQbsMgFEFjxQy6BAKEFLLC/AuNgbC2SPgvADWRc3FNcYJ0LkMoZsoY0aZG0IUAmuUwUEQy6sM5REQyE8i9ho88VwS0JIlecIIFx7+YVlkfBJ16aPZKE+A9iS4JAAfFdHa8cQ
+[I 2025-06-22 11:17:54,131 minium minitest#487 _miniSetUp] =========case: test_add_00001_0 start=========
+[I 2025-06-22 11:17:54,133 minium minitest#788 _callTestMethod] call test method
+[I 2025-06-22 11:17:54,134 minium test_addRXSN#19 test_add] 开始第 1 次测试
+[I 2025-06-22 11:17:54,135 minium test_addRXSN#70 _bind_device] 绑定设备
+[I 2025-06-22 11:17:54,137 minium page#716 _get_elements_by_css] try to get elements: .bind_device
+[D 2025-06-22 11:17:54,138 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"5d0875f9-e10b-4b1b-81e8-f217f2d76e6b","method":"Page.getElements","params":{"selector":".bind_device","pageId":1}}
+[D 2025-06-22 11:17:54,149 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"5d0875f9-e10b-4b1b-81e8-f217f2d76e6b","result":{"elements":[{"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","tagName":"view"},{"elementId":"b45876f0-c1a5-4c64-8467-d14a1b0d3c27","tagName":"view"},{"elementId":"f4ee8a1d-6a1f-4b9a-8aa6-4e5cf12b0447","tagName":"view"}]}}
+[D 2025-06-22 11:17:54,151 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"5d0875f9-e10b-4b1b-81e8-f217f2d76e6b","result":{"elements":[{"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","tagName":"view"},{"elementId":"b45876f0-c1a5-4c64-8467-d14a1b0d3c27","tagName":"view"},{"elementId":"f4ee8a1d-6a1f-4b9a-8aa6-4e5cf12b0447","tagName":"view"}]}}
+[I 2025-06-22 11:17:54,151 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F233DDCAD0>]
+[I 2025-06-22 11:17:54,154 minium.Conn4064 connection#704 _handle_async_msg] received async msg: 5d0875f9-e10b-4b1b-81e8-f217f2d76e6b, maybe command ignore response
+[I 2025-06-22 11:17:54,155 minium page#716 _get_elements_by_css] try to get elements: .bind_device
+[D 2025-06-22 11:17:54,157 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"6a545167-d7bc-4d7d-a8f9-874dcb517a34","method":"Page.getElements","params":{"selector":".bind_device","pageId":1}}
+[D 2025-06-22 11:17:54,163 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"6a545167-d7bc-4d7d-a8f9-874dcb517a34","result":{"elements":[{"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","tagName":"view"},{"elementId":"b45876f0-c1a5-4c64-8467-d14a1b0d3c27","tagName":"view"},{"elementId":"f4ee8a1d-6a1f-4b9a-8aa6-4e5cf12b0447","tagName":"view"}]}}
+[I 2025-06-22 11:17:54,164 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000001F233DF0050>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F233DF0180>, <minium.miniprogram.base_driver.element.BaseElement object at 0x000001F233D17E30>]
+[D 2025-06-22 11:17:54,164 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"6a545167-d7bc-4d7d-a8f9-874dcb517a34","result":{"elements":[{"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","tagName":"view"},{"elementId":"b45876f0-c1a5-4c64-8467-d14a1b0d3c27","tagName":"view"},{"elementId":"f4ee8a1d-6a1f-4b9a-8aa6-4e5cf12b0447","tagName":"view"}]}}
+[D 2025-06-22 11:17:54,165 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"27eb75a4-0c8f-46c8-b6a3-3fa7681224d4","method":"Element.getDOMProperties","params":{"names":["innerText"],"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","pageId":1}}
+[I 2025-06-22 11:17:54,167 minium.Conn4064 connection#704 _handle_async_msg] received async msg: 6a545167-d7bc-4d7d-a8f9-874dcb517a34, maybe command ignore response
+[D 2025-06-22 11:17:54,173 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"27eb75a4-0c8f-46c8-b6a3-3fa7681224d4","result":{"properties":["绑定设备充电"]}}
+[D 2025-06-22 11:17:54,175 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"27eb75a4-0c8f-46c8-b6a3-3fa7681224d4","result":{"properties":["绑定设备充电"]}}
+[D 2025-06-22 11:17:54,176 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"2132651c-d9de-4eaa-96ef-b5438ae83235","method":"Element.getProperties","params":{"names":["is_visible"],"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","pageId":1}}
+[I 2025-06-22 11:17:54,177 minium.Conn4064 connection#704 _handle_async_msg] received async msg: 27eb75a4-0c8f-46c8-b6a3-3fa7681224d4, maybe command ignore response
+[D 2025-06-22 11:17:54,236 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"2132651c-d9de-4eaa-96ef-b5438ae83235","result":{"properties":[null]}}
+[D 2025-06-22 11:17:54,238 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"1bf667f9-7228-40f0-98ae-03ea4c0774b5","method":"Element.getAttributes","params":{"names":["is_visible"],"elementId":"cfc86001-64c7-4406-b83e-5bed263e00ee","pageId":1}}
+[D 2025-06-22 11:17:54,238 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"2132651c-d9de-4eaa-96ef-b5438ae83235","result":{"properties":[null]}}
+[I 2025-06-22 11:17:54,240 minium.Conn4064 connection#704 _handle_async_msg] received async msg: 2132651c-d9de-4eaa-96ef-b5438ae83235, maybe command ignore response
+[D 2025-06-22 11:17:54,243 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"1bf667f9-7228-40f0-98ae-03ea4c0774b5","result":{"attributes":[null]}}
+[E 2025-06-22 11:17:54,245 minium test_addRXSN#33 test_add] 测试失败: 'BaseElement' object has no attribute 'is_visible'
+[D 2025-06-22 11:17:54,245 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"1bf667f9-7228-40f0-98ae-03ea4c0774b5","result":{"attributes":[null]}}
+[I 2025-06-22 11:17:54,247 minium minitest#897 capture] capture error_screenshot.png.png
+[I 2025-06-22 11:17:54,248 minium.Conn4064 connection#704 _handle_async_msg] received async msg: 1bf667f9-7228-40f0-98ae-03ea4c0774b5, maybe command ignore response
+[D 2025-06-22 11:17:54,249 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"929c2628-ad76-4740-b82f-5e74c1c96ccf","method":"App.captureScreenshot","params":{}}
+[D 2025-06-22 11:17:54,429 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"929c2628-ad76-4740-b82f-5e74c1c96ccf","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJyMvdmvvVt2FTbG2vt3b3Grd29XOdjGMpjOjhUnAgIojYSSBx6iKA/50/IeKRIvkeAlCkKEHgJYVExrMOCyy12V7WtXueres7818jDnmHOufc612Pfc89tn769ZazZjtmt9/P39CwAEASAoKH4DJPIV3wr+BRDjj/q3D+tz/fk44/ySAPKO8VdchAIB7PzhJV3ABT6AC3gQD/EFegFeoIfwAB6IY3ABAgRsCQDjjhKBG0lhEQQXsKQbsMgFEFjxQy6BAKEFLLC/AuNgbC2SPgvADWRc3FNcYJ0LkMoZsoY0aZG0IUAmuUwUEQy6sM5REQyE8i9ho88VwS0JIlecIIFx7+YVlkfBJ16aPZKE+A9iS4JAAfFdHa8cQ
+[E 2025-06-22 11:17:54,433 minium minitest#793 _callTestMethod] test exception
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 789, in _callTestMethod
+    method()
+    ~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 22, in test_add
+    self._bind_device()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 73, in _bind_device
+    self._click_element(".bind_device", "绑定设备按钮", "绑定设备充电")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 46, in _click_element
+    if not element.is_visible:
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\element.py", line 101, in __getattribute__
+    return super(BaseElement, self).__getattribute__(item)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+AttributeError: 'BaseElement' object has no attribute 'is_visible'
+[I 2025-06-22 11:17:54,443 minium minitest#796 _callTestMethod] end test method
+[D 2025-06-22 11:17:54,448 minium minitest#799 _miniTearDown] =========Current case Down: test_add_00001_0=========
+[I 2025-06-22 11:17:54,449 minium minitest#897 capture] capture teardown.png
+[D 2025-06-22 11:17:54,451 minium.Conn4064 connection#427 _safely_send] SEND > [2139763094064]{"id":"ac64d360-49f7-4002-bec6-22daff219b03","method":"App.captureScreenshot","params":{}}
+[D 2025-06-22 11:17:54,619 minium.Conn4064 connection#660 __on_message] RECV < [2139763094064]{"id":"ac64d360-49f7-4002-bec6-22daff219b03","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAAIABJREFUeJyMvdmvvVt2FTbG2vt3b3Grd29XOdjGMpjOjhUnAgIojYSSBx6iKA/50/IeKRIvkeAlCkKEHgJYVExrMOCyy12V7WtXueres7818jDnmHOufc612Pfc89tn769ZazZjtmt9/P39CwAEASAoKH4DJPIV3wr+BRDjj/q3D+tz/fk44/ySAPKO8VdchAIB7PzhJV3ABT6AC3gQD/EFegFeoIfwAB6IY3ABAgRsCQDjjhKBG0lhEQQXsKQbsMgFEFjxQy6BAKEFLLC/AuNgbC2SPgvADWRc3FNcYJ0LkMoZsoY0aZG0IUAmuUwUEQy6sM5REQyE8i9ho88VwS0JIlecIIFx7+YVlkfBJ16aPZKE+A9iS4JAAfFdHa8cQ
+[I 2025-06-22 11:17:54,623 minium basenative#59 wrapper] call BaseNative.get_start_up
+[I 2025-06-22 11:17:54,624 minium basenative#63 wrapper] call BaseNative.get_start_up end 
+[E 2025-06-22 11:17:54,630 minium assertbase#390 _get_stack_info] <bound method AddVehicleNumberTest.test_add of <test_addRXSN.AddVehicleNumberTest testMethod=test_add_00001_0>>
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 43, in testPartExecutor
+    yield
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 125, in run
+    self._callTestMethod(testMethod)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\minitest.py", line 789, in _callTestMethod
+    method()
+    ~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 22, in test_add
+    self._bind_device()
+    ~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 73, in _bind_device
+    self._click_element(".bind_device", "绑定设备按钮", "绑定设备充电")
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\test_addRXSN.py", line 46, in _click_element
+    if not element.is_visible:
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\element.py", line 101, in __getattribute__
+    return super(BaseElement, self).__getattribute__(item)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+AttributeError: 'BaseElement' object has no attribute 'is_visible'
+[W 2025-06-22 11:17:54,635 minium assertbase#354 _log_info_when_error] config: {'debug': False, 'base_dir': 'D:\\xcx\\v9m_client', 'platform': 'ide', 'app': 'wx', 'debug_mode': 'debug', 'close_ide': 'False', 'auto_capture': 'auto', 'check_mp_foreground': True, 'auto_relaunch': True, 'device_desire': {}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': True, 'full_reset': 'False', 'outputs': 'D:\\xcx\\v9m_client\\outputs', 'enable_app_log': False, 'enable_network_panel': False, 'project_path': 'D:\\zsn\\V9Mcode\\client-applets', 'dev_tool_path': 'D:\\Program Files (x86)\\微信web开发者工具\\cli.bat', 'test_port': 9420, 'mock_native_modal': {}, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'need_perf': False, 'appid': None, 'enable_h5': True, 'autofix': False, 'framework_capture': True, 'error_capture': False, 'assert_capture': True, 'create_time': '20250622111727', 'case_output': 'D:\\xcx\\v9m_client\\outputs\\20250622111727\\test_add_00001_0\\20250622111753680361'}
+[W 2025-06-22 11:17:54,638 minium assertbase#355 _log_info_when_error] build info: {'version': '1.6.0', 'revision': '33ce5b50b34ec18c51c054a7cc1bdfb3ab0a451b', 'branch': 'master', 'update_at': '2024-10-09 21:08:56'}
+[W 2025-06-22 11:17:54,639 minium minitest#1029 _log_info_when_error] mini: 基础库3.7.12, 开发者工具1.06.2412050
+[W 2025-06-22 11:17:54,641 minium minitest#1031 _log_info_when_error] native: <minium.native.wx_native.idenative.IdeNative object at 0x000001F233D1AF90>

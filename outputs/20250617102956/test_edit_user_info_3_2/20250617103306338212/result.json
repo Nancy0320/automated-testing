@@ -1,0 +1,163 @@
+{
+    "case_name": "test_edit_user_info_3_2",
+    "run_time": "20250617 10:33:06",
+    "test_type": "UserInfoEditTest",
+    "case_doc": "\u6d4b\u8bd5\u7f16\u8f91\u7528\u6237\u4fe1\u606f\u5168\u6d41\u7a0b",
+    "success": true,
+    "failures": "",
+    "errors": "",
+    "start_timestamp": 1750127603.6172762,
+    "is_failure": false,
+    "is_error": false,
+    "module": "D:.xcx.v9m_client.demo4",
+    "package": "demo4",
+    "failed_line_num": -1,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "",
+    "error_value": "",
+    "error_extra_info": "",
+    "error_stages": [],
+    "screen_info": [],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertEqual-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750127641.1387439,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    @data(*range(3))  # \u8fd9\u884c\u4f1a\u521b\u5efa\u4e24\u4e2a\u6d4b\u8bd5\u7528\u4f8b\n",
+            "    def test_edit_user_info(self, iteration):\n",
+            "        \"\"\"\u6d4b\u8bd5\u7f16\u8f91\u7528\u6237\u4fe1\u606f\u5168\u6d41\u7a0b\"\"\"\n",
+            "        self.logger.info(f\"\u5f00\u59cb\u7b2c {iteration} \u6b21\u6d4b\u8bd5\")\n",
+            "        self._change_nickname(self.test_nickname)\n",
+            "        self._select_gender(self.test_gender)\n",
+            "        self._select_age(self.test_age)\n",
+            "        self._submit_form()\n",
+            "        self._verify_changes()\n",
+            "        self.logger.info(f\"\u7b2c {iteration} \u6b21\u6d4b\u8bd5\u5b8c\u6210\")\n"
+        ],
+        "start": 34
+    },
+    "filename": "result.json"
+}

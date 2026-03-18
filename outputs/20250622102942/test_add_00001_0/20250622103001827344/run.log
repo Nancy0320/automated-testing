@@ -1,0 +1,28 @@
+[I 2025-06-22 10:30:01,828 minium minitest#432 _miniSetUp] =========Current case: test_add_00001_0=========
+[I 2025-06-22 10:30:01,829 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.test_addRXSN, case info: AddVehicleNumberTest.test_add_00001_0
+[I 2025-06-22 10:30:01,831 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-22 10:30:01,832 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-22 10:30:01,833 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-22 10:30:01,833 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-22 10:30:01,834 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-22 10:30:01,835 minium.Conn9456 connection#427 _safely_send] SEND > [2316759249456]{"id":"be647427-0e8c-4e0b-b199-5f9f7af7034d","method":"App.callWxMethod","params":{"method":"getLaunchOptionsSync","args":[]}}
+[D 2025-06-22 10:30:01,838 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"id":"be647427-0e8c-4e0b-b199-5f9f7af7034d","result":{"result":{"path":"page/index/index","query":{},"scene":1001,"referrerInfo":{},"mode":"default","apiCategory":"default"}}}
+[D 2025-06-22 10:30:01,840 minium.Conn9456 connection#427 _safely_send] ASYNC_SEND > [2316759249456]{"id":"b3cea86d-c248-471f-9b3a-83aaf2a1dbdb","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-22 10:30:01,843 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-22 10:30:11,853 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"id":"b3cea86d-c248-471f-9b3a-83aaf2a1dbdb","error":{"message":"timeout"}}
+[E 2025-06-22 10:30:11,855 minium.Conn9456 connection#668 __on_message] [b3cea86d-c248-471f-9b3a-83aaf2a1dbdb]: timeout
+[I 2025-06-22 10:30:11,856 minium.Conn9456 connection#704 _handle_async_msg] received async msg: b3cea86d-c248-471f-9b3a-83aaf2a1dbdb
+[W 2025-06-22 10:30:11,858 minium.App0848 app#1172 _change_route_async] 可能因频繁调用switchTab导致timeout
+[W 2025-06-22 10:30:16,864 minium.App0848 app#1180 _change_route_async] recall switchTab
+[D 2025-06-22 10:30:16,865 minium.Conn9456 connection#427 _safely_send] ASYNC_SEND > [2316759249456]{"id":"8e9987c3-8669-4735-b0d7-dcfaa0f31704","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-22 10:30:16,868 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-22 10:30:16,873 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"id":"8e9987c3-8669-4735-b0d7-dcfaa0f31704","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-22 10:30:16,874 minium.Conn9456 connection#704 _handle_async_msg] received async msg: 8e9987c3-8669-4735-b0d7-dcfaa0f31704
+[D 2025-06-22 10:30:21,879 minium.Conn9456 connection#427 _safely_send] SEND > [2316759249456]{"id":"2957c296-a806-403a-8369-9a503f0247c8","method":"App.getCurrentPage","params":{}}
+[D 2025-06-22 10:30:21,882 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"id":"2957c296-a806-403a-8369-9a503f0247c8","result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"}}}
+[D 2025-06-22 10:30:21,883 minium.App0848 app#618 _evaluate_js] evaluate js file getCurrentPages [ALL]
+[D 2025-06-22 10:30:21,884 minium.Conn9456 connection#427 _safely_send] SEND > [2316759249456]{"id":"4afb0792-84ba-4c52-99d6-daf2df115664","method":"App.callFunction","params":{"functionDeclaration":"function miniumGetCurrentPages(e){var r=getCurrentPages();return e&&(r=[r.pop()]),r=r.map((function(e){if(e){let{route:r}=e;const n=r.indexOf(\"__plugin__/\");return n>-1&&(r=\"plugin-private://\"+r.slice(n+11)),{pageId:e.__wxWebviewId__,path:r,query:e.options,renderer:e.renderer}}})),e?r.pop():r}","args":[true]}}
+[D 2025-06-22 10:30:21,887 minium.Conn9456 connection#660 __on_message] RECV < [2316759249456]{"id":"4afb0792-84ba-4c52-99d6-daf2df115664","result":{"result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"},"renderer":"webview"}}}
+[W 2025-06-22 10:30:21,888 minium.App0848 app#1013 switch_tab] Switch tab(/page/index/index) but(/page/power_index/power_index)
+[I 2025-06-22 10:30:21,890 minium minitest#897 capture] capture setup.png
+[D 2025-06-22 10:30:21,892 minium.Conn9456 connection#427 _safely_send] SEND > [2316759249456]{"id":"a3305b6a-683b-42c2-95f5-3938f9bea45a","method":"App.captureScreenshot","params":{}}

@@ -1,0 +1,182 @@
+{
+    "case_name": "test_card_types_display",
+    "run_time": "20250617 10:49:01",
+    "test_type": "RechargePageTest",
+    "case_doc": "\u6d4b\u8bd5\u4e0d\u540c\u7c7b\u578b\u5361\u7684\u663e\u793a",
+    "success": false,
+    "failures": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 90, in test_card_types_display\n    self.assertGreater(len(type_elements), 0, f\"{card_name}\u672a\u663e\u793a\")\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\assertbase.py\", line 60, in hook_assert\n    return src(self, *args, **kwargs)\nAssertionError: 0 not greater than 0 : \u4f53\u9a8c\u5361\u672a\u663e\u793a\n",
+    "errors": "",
+    "start_timestamp": 1750128541.6447358,
+    "is_failure": true,
+    "is_error": false,
+    "module": "D:.xcx.v9m_client.demo2",
+    "package": "demo2",
+    "failed_line_num": 90,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AssertionError",
+    "error_value": "0 not greater than 0 : \u4f53\u9a8c\u5361\u672a\u663e\u793a",
+    "error_extra_info": "",
+    "error_stages": [
+        "testMethod"
+    ],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750128541,
+            "datetime": "2025-06-17 10:49:01",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success.png",
+            "ts": 1750128545,
+            "datetime": "2025-06-17 10:49:05",
+            "use_region": false
+        },
+        {
+            "name": "assertGreaterEqual-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertGreaterEqual-success.png",
+            "ts": 1750128555,
+            "datetime": "2025-06-17 10:49:15",
+            "use_region": false
+        },
+        {
+            "name": "assertGreater-failed",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertGreater-failed.png",
+            "ts": 1750128555,
+            "datetime": "2025-06-17 10:49:15",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\teardown.png",
+            "ts": 1750128557,
+            "datetime": "2025-06-17 10:49:17",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertGreaterEqual",
+            "ret": true,
+            "msg": null,
+            "img": "assertGreaterEqual-success",
+            "wxml": ""
+        },
+        {
+            "name": "assertGreater",
+            "ret": false,
+            "msg": "0 not greater than 0 : \u4f53\u9a8c\u5361\u672a\u663e\u793a",
+            "img": "assertGreater-failed",
+            "wxml": "17104915.wxml"
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750128557.4948978,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    def test_card_types_display(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u4e0d\u540c\u7c7b\u578b\u5361\u7684\u663e\u793a\"\"\"\n",
+            "        # \u83b7\u53d6\u6240\u6709\u5361\u7247\n",
+            "        card_elements = self.page.get_elements(\".p21\")\n",
+            "        self.assertGreaterEqual(len(card_elements), self.test_data[\"expected_card_count\"],\n",
+            "                                f\"\u5361\u7247\u6570\u91cf\u4e0d\u8db3\uff0c\u9884\u671f\u81f3\u5c11{self.test_data['expected_card_count']}\u4e2a\")\n",
+            "\n",
+            "        # \u9a8c\u8bc1\u6bcf\u79cd\u7c7b\u578b\u7684\u5361\u90fd\u5b58\u5728\n",
+            "        card_types = {1: \"\u4f53\u9a8c\u5361\", 2: \"\u5305\u6708\u5361\", 3: \"\u5145\u503c\u5361\"}\n",
+            "        for card_type, card_name in card_types.items():\n",
+            "            type_elements = self.page.get_elements(f\".p21[data-service_id][type='{card_type}']\")\n",
+            "            self.assertGreater(len(type_elements), 0, f\"{card_name}\u672a\u663e\u793a\")\n",
+            "\n",
+            "            # \u9a8c\u8bc1\u5361\u7247\u4ef7\u683c\u548c\u6807\u9898\u663e\u793a\n",
+            "            for element in type_elements:\n",
+            "                price_element = element.get_element(\".p23\")\n",
+            "                title_element = element.get_element(\".p25, .p27\")  # \u4e0d\u540c\u7c7b\u578b\u5361\u6807\u9898\u4f4d\u7f6e\u4e0d\u540c\n",
+            "\n",
+            "                self.assertTrue(price_element, f\"{card_name}\u4ef7\u683c\u5143\u7d20\u672a\u627e\u5230\")\n",
+            "                self.assertTrue(title_element, f\"{card_name}\u6807\u9898\u5143\u7d20\u672a\u627e\u5230\")\n",
+            "\n",
+            "                price = price_element.text\n",
+            "                title = title_element.text\n",
+            "\n",
+            "                self.assertRegex(price, r'^\\d+(\\.\\d{1,2})?$', f\"{card_name}\u4ef7\u683c\u683c\u5f0f\u4e0d\u6b63\u786e: {price}\")\n",
+            "                self.assertGreater(len(title), 0, f\"{card_name}\u6807\u9898\u4e3a\u7a7a\")\n",
+            "\n",
+            "        self.logger.info(\"\u5361\u7247\u7c7b\u578b\u663e\u793a\u6d4b\u8bd5\u6210\u529f\")\n"
+        ],
+        "start": 79
+    },
+    "filename": "result.json"
+}

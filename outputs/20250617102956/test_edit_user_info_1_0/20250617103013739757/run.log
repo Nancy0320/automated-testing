@@ -1,0 +1,277 @@
+[I 2025-06-17 10:30:13,742 minium minitest#432 _miniSetUp] =========Current case: test_edit_user_info_1_0=========
+[I 2025-06-17 10:30:13,742 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.demo4, case info: UserInfoEditTest.test_edit_user_info_1_0
+[I 2025-06-17 10:30:13,742 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-17 10:30:13,743 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-17 10:30:13,743 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-17 10:30:13,743 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-17 10:30:13,744 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-17 10:30:13,744 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"a2bcf314-b1d1-4576-a543-1c55a645edfc","method":"App.callWxMethod","params":{"method":"getLaunchOptionsSync","args":[]}}
+[D 2025-06-17 10:30:13,747 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"a2bcf314-b1d1-4576-a543-1c55a645edfc","result":{"result":{"path":"page/index/index","query":{},"scene":1001,"referrerInfo":{},"mode":"default","apiCategory":"default"}}}
+[D 2025-06-17 10:30:13,747 minium.Conn6656 connection#427 _safely_send] ASYNC_SEND > [3255797606656]{"id":"a5d16db3-9796-4164-8e88-0ba9a5093f95","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 10:30:13,750 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 10:30:23,769 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"a5d16db3-9796-4164-8e88-0ba9a5093f95","error":{"message":"timeout"}}
+[E 2025-06-17 10:30:23,770 minium.Conn6656 connection#668 __on_message] [a5d16db3-9796-4164-8e88-0ba9a5093f95]: timeout
+[I 2025-06-17 10:30:23,770 minium.Conn6656 connection#704 _handle_async_msg] received async msg: a5d16db3-9796-4164-8e88-0ba9a5093f95
+[W 2025-06-17 10:30:23,771 minium.App1360 app#1172 _change_route_async] 可能因频繁调用switchTab导致timeout
+[W 2025-06-17 10:30:28,772 minium.App1360 app#1180 _change_route_async] recall switchTab
+[D 2025-06-17 10:30:28,773 minium.Conn6656 connection#427 _safely_send] ASYNC_SEND > [3255797606656]{"id":"019ae86e-148d-441a-be84-3d791a002448","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 10:30:28,776 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 10:30:28,780 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"019ae86e-148d-441a-be84-3d791a002448","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-17 10:30:28,780 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 019ae86e-148d-441a-be84-3d791a002448
+[D 2025-06-17 10:30:33,784 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"1f235e6b-ffb9-4c6d-93aa-9f27a01ab062","method":"App.getCurrentPage","params":{}}
+[D 2025-06-17 10:30:33,786 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"1f235e6b-ffb9-4c6d-93aa-9f27a01ab062","result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"}}}
+[D 2025-06-17 10:30:33,787 minium.App1360 app#618 _evaluate_js] evaluate js file getCurrentPages [ALL]
+[D 2025-06-17 10:30:33,787 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"b1c3a80c-8166-41fd-93ec-03add903a052","method":"App.callFunction","params":{"functionDeclaration":"function miniumGetCurrentPages(e){var r=getCurrentPages();return e&&(r=[r.pop()]),r=r.map((function(e){if(e){let{route:r}=e;const n=r.indexOf(\"__plugin__/\");return n>-1&&(r=\"plugin-private://\"+r.slice(n+11)),{pageId:e.__wxWebviewId__,path:r,query:e.options,renderer:e.renderer}}})),e?r.pop():r}","args":[true]}}
+[D 2025-06-17 10:30:33,790 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"b1c3a80c-8166-41fd-93ec-03add903a052","result":{"result":{"pageId":2,"path":"page/power_index/power_index","query":{"order_id":"0"},"renderer":"webview"}}}
+[W 2025-06-17 10:30:33,791 minium.App1360 app#1013 switch_tab] Switch tab(/page/index/index) but(/page/power_index/power_index)
+[I 2025-06-17 10:30:33,793 minium minitest#897 capture] capture setup.png
+[D 2025-06-17 10:30:33,793 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"9bb1f0ef-48f2-474a-97d9-71df14d86f7a","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:31:33,801 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:33,802 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\setup.png not exists
+[I 2025-06-17 10:31:33,803 minium minitest#487 _miniSetUp] =========case: test_edit_user_info_1_0 start=========
+[I 2025-06-17 10:31:33,804 minium.App1360 app#913 redirect_to] RedirectTo: /page/update_info/update_info
+[D 2025-06-17 10:31:33,804 minium.Conn6656 connection#427 _safely_send] ASYNC_SEND > [3255797606656]{"id":"d0cb6b82-d960-4521-9159-c2f9291f140e","method":"App.callWxMethod","params":{"method":"redirectTo","args":[{"url":"/page/update_info/update_info"}]}}
+[D 2025-06-17 10:31:33,806 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"redirectTo_before_global","args":[{"url":"/page/update_info/update_info"}]}}
+[D 2025-06-17 10:31:34,694 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/update_info/update_info","query":{},"openType":"redirectTo","timeStamp":1750127494675,"webviewId":3,"routeEventId":"3_1750127494178","renderer":"webview"},1750127494676]}}
+[D 2025-06-17 10:31:34,694 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"d0cb6b82-d960-4521-9159-c2f9291f140e","result":{"result":{"errMsg":"redirectTo:ok"}}}
+[I 2025-06-17 10:31:34,695 minium.Conn6656 connection#704 _handle_async_msg] received async msg: d0cb6b82-d960-4521-9159-c2f9291f140e
+[I 2025-06-17 10:31:34,695 minium.App1360 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/update_info/update_info', 'query': {}, 'openType': 'redirectTo', 'timeStamp': 1750127494675, 'webviewId': 3, 'routeEventId': '3_1750127494178', 'renderer': 'webview'}, 1750127494676]}
+[D 2025-06-17 10:31:36,697 minium page#400 wait_for] waitFor: 2.0006165504455566 s
+[I 2025-06-17 10:31:36,698 minium demo4#19 setUp] 测试数据: 昵称=UQ, 性别=女, 年龄=15
+[I 2025-06-17 10:31:36,698 minium minitest#788 _callTestMethod] call test method
+[I 2025-06-17 10:31:36,699 minium demo4#37 test_edit_user_info] 开始第 0 次测试
+[I 2025-06-17 10:31:36,699 minium page#716 _get_elements_by_css] try to get elements: .input
+[D 2025-06-17 10:31:36,699 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"8dd4b100-4969-4d9b-956f-23fb873ec053","method":"Page.getElements","params":{"selector":".input","pageId":3}}
+[D 2025-06-17 10:31:36,706 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"8dd4b100-4969-4d9b-956f-23fb873ec053","result":{"elements":[{"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","tagName":"input"}]}}
+[I 2025-06-17 10:31:36,707 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.FormElement object at 0x000002F60CB5D400>]
+[D 2025-06-17 10:31:36,707 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"8dd4b100-4969-4d9b-956f-23fb873ec053","result":{"elements":[{"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","tagName":"input"}]}}
+[D 2025-06-17 10:31:36,707 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"d8258e8b-ca7a-4538-8a97-3ecdb5998382","method":"Element.getAttributes","params":{"names":["value"],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[I 2025-06-17 10:31:36,707 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 8dd4b100-4969-4d9b-956f-23fb873ec053, maybe command ignore response
+[D 2025-06-17 10:31:36,712 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"d8258e8b-ca7a-4538-8a97-3ecdb5998382","result":{"attributes":["Wo8aME"]}}
+[D 2025-06-17 10:31:36,713 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"dd2a2080-e74b-433b-9bf7-33b9e7744a0f","method":"Element.callFunction","params":{"functionName":"input.input","args":["\b",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[D 2025-06-17 10:31:36,713 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"d8258e8b-ca7a-4538-8a97-3ecdb5998382","result":{"attributes":["Wo8aME"]}}
+[I 2025-06-17 10:31:36,713 minium.Conn6656 connection#704 _handle_async_msg] received async msg: d8258e8b-ca7a-4538-8a97-3ecdb5998382, maybe command ignore response
+[D 2025-06-17 10:31:36,838 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"dd2a2080-e74b-433b-9bf7-33b9e7744a0f","result":{}}
+[D 2025-06-17 10:31:36,838 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"dd2a2080-e74b-433b-9bf7-33b9e7744a0f","result":{}}
+[D 2025-06-17 10:31:36,838 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"a73929dd-d290-475b-8fe7-53d77d4318d2","method":"Element.callFunction","params":{"functionName":"input.input","args":["\b",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[I 2025-06-17 10:31:36,838 minium.Conn6656 connection#704 _handle_async_msg] received async msg: dd2a2080-e74b-433b-9bf7-33b9e7744a0f, maybe command ignore response
+[D 2025-06-17 10:31:36,907 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"a73929dd-d290-475b-8fe7-53d77d4318d2","result":{}}
+[D 2025-06-17 10:31:36,907 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"ac6749b6-95ab-4457-918f-43f923caab7a","method":"Element.callFunction","params":{"functionName":"input.input","args":["\b",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[D 2025-06-17 10:31:36,908 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"a73929dd-d290-475b-8fe7-53d77d4318d2","result":{}}
+[I 2025-06-17 10:31:36,908 minium.Conn6656 connection#704 _handle_async_msg] received async msg: a73929dd-d290-475b-8fe7-53d77d4318d2, maybe command ignore response
+[D 2025-06-17 10:31:36,975 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ac6749b6-95ab-4457-918f-43f923caab7a","result":{}}
+[D 2025-06-17 10:31:36,976 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"4c9a6e68-8983-4e35-bf70-cd599b0ac82a","method":"Element.callFunction","params":{"functionName":"input.input","args":["\b",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[D 2025-06-17 10:31:36,976 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ac6749b6-95ab-4457-918f-43f923caab7a","result":{}}
+[I 2025-06-17 10:31:36,976 minium.Conn6656 connection#704 _handle_async_msg] received async msg: ac6749b6-95ab-4457-918f-43f923caab7a, maybe command ignore response
+[D 2025-06-17 10:31:37,013 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"4c9a6e68-8983-4e35-bf70-cd599b0ac82a","result":{}}
+[D 2025-06-17 10:31:37,014 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"4c9a6e68-8983-4e35-bf70-cd599b0ac82a","result":{}}
+[D 2025-06-17 10:31:37,014 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"ce8def5b-32a2-455f-8327-1c67e58f5ce6","method":"Element.callFunction","params":{"functionName":"input.input","args":["\b",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[I 2025-06-17 10:31:37,014 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 4c9a6e68-8983-4e35-bf70-cd599b0ac82a, maybe command ignore response
+[D 2025-06-17 10:31:37,073 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ce8def5b-32a2-455f-8327-1c67e58f5ce6","result":{}}
+[D 2025-06-17 10:31:37,074 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ce8def5b-32a2-455f-8327-1c67e58f5ce6","result":{}}
+[D 2025-06-17 10:31:37,074 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"83c86417-a32a-4c70-9100-560719113b3d","method":"Element.callFunction","params":{"functionName":"input.input","args":["\b",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[I 2025-06-17 10:31:37,074 minium.Conn6656 connection#704 _handle_async_msg] received async msg: ce8def5b-32a2-455f-8327-1c67e58f5ce6, maybe command ignore response
+[D 2025-06-17 10:31:37,136 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"83c86417-a32a-4c70-9100-560719113b3d","result":{}}
+[D 2025-06-17 10:31:37,137 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"63054753-297a-4914-b099-e823128451aa","method":"Element.callFunction","params":{"functionName":"input.input","args":["UQ",false],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[D 2025-06-17 10:31:37,137 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"83c86417-a32a-4c70-9100-560719113b3d","result":{}}
+[I 2025-06-17 10:31:37,137 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 83c86417-a32a-4c70-9100-560719113b3d, maybe command ignore response
+[D 2025-06-17 10:31:37,226 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"63054753-297a-4914-b099-e823128451aa","result":{}}
+[D 2025-06-17 10:31:37,226 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"63054753-297a-4914-b099-e823128451aa","result":{}}
+[I 2025-06-17 10:31:37,227 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 63054753-297a-4914-b099-e823128451aa, maybe command ignore response
+[D 2025-06-17 10:31:38,227 minium page#400 wait_for] waitFor: 1.000791072845459 s
+[D 2025-06-17 10:31:38,228 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"d2e5c9fc-6b33-43e3-b0ff-2875b2aa398d","method":"Element.getAttributes","params":{"names":["value"],"elementId":"5f4385db-33da-4777-9e61-ed9941ea282d","pageId":3}}
+[D 2025-06-17 10:31:38,231 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"d2e5c9fc-6b33-43e3-b0ff-2875b2aa398d","result":{"attributes":["UQ"]}}
+[D 2025-06-17 10:31:38,232 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"d2e5c9fc-6b33-43e3-b0ff-2875b2aa398d","result":{"attributes":["UQ"]}}
+[I 2025-06-17 10:31:38,232 minium.Conn6656 connection#704 _handle_async_msg] received async msg: d2e5c9fc-6b33-43e3-b0ff-2875b2aa398d, maybe command ignore response
+[I 2025-06-17 10:31:38,394 minium minitest#897 capture] capture assertEqual-success.png
+[D 2025-06-17 10:31:38,394 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"0a6d32dd-3fac-40e9-a3f2-7501c24c0c99","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:31:40,406 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:40,407 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertEqual-success.png not exists
+[D 2025-06-17 10:31:40,407 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"14e20e15-46ac-4490-8ac8-26bc7a21936c","method":"App.addBinding","params":{"name":"page_hook_onGenderChange_super_callback"}}
+[D 2025-06-17 10:31:40,409 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"14e20e15-46ac-4490-8ac8-26bc7a21936c","result":{}}
+[D 2025-06-17 10:31:40,410 minium.App1360 app#618 _evaluate_js] evaluate js file hookCurrentPageMethod [ALL]
+[D 2025-06-17 10:31:40,411 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"4d440d50-338d-47f8-bdd7-64fad4c3e0ce","method":"App.callFunction","params":{"functionDeclaration":"function hookCurrentPageMethod(){var o=getCurrentPages().pop();if(!o||!o.onGenderChange)throw new Error(\"page not support or no onGenderChange method\");if(!o.onGenderChange.__hooked__){var _=o.onGenderChange;o.onGenderChange=function(...o){\"undefined\"!=typeof page_hook_onGenderChange_super_callback&&page_hook_onGenderChange_super_callback(...o),_.call(this,...o)}.bind(o),o.onGenderChange.__hooked__=!0}}","args":[]}}
+[D 2025-06-17 10:31:40,413 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"4d440d50-338d-47f8-bdd7-64fad4c3e0ce","result":{}}
+[I 2025-06-17 10:31:40,413 minium page#716 _get_elements_by_css] try to get elements: .form-item:nth-child(3) .picker
+[D 2025-06-17 10:31:40,414 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"10a9ef6f-ac44-4fb4-ae45-4cdce45805b3","method":"Page.getElements","params":{"selector":".form-item:nth-child(3) .picker","pageId":3}}
+[D 2025-06-17 10:31:40,417 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"10a9ef6f-ac44-4fb4-ae45-4cdce45805b3","result":{"elements":[{"elementId":"84104cf4-4427-4e38-afaf-36a3f4c1fbd3","tagName":"picker"}]}}
+[I 2025-06-17 10:31:40,418 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.FormElement object at 0x000002F60CB3D090>]
+[D 2025-06-17 10:31:40,418 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"10a9ef6f-ac44-4fb4-ae45-4cdce45805b3","result":{"elements":[{"elementId":"84104cf4-4427-4e38-afaf-36a3f4c1fbd3","tagName":"picker"}]}}
+[I 2025-06-17 10:31:40,419 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 10a9ef6f-ac44-4fb4-ae45-4cdce45805b3, maybe command ignore response
+[D 2025-06-17 10:31:41,419 minium page#400 wait_for] waitFor: 1.0004491806030273 s
+[D 2025-06-17 10:31:41,420 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"b3ade4b8-fa5d-4f6d-898d-797c05093627","method":"Element.triggerEvent","params":{"type":"change","detail":{"value":1},"elementId":"84104cf4-4427-4e38-afaf-36a3f4c1fbd3","pageId":3}}
+[D 2025-06-17 10:31:41,426 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"b3ade4b8-fa5d-4f6d-898d-797c05093627","result":{}}
+[D 2025-06-17 10:31:41,426 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"b3ade4b8-fa5d-4f6d-898d-797c05093627","result":{}}
+[I 2025-06-17 10:31:41,427 minium.Conn6656 connection#704 _handle_async_msg] received async msg: b3ade4b8-fa5d-4f6d-898d-797c05093627, maybe command ignore response
+[D 2025-06-17 10:31:41,439 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"page_hook_onGenderChange_super_callback","args":[{"type":"change","timeStamp":7401,"target":{"id":"","offsetLeft":103,"offsetTop":268,"dataset":{}},"currentTarget":{"id":"","offsetLeft":103,"offsetTop":268,"dataset":{}},"mark":{},"detail":{"value":1},"mut":false,"_userTap":false,"__evName":"change"}]}}
+[D 2025-06-17 10:31:41,440 minium.App1360 app#1429 super_callback] Page.onGenderChange call hook result: [{'type': 'change', 'timeStamp': 7401, 'target': {'id': '', 'offsetLeft': 103, 'offsetTop': 268, 'dataset': {}}, 'currentTarget': {'id': '', 'offsetLeft': 103, 'offsetTop': 268, 'dataset': {}}, 'mark': {}, 'detail': {'value': 1}, 'mut': False, '_userTap': False, '__evName': 'change'}]
+[D 2025-06-17 10:31:41,443 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"page_hook_onGenderChange_super_callback","args":[{"type":"change","timeStamp":7403,"target":{"id":"","offsetLeft":103,"offsetTop":268,"dataset":{}},"currentTarget":{"id":"","offsetLeft":103,"offsetTop":268,"dataset":{}},"mark":{},"detail":{"value":1},"mut":false,"_userTap":false,"__evName":"change"}]}}
+[D 2025-06-17 10:31:41,444 minium.App1360 app#1429 super_callback] Page.onGenderChange call hook result: [{'type': 'change', 'timeStamp': 7403, 'target': {'id': '', 'offsetLeft': 103, 'offsetTop': 268, 'dataset': {}}, 'currentTarget': {'id': '', 'offsetLeft': 103, 'offsetTop': 268, 'dataset': {}}, 'mark': {}, 'detail': {'value': 1}, 'mut': False, '_userTap': False, '__evName': 'change'}]
+[I 2025-06-17 10:31:41,446 minium minitest#897 capture] capture assertTrue-success.png
+[D 2025-06-17 10:31:41,447 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"a4ae7083-70cd-4152-b341-cc9aae414400","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:31:43,458 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:43,458 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertTrue-success.png not exists
+[I 2025-06-17 10:31:43,459 minium page#716 _get_elements_by_css] try to get elements: .form-item:nth-child(3) .picker-text
+[D 2025-06-17 10:31:43,459 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"90c3d9a7-7a2e-42b6-94fa-8db8316cdf09","method":"Page.getElements","params":{"selector":".form-item:nth-child(3) .picker-text","pageId":3}}
+[D 2025-06-17 10:31:43,462 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"90c3d9a7-7a2e-42b6-94fa-8db8316cdf09","result":{"elements":[{"elementId":"13f0c8be-b846-413a-84b1-913548143e5c","tagName":"view"}]}}
+[I 2025-06-17 10:31:43,463 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000002F60CB5C590>]
+[D 2025-06-17 10:31:43,463 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"90c3d9a7-7a2e-42b6-94fa-8db8316cdf09","result":{"elements":[{"elementId":"13f0c8be-b846-413a-84b1-913548143e5c","tagName":"view"}]}}
+[D 2025-06-17 10:31:43,464 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"007fbb1d-fcb8-4d4f-be57-def2e3977060","method":"Element.getDOMProperties","params":{"names":["innerText"],"elementId":"13f0c8be-b846-413a-84b1-913548143e5c","pageId":3}}
+[I 2025-06-17 10:31:43,464 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 90c3d9a7-7a2e-42b6-94fa-8db8316cdf09, maybe command ignore response
+[D 2025-06-17 10:31:43,467 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"007fbb1d-fcb8-4d4f-be57-def2e3977060","result":{"properties":["女"]}}
+[D 2025-06-17 10:31:43,468 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"007fbb1d-fcb8-4d4f-be57-def2e3977060","result":{"properties":["女"]}}
+[I 2025-06-17 10:31:43,468 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 007fbb1d-fcb8-4d4f-be57-def2e3977060, maybe command ignore response
+[I 2025-06-17 10:31:43,484 minium minitest#897 capture] capture assertEqual-success.png
+[D 2025-06-17 10:31:43,484 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"b277fd21-f13a-4412-b1e9-74ec6f78a569","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:31:45,491 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:45,492 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertEqual-success.png not exists
+[D 2025-06-17 10:31:45,492 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"fffabe6d-ddb2-4994-b18f-077bba133cbb","method":"App.addBinding","params":{"name":"page_hook_onAgeChange_super_callback"}}
+[D 2025-06-17 10:31:45,494 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"fffabe6d-ddb2-4994-b18f-077bba133cbb","result":{}}
+[D 2025-06-17 10:31:45,495 minium.App1360 app#618 _evaluate_js] evaluate js file hookCurrentPageMethod [ALL]
+[D 2025-06-17 10:31:45,495 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"89329ab9-9f3d-4620-ae64-e749958ea49b","method":"App.callFunction","params":{"functionDeclaration":"function hookCurrentPageMethod(){var o=getCurrentPages().pop();if(!o||!o.onAgeChange)throw new Error(\"page not support or no onAgeChange method\");if(!o.onAgeChange.__hooked__){var _=o.onAgeChange;o.onAgeChange=function(...o){\"undefined\"!=typeof page_hook_onAgeChange_super_callback&&page_hook_onAgeChange_super_callback(...o),_.call(this,...o)}.bind(o),o.onAgeChange.__hooked__=!0}}","args":[]}}
+[D 2025-06-17 10:31:45,497 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"89329ab9-9f3d-4620-ae64-e749958ea49b","result":{}}
+[I 2025-06-17 10:31:45,498 minium page#716 _get_elements_by_css] try to get elements: .form-item:nth-child(4) .picker
+[D 2025-06-17 10:31:45,498 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"7a37f4bd-3463-4565-aa60-a8a8b8e7c343","method":"Page.getElements","params":{"selector":".form-item:nth-child(4) .picker","pageId":3}}
+[D 2025-06-17 10:31:45,501 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"7a37f4bd-3463-4565-aa60-a8a8b8e7c343","result":{"elements":[{"elementId":"11d5d249-f075-424a-b23f-78bbfcca7e02","tagName":"picker"}]}}
+[I 2025-06-17 10:31:45,502 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.FormElement object at 0x000002F60CB3DBD0>]
+[D 2025-06-17 10:31:45,502 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"7a37f4bd-3463-4565-aa60-a8a8b8e7c343","result":{"elements":[{"elementId":"11d5d249-f075-424a-b23f-78bbfcca7e02","tagName":"picker"}]}}
+[I 2025-06-17 10:31:45,503 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 7a37f4bd-3463-4565-aa60-a8a8b8e7c343, maybe command ignore response
+[D 2025-06-17 10:31:46,503 minium page#400 wait_for] waitFor: 1.0006136894226074 s
+[D 2025-06-17 10:31:46,504 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"ad00c10f-15f6-46bd-9571-bde9fb8eba3e","method":"Element.triggerEvent","params":{"type":"change","detail":{"value":14},"elementId":"11d5d249-f075-424a-b23f-78bbfcca7e02","pageId":3}}
+[D 2025-06-17 10:31:46,508 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ad00c10f-15f6-46bd-9571-bde9fb8eba3e","result":{}}
+[D 2025-06-17 10:31:46,508 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ad00c10f-15f6-46bd-9571-bde9fb8eba3e","result":{}}
+[I 2025-06-17 10:31:46,509 minium.Conn6656 connection#704 _handle_async_msg] received async msg: ad00c10f-15f6-46bd-9571-bde9fb8eba3e, maybe command ignore response
+[D 2025-06-17 10:31:46,523 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"page_hook_onAgeChange_super_callback","args":[{"type":"change","timeStamp":12485,"target":{"id":"","offsetLeft":103,"offsetTop":320,"dataset":{}},"currentTarget":{"id":"","offsetLeft":103,"offsetTop":320,"dataset":{}},"mark":{},"detail":{"value":14},"mut":false,"_userTap":false,"__evName":"change"}]}}
+[D 2025-06-17 10:31:46,524 minium.App1360 app#1429 super_callback] Page.onAgeChange call hook result: [{'type': 'change', 'timeStamp': 12485, 'target': {'id': '', 'offsetLeft': 103, 'offsetTop': 320, 'dataset': {}}, 'currentTarget': {'id': '', 'offsetLeft': 103, 'offsetTop': 320, 'dataset': {}}, 'mark': {}, 'detail': {'value': 14}, 'mut': False, '_userTap': False, '__evName': 'change'}]
+[D 2025-06-17 10:31:46,527 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"page_hook_onAgeChange_super_callback","args":[{"type":"change","timeStamp":12485,"target":{"id":"","offsetLeft":103,"offsetTop":320,"dataset":{}},"currentTarget":{"id":"","offsetLeft":103,"offsetTop":320,"dataset":{}},"mark":{},"detail":{"value":14},"mut":false,"_userTap":false,"__evName":"change"}]}}
+[D 2025-06-17 10:31:46,528 minium.App1360 app#1429 super_callback] Page.onAgeChange call hook result: [{'type': 'change', 'timeStamp': 12485, 'target': {'id': '', 'offsetLeft': 103, 'offsetTop': 320, 'dataset': {}}, 'currentTarget': {'id': '', 'offsetLeft': 103, 'offsetTop': 320, 'dataset': {}}, 'mark': {}, 'detail': {'value': 14}, 'mut': False, '_userTap': False, '__evName': 'change'}]
+[I 2025-06-17 10:31:46,530 minium minitest#897 capture] capture assertTrue-success.png
+[D 2025-06-17 10:31:46,531 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"4f71f638-e2ce-478e-ae29-3aa65ed2ca9c","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:31:48,536 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:48,537 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertTrue-success.png not exists
+[I 2025-06-17 10:31:48,537 minium page#716 _get_elements_by_css] try to get elements: .form-item:nth-child(4) .picker-text
+[D 2025-06-17 10:31:48,537 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"dd837f20-fe50-40d1-93b3-ad0ac84752db","method":"Page.getElements","params":{"selector":".form-item:nth-child(4) .picker-text","pageId":3}}
+[D 2025-06-17 10:31:48,541 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"dd837f20-fe50-40d1-93b3-ad0ac84752db","result":{"elements":[{"elementId":"31357504-0806-42de-9ef0-73485f8164ab","tagName":"view"}]}}
+[I 2025-06-17 10:31:48,541 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000002F60CB3C2D0>]
+[D 2025-06-17 10:31:48,542 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"dd837f20-fe50-40d1-93b3-ad0ac84752db","result":{"elements":[{"elementId":"31357504-0806-42de-9ef0-73485f8164ab","tagName":"view"}]}}
+[D 2025-06-17 10:31:48,542 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"a7f20b42-7ce8-4856-8d5b-b2b50ccff680","method":"Element.getDOMProperties","params":{"names":["innerText"],"elementId":"31357504-0806-42de-9ef0-73485f8164ab","pageId":3}}
+[I 2025-06-17 10:31:48,542 minium.Conn6656 connection#704 _handle_async_msg] received async msg: dd837f20-fe50-40d1-93b3-ad0ac84752db, maybe command ignore response
+[D 2025-06-17 10:31:48,545 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"a7f20b42-7ce8-4856-8d5b-b2b50ccff680","result":{"properties":["15岁"]}}
+[D 2025-06-17 10:31:48,546 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"a7f20b42-7ce8-4856-8d5b-b2b50ccff680","result":{"properties":["15岁"]}}
+[I 2025-06-17 10:31:48,547 minium.Conn6656 connection#704 _handle_async_msg] received async msg: a7f20b42-7ce8-4856-8d5b-b2b50ccff680, maybe command ignore response
+[I 2025-06-17 10:31:48,560 minium minitest#897 capture] capture assertEqual-success.png
+[D 2025-06-17 10:31:48,561 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"15b8671b-89f3-4ca9-a702-48e005f64fb7","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:31:50,564 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:50,565 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertEqual-success.png not exists
+[D 2025-06-17 10:31:50,566 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"2723213c-b650-4ab0-8b54-3200eb742e74","method":"App.addBinding","params":{"name":"page_hook_submitForm_super_callback"}}
+[D 2025-06-17 10:31:50,567 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"2723213c-b650-4ab0-8b54-3200eb742e74","result":{}}
+[D 2025-06-17 10:31:50,568 minium.App1360 app#618 _evaluate_js] evaluate js file hookCurrentPageMethod [ALL]
+[D 2025-06-17 10:31:50,568 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"74faaa57-bb37-4fc1-9bc7-09ce4dcf43cf","method":"App.callFunction","params":{"functionDeclaration":"function hookCurrentPageMethod(){var o=getCurrentPages().pop();if(!o||!o.submitForm)throw new Error(\"page not support or no submitForm method\");if(!o.submitForm.__hooked__){var _=o.submitForm;o.submitForm=function(...o){\"undefined\"!=typeof page_hook_submitForm_super_callback&&page_hook_submitForm_super_callback(...o),_.call(this,...o)}.bind(o),o.submitForm.__hooked__=!0}}","args":[]}}
+[D 2025-06-17 10:31:50,572 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"74faaa57-bb37-4fc1-9bc7-09ce4dcf43cf","result":{}}
+[I 2025-06-17 10:31:50,573 minium page#716 _get_elements_by_css] try to get elements: .submit-btn
+[D 2025-06-17 10:31:50,573 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"89b436be-1c76-4694-a034-d8a4573937bc","method":"Page.getElements","params":{"selector":".submit-btn","pageId":3}}
+[D 2025-06-17 10:31:50,577 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"89b436be-1c76-4694-a034-d8a4573937bc","result":{"elements":[{"elementId":"be06a157-773a-4567-bc9c-378e83e0b43f","tagName":"button"}]}}
+[I 2025-06-17 10:31:50,577 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000002F60CB3D090>]
+[D 2025-06-17 10:31:50,577 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"89b436be-1c76-4694-a034-d8a4573937bc","result":{"elements":[{"elementId":"be06a157-773a-4567-bc9c-378e83e0b43f","tagName":"button"}]}}
+[D 2025-06-17 10:31:50,578 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"bedece1f-0665-402e-aa9c-84847453b711","method":"Element.getStyles","params":{"names":["pointer-events"],"elementId":"be06a157-773a-4567-bc9c-378e83e0b43f","pageId":3}}
+[I 2025-06-17 10:31:50,578 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 89b436be-1c76-4694-a034-d8a4573937bc, maybe command ignore response
+[D 2025-06-17 10:31:50,584 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"bedece1f-0665-402e-aa9c-84847453b711","result":{"styles":["auto"]}}
+[D 2025-06-17 10:31:50,585 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"356760e2-5478-4ce0-9a94-ceba9f4722ef","method":"Element.tap","params":{"elementId":"be06a157-773a-4567-bc9c-378e83e0b43f","pageId":3}}
+[D 2025-06-17 10:31:50,585 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"bedece1f-0665-402e-aa9c-84847453b711","result":{"styles":["auto"]}}
+[I 2025-06-17 10:31:50,585 minium.Conn6656 connection#704 _handle_async_msg] received async msg: bedece1f-0665-402e-aa9c-84847453b711, maybe command ignore response
+[D 2025-06-17 10:31:50,659 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"page_hook_submitForm_super_callback","args":[{"type":"tap","timeStamp":16632,"target":{"id":"","offsetLeft":55,"offsetTop":398,"dataset":{}},"currentTarget":{"id":"","offsetLeft":55,"offsetTop":398,"dataset":{}},"mark":{},"detail":{"x":195.59375,"y":421.390625},"touches":[{"identifier":0,"clientX":195.59375,"clientY":421.390625,"pageX":195.59375,"pageY":421.390625,"force":1}],"changedTouches":[{"identifier":0,"clientX":195.59375,"clientY":421.390625,"pageX":19
+[D 2025-06-17 10:31:50,660 minium.App1360 app#1429 super_callback] Page.submitForm call hook result: [{'type': 'tap', 'timeStamp': 16632, 'target': {'id': '', 'offsetLeft': 55, 'offsetTop': 398, 'dataset': {}}, 'currentTarget': {'id': '', 'offsetLeft': 55, 'offsetTop': 398, 'dataset': {}}, 'mark': {}, 'detail': {'x': 195.59375, 'y': 421.390625}, 'touches': [{'identifier': 0, 'clientX': 195.59375, 'clientY': 421.390625, 'pageX': 195.59375, 'pageY': 421.390625, 'force': 1}], 'changedTouches': [{'identifier': 0, 'clientX': 195.59375, 'clientY': 421.390625, 'pageX': 195.59375, 'pageY': 421.390625, 'force': 1}], 'mut': False, '_userTap': True, '__evName': 'tap', '_requireActive': True, '_relatedInfo': {'anchorTargetText': '保存修改', 'anchorRelatedText': '', 'anchorTapTime': 1750127510653}, '_allowWriteOnly': True}]
+[D 2025-06-17 10:31:50,666 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"356760e2-5478-4ce0-9a94-ceba9f4722ef","result":{"pageX":195.59375,"pageY":421.390625,"clientX":195.59375,"clientY":421.390625}}
+[D 2025-06-17 10:31:50,667 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"356760e2-5478-4ce0-9a94-ceba9f4722ef","result":{"pageX":195.59375,"pageY":421.390625,"clientX":195.59375,"clientY":421.390625}}
+[I 2025-06-17 10:31:50,667 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 356760e2-5478-4ce0-9a94-ceba9f4722ef, maybe command ignore response
+[D 2025-06-17 10:31:50,758 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"showToast_before_1750127412844","args":[{"title":"保存成功","icon":"none","duration":2000},0.637109665677577]}}
+[D 2025-06-17 10:31:50,759 minium.App1360 app#1344 super_before] showToast before hook result: [{'title': '保存成功', 'icon': 'none', 'duration': 2000}, 0.637109665677577]
+[D 2025-06-17 10:31:50,765 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"showToast_callback_1750127412844","args":[{"errMsg":"showToast:ok"},0.637109665677577]}}
+[D 2025-06-17 10:31:50,765 minium.App1360 app#1366 super_callback] wx.showToast callback hook result: [{'errMsg': 'showToast:ok'}, 0.637109665677577]
+[D 2025-06-17 10:31:52,667 minium page#400 wait_for] waitFor: 1.0002200603485107 s
+[I 2025-06-17 10:31:52,671 minium minitest#897 capture] capture assertTrue-success.png
+[D 2025-06-17 10:31:52,672 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"c04940b0-d5bc-44ed-a4f8-c7f54ed4fc81","method":"App.captureScreenshot","params":{}}
+[D 2025-06-17 10:31:52,770 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"navigateBack_before_global","args":[]}}
+[E 2025-06-17 10:31:52,771 minium.Conn6656 connection#307 _callback] call async function callback error, ([],)
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\connection.py", line 302, in _callback
+    ret = callback(*_args)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\callback.py", line 32, in callback
+    self.__callback(*args)
+    ~~~~~~~~~~~~~~~^^^^^^^
+TypeError: App._hook_navigation.<locals>.callback() missing 1 required positional argument: 'obj'
+[W 2025-06-17 10:31:54,676 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:31:54,677 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertTrue-success.png not exists
+[D 2025-06-17 10:31:54,678 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"841107df-dd47-4730-9d80-1638b12bd376","method":"Page.getData","params":{"pageId":3}}
+[D 2025-06-17 10:31:54,681 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"841107df-dd47-4730-9d80-1638b12bd376","result":{"data":{"imgurl":"https://test-agent.v9m.top","defaultAvatar":"/images/header.png","avatarUrl":"https://test-agent.v9m.top/images/a8cAv1pO3BG8K2lAUoR5TvBDNL7BqSrhmWR8jqzn.jpg","nickname":"UQ","genderList":["男","女","未知"],"genderIndex":1,"ageList":["1岁","2岁","3岁","4岁","5岁","6岁","7岁","8岁","9岁","10岁","11岁","12岁","13岁","14岁","15岁","16岁","17岁","18岁","19岁","20岁","21岁","22岁","23岁","24岁","25岁","26岁","27岁","28岁","29岁","30岁","31岁","32岁","33岁","34岁","35岁","36岁","37
+[D 2025-06-17 10:31:55,682 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"b35c345a-f138-42ec-9590-eda7df7ed108","method":"Page.getData","params":{"pageId":3}}
+[D 2025-06-17 10:31:55,685 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"b35c345a-f138-42ec-9590-eda7df7ed108","result":{"data":{"imgurl":"https://test-agent.v9m.top","defaultAvatar":"/images/header.png","avatarUrl":"https://test-agent.v9m.top/images/a8cAv1pO3BG8K2lAUoR5TvBDNL7BqSrhmWR8jqzn.jpg","nickname":"UQ","genderList":["男","女","未知"],"genderIndex":1,"ageList":["1岁","2岁","3岁","4岁","5岁","6岁","7岁","8岁","9岁","10岁","11岁","12岁","13岁","14岁","15岁","16岁","17岁","18岁","19岁","20岁","21岁","22岁","23岁","24岁","25岁","26岁","27岁","28岁","29岁","30岁","31岁","32岁","33岁","34岁","35岁","36岁","37
+[D 2025-06-17 10:31:56,686 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"ebe63fb6-526b-47b7-b1e8-df977911694e","method":"Page.getData","params":{"pageId":3}}
+[D 2025-06-17 10:31:56,690 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"ebe63fb6-526b-47b7-b1e8-df977911694e","result":{"data":{"imgurl":"https://test-agent.v9m.top","defaultAvatar":"/images/header.png","avatarUrl":"https://test-agent.v9m.top/images/a8cAv1pO3BG8K2lAUoR5TvBDNL7BqSrhmWR8jqzn.jpg","nickname":"UQ","genderList":["男","女","未知"],"genderIndex":1,"ageList":["1岁","2岁","3岁","4岁","5岁","6岁","7岁","8岁","9岁","10岁","11岁","12岁","13岁","14岁","15岁","16岁","17岁","18岁","19岁","20岁","21岁","22岁","23岁","24岁","25岁","26岁","27岁","28岁","29岁","30岁","31岁","32岁","33岁","34岁","35岁","36岁","37
+[D 2025-06-17 10:31:56,690 minium.Conn6656 connection#427 _safely_send] ASYNC_SEND > [3255797606656]{"id":"debdf024-eee5-4281-a41a-d15e3239f0bc","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/my/my"}]}}
+[D 2025-06-17 10:31:56,692 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/my/my"}]}}
+[D 2025-06-17 10:31:58,001 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/my/my","query":{},"openType":"switchTab","timeStamp":1750127517999,"webviewId":4,"routeEventId":"4_1750127517501","renderer":"webview"},1750127518000]}}
+[I 2025-06-17 10:31:58,002 minium.App1360 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/my/my', 'query': {}, 'openType': 'switchTab', 'timeStamp': 1750127517999, 'webviewId': 4, 'routeEventId': '4_1750127517501', 'renderer': 'webview'}, 1750127518000]}
+[D 2025-06-17 10:31:58,004 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"debdf024-eee5-4281-a41a-d15e3239f0bc","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-17 10:31:58,005 minium.Conn6656 connection#704 _handle_async_msg] received async msg: debdf024-eee5-4281-a41a-d15e3239f0bc
+[D 2025-06-17 10:32:01,006 minium page#400 wait_for] waitFor: 3.000354528427124 s
+[I 2025-06-17 10:32:01,006 minium.App1360 app#913 redirect_to] RedirectTo: /page/update_info/update_info
+[D 2025-06-17 10:32:01,007 minium.Conn6656 connection#427 _safely_send] ASYNC_SEND > [3255797606656]{"id":"72090672-0191-4779-b118-01750e77cba9","method":"App.callWxMethod","params":{"method":"redirectTo","args":[{"url":"/page/update_info/update_info"}]}}
+[D 2025-06-17 10:32:01,009 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"redirectTo_before_global","args":[{"url":"/page/update_info/update_info"}]}}
+[D 2025-06-17 10:32:01,746 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"method":"App.bindingCalled","params":{"name":"onAppRouteDone","args":[{"path":"page/update_info/update_info","query":{},"openType":"redirectTo","timeStamp":1750127521743,"webviewId":5,"routeEventId":"5_1750127521285","renderer":"webview"},1750127521745]}}
+[I 2025-06-17 10:32:01,747 minium.App1360 app#1226 _on_route_changed] Route changed, {'name': 'onAppRouteDone', 'args': [{'path': 'page/update_info/update_info', 'query': {}, 'openType': 'redirectTo', 'timeStamp': 1750127521743, 'webviewId': 5, 'routeEventId': '5_1750127521285', 'renderer': 'webview'}, 1750127521745]}
+[D 2025-06-17 10:32:01,748 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"72090672-0191-4779-b118-01750e77cba9","result":{"result":{"errMsg":"redirectTo:ok"}}}
+[I 2025-06-17 10:32:01,749 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 72090672-0191-4779-b118-01750e77cba9
+[D 2025-06-17 10:32:03,750 minium page#400 wait_for] waitFor: 2.0005738735198975 s
+[I 2025-06-17 10:32:03,751 minium page#716 _get_elements_by_css] try to get elements: .input
+[D 2025-06-17 10:32:03,752 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"63d79f93-853f-4455-a195-46452ad4ca77","method":"Page.getElements","params":{"selector":".input","pageId":5}}
+[D 2025-06-17 10:32:03,758 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"63d79f93-853f-4455-a195-46452ad4ca77","result":{"elements":[{"elementId":"692abe33-e74b-414d-9bb6-79c860800333","tagName":"input"}]}}
+[I 2025-06-17 10:32:03,759 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.FormElement object at 0x000002F60CB710F0>]
+[D 2025-06-17 10:32:03,759 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"63d79f93-853f-4455-a195-46452ad4ca77","result":{"elements":[{"elementId":"692abe33-e74b-414d-9bb6-79c860800333","tagName":"input"}]}}
+[D 2025-06-17 10:32:03,760 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"f72c6edb-766a-46be-ae1c-7315d8250374","method":"Element.getAttributes","params":{"names":["value"],"elementId":"692abe33-e74b-414d-9bb6-79c860800333","pageId":5}}
+[I 2025-06-17 10:32:03,760 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 63d79f93-853f-4455-a195-46452ad4ca77, maybe command ignore response
+[D 2025-06-17 10:32:03,770 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"f72c6edb-766a-46be-ae1c-7315d8250374","result":{"attributes":["UQ"]}}
+[D 2025-06-17 10:32:03,771 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"f72c6edb-766a-46be-ae1c-7315d8250374","result":{"attributes":["UQ"]}}
+[I 2025-06-17 10:32:03,771 minium page#716 _get_elements_by_css] try to get elements: .form-item:nth-child(3) .picker-text
+[I 2025-06-17 10:32:03,771 minium.Conn6656 connection#704 _handle_async_msg] received async msg: f72c6edb-766a-46be-ae1c-7315d8250374, maybe command ignore response
+[D 2025-06-17 10:32:03,771 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"5d5d8c80-50bc-48bc-a597-3341e4f7a1e7","method":"Page.getElements","params":{"selector":".form-item:nth-child(3) .picker-text","pageId":5}}
+[D 2025-06-17 10:32:03,776 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"5d5d8c80-50bc-48bc-a597-3341e4f7a1e7","result":{"elements":[{"elementId":"a064c0e9-d499-40d2-b8a3-e525e5946808","tagName":"view"}]}}
+[I 2025-06-17 10:32:03,777 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000002F60CB710F0>]
+[D 2025-06-17 10:32:03,777 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"5d5d8c80-50bc-48bc-a597-3341e4f7a1e7","result":{"elements":[{"elementId":"a064c0e9-d499-40d2-b8a3-e525e5946808","tagName":"view"}]}}
+[D 2025-06-17 10:32:03,778 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"7d258edb-dbfb-4cfe-be66-0ecc4cc69814","method":"Element.getDOMProperties","params":{"names":["innerText"],"elementId":"a064c0e9-d499-40d2-b8a3-e525e5946808","pageId":5}}
+[I 2025-06-17 10:32:03,778 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 5d5d8c80-50bc-48bc-a597-3341e4f7a1e7, maybe command ignore response
+[D 2025-06-17 10:32:03,782 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"7d258edb-dbfb-4cfe-be66-0ecc4cc69814","result":{"properties":["女"]}}
+[D 2025-06-17 10:32:03,782 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"7d258edb-dbfb-4cfe-be66-0ecc4cc69814","result":{"properties":["女"]}}
+[I 2025-06-17 10:32:03,783 minium page#716 _get_elements_by_css] try to get elements: .form-item:nth-child(4) .picker-text
+[I 2025-06-17 10:32:03,783 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 7d258edb-dbfb-4cfe-be66-0ecc4cc69814, maybe command ignore response
+[D 2025-06-17 10:32:03,783 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"99e824cf-fcd7-41ef-bfc1-30614670c707","method":"Page.getElements","params":{"selector":".form-item:nth-child(4) .picker-text","pageId":5}}
+[D 2025-06-17 10:32:03,787 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"99e824cf-fcd7-41ef-bfc1-30614670c707","result":{"elements":[{"elementId":"37bfc396-fdbf-4248-a7de-3b953fb40faf","tagName":"view"}]}}
+[I 2025-06-17 10:32:03,787 minium page#749 _get_elements_by_css] find elements success: [<minium.miniprogram.base_driver.element.BaseElement object at 0x000002F60CB70FC0>]
+[D 2025-06-17 10:32:03,788 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"99e824cf-fcd7-41ef-bfc1-30614670c707","result":{"elements":[{"elementId":"37bfc396-fdbf-4248-a7de-3b953fb40faf","tagName":"view"}]}}
+[D 2025-06-17 10:32:03,788 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"2b6521b0-f663-4704-b944-c0fd0993049d","method":"Element.getDOMProperties","params":{"names":["innerText"],"elementId":"37bfc396-fdbf-4248-a7de-3b953fb40faf","pageId":5}}
+[I 2025-06-17 10:32:03,788 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 99e824cf-fcd7-41ef-bfc1-30614670c707, maybe command ignore response
+[D 2025-06-17 10:32:03,791 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"2b6521b0-f663-4704-b944-c0fd0993049d","result":{"properties":["15岁"]}}
+[D 2025-06-17 10:32:03,792 minium.Conn6656 connection#660 __on_message] RECV < [3255797606656]{"id":"2b6521b0-f663-4704-b944-c0fd0993049d","result":{"properties":["15岁"]}}
+[I 2025-06-17 10:32:03,793 minium.Conn6656 connection#704 _handle_async_msg] received async msg: 2b6521b0-f663-4704-b944-c0fd0993049d, maybe command ignore response
+[I 2025-06-17 10:32:03,807 minium minitest#897 capture] capture assertEqual-success.png
+[D 2025-06-17 10:32:03,808 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"3b73925b-7ddd-4791-acbe-93c424c35fe7","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:32:05,815 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:32:05,816 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertEqual-success.png not exists
+[I 2025-06-17 10:32:05,829 minium minitest#897 capture] capture assertEqual-success.png
+[D 2025-06-17 10:32:05,829 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"669d8dcd-cd7a-4d5e-92bb-28afd67b4af8","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:32:07,831 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:32:07,832 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertEqual-success.png not exists
+[I 2025-06-17 10:32:07,845 minium minitest#897 capture] capture assertEqual-success.png
+[D 2025-06-17 10:32:07,846 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"5167c23b-123f-4907-bc55-b1fece5bfeb7","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:32:09,847 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:32:09,848 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\assertEqual-success.png not exists
+[I 2025-06-17 10:32:09,848 minium demo4#140 _verify_changes] 所有修改验证成功
+[I 2025-06-17 10:32:09,848 minium demo4#43 test_edit_user_info] 第 0 次测试完成
+[I 2025-06-17 10:32:09,849 minium minitest#796 _callTestMethod] end test method
+[D 2025-06-17 10:32:09,849 minium minitest#799 _miniTearDown] =========Current case Down: test_edit_user_info_1_0=========
+[I 2025-06-17 10:32:09,850 minium minitest#897 capture] capture teardown.png
+[D 2025-06-17 10:32:09,850 minium.Conn6656 connection#427 _safely_send] SEND > [3255797606656]{"id":"28e74c2b-f3b2-45a4-8f9c-dbb7031afef7","method":"App.captureScreenshot","params":{}}
+[W 2025-06-17 10:32:11,863 minium.App1360 app#682 screen_shot] 截图指令响应失败, 可能因为开发者工具不在前台导致
+[W 2025-06-17 10:32:11,864 minium minitest#929 capture] D:\xcx\v9m_client\outputs\20250617102956\test_edit_user_info_1_0\20250617103013739757\images\teardown.png not exists
+[I 2025-06-17 10:32:11,865 minium basenative#59 wrapper] call BaseNative.get_start_up
+[I 2025-06-17 10:32:11,865 minium basenative#63 wrapper] call BaseNative.get_start_up end 

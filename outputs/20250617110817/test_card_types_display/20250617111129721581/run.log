@@ -1,0 +1,99 @@
+[I 2025-06-17 11:11:29,733 minium minitest#432 _miniSetUp] =========Current case: test_card_types_display=========
+[I 2025-06-17 11:11:29,735 minium minitest#435 _miniSetUp] package info: D:.xcx.v9m_client.demo2, case info: RechargePageTest.test_card_types_display
+[I 2025-06-17 11:11:29,736 minium basenative#59 wrapper] call BaseNative.check_connection
+[I 2025-06-17 11:11:29,738 minium basenative#63 wrapper] call BaseNative.check_connection end True
+[I 2025-06-17 11:11:29,739 minium basenative#59 wrapper] call BaseNative.back_to_miniprogram
+[I 2025-06-17 11:11:29,742 minium basenative#794 back_to_miniprogram] try back_to_miniprogram 3
+[I 2025-06-17 11:11:29,744 minium basenative#63 wrapper] call BaseNative.back_to_miniprogram end 
+[D 2025-06-17 11:11:29,747 minium.Conn4112 connection#427 _safely_send] ASYNC_SEND > [1120706554112]{"id":"0837d76e-879b-4210-94b1-23427fe3611d","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 11:11:29,750 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 11:11:39,763 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"0837d76e-879b-4210-94b1-23427fe3611d","error":{"message":"timeout"}}
+[E 2025-06-17 11:11:39,764 minium.Conn4112 connection#668 __on_message] [0837d76e-879b-4210-94b1-23427fe3611d]: timeout
+[I 2025-06-17 11:11:39,765 minium.Conn4112 connection#704 _handle_async_msg] received async msg: 0837d76e-879b-4210-94b1-23427fe3611d
+[W 2025-06-17 11:11:39,766 minium.App8816 app#1172 _change_route_async] 可能因频繁调用switchTab导致timeout
+[W 2025-06-17 11:11:44,782 minium.App8816 app#1180 _change_route_async] recall switchTab
+[D 2025-06-17 11:11:44,783 minium.Conn4112 connection#427 _safely_send] ASYNC_SEND > [1120706554112]{"id":"77c177a6-96a0-40b2-96c1-ea2f1db9b9b0","method":"App.callWxMethod","params":{"method":"switchTab","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 11:11:44,786 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"method":"App.bindingCalled","params":{"name":"switchTab_before_global","args":[{"url":"/page/index/index"}]}}
+[D 2025-06-17 11:11:44,790 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"77c177a6-96a0-40b2-96c1-ea2f1db9b9b0","result":{"result":{"errMsg":"switchTab:ok"}}}
+[I 2025-06-17 11:11:44,791 minium.Conn4112 connection#704 _handle_async_msg] received async msg: 77c177a6-96a0-40b2-96c1-ea2f1db9b9b0
+[D 2025-06-17 11:11:49,795 minium.Conn4112 connection#427 _safely_send] SEND > [1120706554112]{"id":"3eb9454b-3c4c-452b-a021-c08a2fcb4ebf","method":"App.getCurrentPage","params":{}}
+[D 2025-06-17 11:11:49,798 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"3eb9454b-3c4c-452b-a021-c08a2fcb4ebf","result":{"pageId":4,"path":"pageA/webPage/webPage","query":{"src":"https://test-api.v9m.top"}}}
+[D 2025-06-17 11:11:49,799 minium.App8816 app#618 _evaluate_js] evaluate js file getCurrentPages [ALL]
+[D 2025-06-17 11:11:49,800 minium.Conn4112 connection#427 _safely_send] SEND > [1120706554112]{"id":"cb46a213-879a-49b4-a35f-1e3fa9ed5b28","method":"App.callFunction","params":{"functionDeclaration":"function miniumGetCurrentPages(e){var r=getCurrentPages();return e&&(r=[r.pop()]),r=r.map((function(e){if(e){let{route:r}=e;const n=r.indexOf(\"__plugin__/\");return n>-1&&(r=\"plugin-private://\"+r.slice(n+11)),{pageId:e.__wxWebviewId__,path:r,query:e.options,renderer:e.renderer}}})),e?r.pop():r}","args":[true]}}
+[D 2025-06-17 11:11:49,803 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"cb46a213-879a-49b4-a35f-1e3fa9ed5b28","result":{"result":{"pageId":4,"path":"pageA/webPage/webPage","query":{"src":"https://test-api.v9m.top"},"renderer":"webview"}}}
+[W 2025-06-17 11:11:49,804 minium.App8816 app#1013 switch_tab] Switch tab(/page/index/index) but(/pageA/webPage/webPage)
+[I 2025-06-17 11:11:49,806 minium minitest#897 capture] capture setup.png
+[D 2025-06-17 11:11:49,807 minium.Conn4112 connection#427 _safely_send] SEND > [1120706554112]{"id":"d9061420-9720-4af8-9fc9-a258625c46f4","method":"App.captureScreenshot","params":{}}
+[D 2025-06-17 11:11:49,851 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"d9061420-9720-4af8-9fc9-a258625c46f4","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAACtVJREFUeJzt1CEBACAQwECgf97XSCIwcZdgantmFkDD+R0A8FgSEGJJQIglASGWBIRYEhBiSUCIJQEhlgSEWBIQYklAiCUBIZYEhFgSEGJJQIglASGWBIRYEhBiSUCIJQEhlgSEWBIQYklAiCUBIZYEhFgSEGJJQIglASGWBIRYEhBiSUCIJQEhlgSEWBIQYklAiCUBIZYEhFgSEGJJQIglASGWBIRYEhBiSUCIJQEhlgSEWBIQYklAiCUBIZYEhFgSEGJJQIglASGWBIRYEhBiSUCIJQEhlgSEWBIQYklAiCUBIZYEhFgSEGJJQIglASGWBIRYEhBiSUCIJQEhlgSEWBIQYklAiCUBIZYEhFgSEGJJQIglASGWBIRYEhBiS
+[I 2025-06-17 11:11:49,854 minium minitest#487 _miniSetUp] =========case: test_card_types_display start=========
+[I 2025-06-17 11:11:49,855 minium.App8816 app#913 redirect_to] RedirectTo: /page/online_recharge/online_recharge
+[D 2025-06-17 11:11:49,857 minium.Conn4112 connection#427 _safely_send] ASYNC_SEND > [1120706554112]{"id":"0ba96a58-07be-48ee-8e20-bcc3c4dfa7d9","method":"App.callWxMethod","params":{"method":"redirectTo","args":[{"url":"/page/online_recharge/online_recharge"}]}}
+[D 2025-06-17 11:11:49,861 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"method":"App.bindingCalled","params":{"name":"redirectTo_before_global","args":[{"url":"/page/online_recharge/online_recharge"}]}}
+[D 2025-06-17 11:11:59,878 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"0ba96a58-07be-48ee-8e20-bcc3c4dfa7d9","error":{"message":"timeout"}}
+[E 2025-06-17 11:11:59,879 minium.Conn4112 connection#668 __on_message] [0ba96a58-07be-48ee-8e20-bcc3c4dfa7d9]: timeout
+[I 2025-06-17 11:11:59,880 minium.Conn4112 connection#704 _handle_async_msg] received async msg: 0ba96a58-07be-48ee-8e20-bcc3c4dfa7d9
+[W 2025-06-17 11:11:59,882 minium.App8816 app#1172 _change_route_async] 可能因频繁调用redirectTo导致timeout
+[D 2025-06-17 11:12:14,902 minium minitest#799 _miniTearDown] =========Current case Down: test_card_types_display=========
+[I 2025-06-17 11:12:14,903 minium minitest#897 capture] capture teardown.png
+[D 2025-06-17 11:12:14,904 minium.Conn4112 connection#427 _safely_send] SEND > [1120706554112]{"id":"2225a5f0-e053-495d-8547-3e2bf9e5e8a7","method":"App.captureScreenshot","params":{}}
+[D 2025-06-17 11:12:14,960 minium.Conn4112 connection#660 __on_message] RECV < [1120706554112]{"id":"2225a5f0-e053-495d-8547-3e2bf9e5e8a7","result":{"data":"iVBORw0KGgoAAAANSUhEUgAAAYYAAANMCAIAAADXDp1JAAAAAXNSR0IArs4c6QAACtRJREFUeJzt1DEBACAMwDDAv+dxIoEeiYJe3TOzABrO7wCAx5KAEEsCQiwJCLEkIMSSgBBLAkIsCQixJCDEkoAQSwJCLAkIsSQgxJKAEEsCQiwJCLEkIMSSgBBLAkIsCQixJCDEkoAQSwJCLAkIsSQgxJKAEEsCQiwJCLEkIMSSgBBLAkIsCQixJCDEkoAQSwJCLAkIsSQgxJKAEEsCQiwJCLEkIMSSgBBLAkIsCQixJCDEkoAQSwJCLAkIsSQgxJKAEEsCQiwJCLEkIMSSgBBLAkIsCQixJCDEkoAQSwJCLAkIsSQgxJKAEEsCQiwJCLEkIMSSgBBLAkIsCQixJCDEkoAQSwJCLAkIsSQgxJKAEEsCQiwJCLEkIMSSgBBLA
+[I 2025-06-17 11:12:14,962 minium basenative#59 wrapper] call BaseNative.get_start_up
+[I 2025-06-17 11:12:14,963 minium basenative#63 wrapper] call BaseNative.get_start_up end 
+[E 2025-06-17 11:12:14,969 minium assertbase#390 _get_stack_info] <bound method RechargePageTest.setUp of <demo2.RechargePageTest testMethod=test_card_types_display>>
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 1165, in _change_route_async
+    cmd.get_open_result(wait_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 132, in get_open_result
+    return self._open_callback.get_result()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\callback.py", line 158, in get_result
+    return self._waiter.result()
+           ~~~~~~~~~~~~~~~~~~~^^
+minium.framework.exception.MiniCommandError: timeout
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 475, in get_result
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\_base.py", line 458, in result
+    raise TimeoutError()
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 43, in testPartExecutor
+    yield
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\framework\libs\unittest\case.py", line 121, in run
+    self._callSetUp()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\unittest\case.py", line 603, in _callSetUp
+    self.setUp()
+    ~~~~~~~~~~^^
+  File "D:\xcx\v9m_client\demo2.py", line 13, in setUp
+    self.app.redirect_to("/page/online_recharge/online_recharge")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\minium_log.py", line 148, in wrapper
+    result = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 90, in wrapper
+    ret = func(*args, **kwargs)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 914, in redirect_to
+    page = self._change_route_async("redirectTo", url, is_wait_url_change)
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 1173, in _change_route_async
+    if cmd.get_route_result(wait_route_done_time):
+       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 163, in get_route_result
+    raise wt
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\miniprogram\base_driver\app.py", line 148, in get_route_result
+    if get_result(self._route_changed, timeout):
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\xcx\v9m_client\.venv\Lib\site-packages\minium\utils\utils.py", line 479, in get_result
+    raise WaitTimeoutError() from ext
+minium.utils.utils.WaitTimeoutError
+[W 2025-06-17 11:12:14,977 minium assertbase#354 _log_info_when_error] config: {'debug': False, 'base_dir': 'D:\\xcx\\v9m_client', 'platform': 'ide', 'app': 'wx', 'debug_mode': 'debug', 'close_ide': 'False', 'auto_capture': 'auto', 'check_mp_foreground': True, 'auto_relaunch': True, 'device_desire': {}, 'account_info': {}, 'report_usage': True, 'remote_connect_timeout': 180, 'request_timeout': 60, 'use_push': True, 'full_reset': 'False', 'outputs': 'D:\\xcx\\v9m_client\\outputs', 'enable_app_log': False, 'enable_network_panel': False, 'project_path': 'D:\\zsn\\V9Mcode\\client-applets', 'dev_tool_path': 'D:\\Program Files (x86)\\微信web开发者工具\\cli.bat', 'test_port': 9420, 'mock_native_modal': {}, 'mock_request': [], 'auto_authorize': False, 'audits': None, 'teardown_snapshot': False, 'mock_images_dir': '', 'mock_images': {}, 'need_perf': False, 'appid': None, 'enable_h5': True, 'autofix': False, 'framework_capture': True, 'error_capture': False, 'assert_capture': True, 'create_time': '20250617110817', 'case_output': 'D:\\xcx\\v9m_client\\outputs\\20250617110817\\test_card_types_display\\20250617111129721581'}
+[W 2025-06-17 11:12:14,978 minium assertbase#355 _log_info_when_error] build info: {'version': '1.6.0', 'revision': '33ce5b50b34ec18c51c054a7cc1bdfb3ab0a451b', 'branch': 'master', 'update_at': '2024-10-09 21:08:56'}
+[W 2025-06-17 11:12:14,979 minium minitest#1029 _log_info_when_error] mini: 基础库3.7.12, 开发者工具1.06.2412050
+[W 2025-06-17 11:12:14,980 minium minitest#1031 _log_info_when_error] native: <minium.native.wx_native.idenative.IdeNative object at 0x00000104EF50E660>

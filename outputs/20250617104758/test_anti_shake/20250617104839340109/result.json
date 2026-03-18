@@ -1,0 +1,142 @@
+{
+    "case_name": "test_anti_shake",
+    "run_time": "20250617 10:48:39",
+    "test_type": "RechargePageTest",
+    "case_doc": "\u6d4b\u8bd5\u9632\u6296\u529f\u80fd",
+    "success": false,
+    "failures": "",
+    "errors": "Traceback (most recent call last):\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 43, in testPartExecutor\n    yield\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\libs\\unittest\\case.py\", line 125, in run\n    self._callTestMethod(testMethod)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"D:\\xcx\\v9m_client\\.venv\\Lib\\site-packages\\minium\\framework\\minitest.py\", line 789, in _callTestMethod\n    method()\n    ~~~~~~^^\n  File \"D:\\xcx\\v9m_client\\demo2.py\", line 165, in test_anti_shake\n    self.assertEqual(request_payment_cb.call_count, 1, \"\u9632\u6296\u529f\u80fd\u5931\u6548\uff0c\u591a\u6b21\u89e6\u53d1\u652f\u4ed8\u8bf7\u6c42\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Callback' object has no attribute 'call_count'\n",
+    "start_timestamp": 1750128520.7490914,
+    "is_failure": false,
+    "is_error": true,
+    "module": "D:.xcx.v9m_client.demo2",
+    "package": "demo2",
+    "failed_line_num": 165,
+    "device": {
+        "system_info": {
+            "batteryLevel": 100,
+            "benchmarkLevel": -1,
+            "brand": "devtools",
+            "memorySize": 2048,
+            "model": "iPhone 12/13 (Pro)",
+            "system": "iOS 10.0.1",
+            "platform": "devtools",
+            "pixelRatio": 3,
+            "safeArea": {
+                "top": 47,
+                "left": 0,
+                "right": 390,
+                "bottom": 810,
+                "width": 390,
+                "height": 763
+            },
+            "screenWidth": 390,
+            "screenHeight": 844,
+            "screenTop": 0,
+            "windowWidth": 390,
+            "windowHeight": 844,
+            "statusBarHeight": 47,
+            "version": "8.0.5",
+            "language": "zh_CN",
+            "SDKVersion": "3.7.12",
+            "enableDebug": false,
+            "fontSizeScaleFactor": 1,
+            "fontSizeSetting": 26,
+            "mode": "default",
+            "host": {
+                "env": "WeChat"
+            },
+            "bluetoothEnabled": true,
+            "locationEnabled": true,
+            "wifiEnabled": true,
+            "locationReducedAccuracy": true,
+            "albumAuthorized": true,
+            "bluetoothAuthorized": true,
+            "cameraAuthorized": true,
+            "locationAuthorized": true,
+            "microphoneAuthorized": true,
+            "notificationAuthorized": true,
+            "notificationAlertAuthorized": true,
+            "notificationBadgeAuthorized": true,
+            "notificationSoundAuthorized": true,
+            "phoneCalendarAuthorized": true,
+            "deviceOrientation": "portrait",
+            "devicePixelRatio": 3
+        }
+    },
+    "log_filename": "run.log",
+    "error_type": "AttributeError",
+    "error_value": "'Callback' object has no attribute 'call_count'",
+    "error_extra_info": "",
+    "error_stages": [
+        "testMethod"
+    ],
+    "screen_info": [
+        {
+            "name": "setup",
+            "url": "/page/index/index",
+            "path": "images\\setup.png",
+            "ts": 1750128520,
+            "datetime": "2025-06-17 10:48:40",
+            "use_region": false
+        },
+        {
+            "name": "assertTrue-success",
+            "url": "/page/online_recharge/online_recharge",
+            "path": "images\\assertTrue-success.png",
+            "ts": 1750128524,
+            "datetime": "2025-06-17 10:48:44",
+            "use_region": false
+        },
+        {
+            "name": "teardown",
+            "url": "/page/index/index",
+            "path": "images\\teardown.png",
+            "ts": 1750128541,
+            "datetime": "2025-06-17 10:49:01",
+            "use_region": false
+        }
+    ],
+    "step_info": [],
+    "check_list": [],
+    "assert_list": [
+        {
+            "name": "assertTrue",
+            "ret": true,
+            "msg": null,
+            "img": "assertTrue-success",
+            "wxml": ""
+        }
+    ],
+    "autofix_info": [],
+    "perf_data": "{\"startup\": 0, \"avg_cpu\": 0, \"max_cpu\": 0, \"cpu_data_list\": [], \"avg_mem\": 0, \"max_mem\": 0, \"mem_data_list\": [], \"avg_fps\": 0, \"min_fps_rt\": 0, \"fps_data_list\": [], \"fps_time_series_list\": [], \"cpu_time_series_list\": [], \"mem_time_series_list\": []}",
+    "weapp_log_path": "weapp.log",
+    "request_log_path": "request.log",
+    "stop_timestamp": 1750128541.4537427,
+    "appId": "",
+    "appName": "",
+    "source": {
+        "code": [
+            "    def test_anti_shake(self):\n",
+            "        \"\"\"\u6d4b\u8bd5\u9632\u6296\u529f\u80fd\"\"\"\n",
+            "        # \u83b7\u53d6\u7b2c\u4e00\u5f20\u5361\n",
+            "        first_card = self.page.get_element(\".p21\")\n",
+            "\n",
+            "        # \u5feb\u901f\u70b9\u51fb\u4e24\u6b21\n",
+            "        first_card.click()\n",
+            "        first_card.click()\n",
+            "\n",
+            "        # \u76d1\u542c\u652f\u4ed8\u8bf7\u6c42\n",
+            "        request_payment_cb = Callback()\n",
+            "        self.app.hook_wx_method(\"requestPayment\", request_payment_cb.callback)\n",
+            "\n",
+            "        # \u9a8c\u8bc1\u53ea\u89e6\u53d1\u4e00\u6b21\u652f\u4ed8\u8bf7\u6c42\n",
+            "        time.sleep(3)  # \u7b49\u5f85\u8db3\u591f\u65f6\u95f4\n",
+            "        self.assertEqual(request_payment_cb.call_count, 1, \"\u9632\u6296\u529f\u80fd\u5931\u6548\uff0c\u591a\u6b21\u89e6\u53d1\u652f\u4ed8\u8bf7\u6c42\")\n",
+            "\n",
+            "        self.logger.info(\"\u9632\u6296\u529f\u80fd\u6d4b\u8bd5\u6210\u529f\")\n"
+        ],
+        "start": 150
+    },
+    "filename": "result.json"
+}
